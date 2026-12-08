@@ -1,0 +1,331 @@
+{
+ "file": "08_fieldbook_orders.xlsx",
+ "system": "fieldbook",
+ "entity": "orders",
+ "columns": [
+  {
+   "source": "Date",
+   "target": "order_date",
+   "transform": {
+    "op": "parse_date",
+    "format": "%Y-%m-%d"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Stage",
+   "target": "status",
+   "transform": {
+    "op": "map_enum"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Color Code",
+   "target": null,
+   "transform": null,
+   "merge_into": null
+  },
+  {
+   "source": "Currency",
+   "target": "currency",
+   "transform": {
+    "op": "map_enum"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Shipped",
+   "target": "ship_date",
+   "transform": {
+    "op": "parse_date",
+    "format": "%Y-%m-%d"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Crew",
+   "target": null,
+   "transform": null,
+   "merge_into": null
+  },
+  {
+   "source": "Customer",
+   "target": "customer_id",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Invoice Total",
+   "target": "total_amount",
+   "transform": {
+    "op": "parse_number",
+    "decimal": "."
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Work Order",
+   "target": "order_id",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  }
+ ],
+ "records": [
+  {
+   "order_date": "2024-06-03",
+   "status": "shipped",
+   "currency": "USD",
+   "ship_date": "2024-06-10",
+   "customer_id": "C-10723",
+   "total_amount": 4457.05,
+   "order_id": "SO-57100"
+  },
+  {
+   "order_date": "2022-11-17",
+   "status": "refunded",
+   "currency": "USD",
+   "ship_date": "2022-11-18",
+   "customer_id": "C-10291",
+   "total_amount": 1617.63,
+   "order_id": "SO-57103"
+  },
+  {
+   "order_date": "2023-01-27",
+   "status": "cancelled",
+   "currency": "USD",
+   "customer_id": "C-10172",
+   "total_amount": 1108.09,
+   "order_id": "SO-57107"
+  },
+  {
+   "order_date": "2024-07-18",
+   "status": "pending",
+   "currency": "USD",
+   "customer_id": "C-10478",
+   "total_amount": 29.09,
+   "order_id": "SO-57109"
+  },
+  {
+   "order_date": "2023-02-11",
+   "status": "delivered",
+   "currency": "USD",
+   "ship_date": "2023-02-16",
+   "customer_id": "C-10549",
+   "total_amount": 4770.57,
+   "order_id": "SO-57112"
+  },
+  {
+   "order_date": "2023-11-08",
+   "status": "paid",
+   "currency": "USD",
+   "customer_id": "C-10410",
+   "total_amount": 2006.57,
+   "order_id": "SO-57115"
+  },
+  {
+   "order_date": "2022-06-23",
+   "status": "pending",
+   "currency": "USD",
+   "customer_id": "C-10556",
+   "total_amount": 930.84,
+   "order_id": "SO-57118"
+  },
+  {
+   "order_date": "2024-02-23",
+   "status": "cancelled",
+   "currency": "USD",
+   "customer_id": "C-10500",
+   "total_amount": 1223.33,
+   "order_id": "SO-57123"
+  },
+  {
+   "order_date": "2024-07-06",
+   "status": "shipped",
+   "currency": "USD",
+   "ship_date": "2024-07-14",
+   "customer_id": "C-10603",
+   "total_amount": 619.68,
+   "order_id": "SO-57124"
+  },
+  {
+   "order_date": "2022-02-21",
+   "status": "refunded",
+   "currency": "USD",
+   "ship_date": "2022-02-22",
+   "customer_id": "C-10592",
+   "total_amount": 3791.83,
+   "order_id": "SO-57127"
+  },
+  {
+   "order_date": "2023-10-22",
+   "status": "paid",
+   "currency": "USD",
+   "customer_id": "C-10226",
+   "total_amount": 2803.4,
+   "order_id": "SO-57130"
+  },
+  {
+   "order_date": "2024-01-22",
+   "status": "delivered",
+   "currency": "USD",
+   "ship_date": "2024-01-27",
+   "customer_id": "C-10847",
+   "total_amount": 786.7,
+   "order_id": "SO-57135"
+  },
+  {
+   "order_date": "2022-09-28",
+   "status": "pending",
+   "currency": "USD",
+   "customer_id": "C-10743",
+   "total_amount": 2074.03,
+   "order_id": "SO-57138"
+  },
+  {
+   "order_date": "2023-06-18",
+   "status": "refunded",
+   "currency": "USD",
+   "ship_date": "2023-06-25",
+   "customer_id": "C-10117",
+   "total_amount": 452.3,
+   "order_id": "SO-57139"
+  },
+  {
+   "order_date": "2023-12-26",
+   "status": "pending",
+   "currency": "USD",
+   "customer_id": "C-10604",
+   "total_amount": 1536.08,
+   "order_id": "SO-57143"
+  },
+  {
+   "order_date": "2024-06-24",
+   "status": "refunded",
+   "currency": "USD",
+   "ship_date": "2024-06-28",
+   "customer_id": "C-10545",
+   "total_amount": 1501.83,
+   "order_id": "SO-57147"
+  },
+  {
+   "order_date": "2022-09-16",
+   "status": "shipped",
+   "currency": "USD",
+   "ship_date": "2022-09-20",
+   "customer_id": "C-10522",
+   "total_amount": 2978.3,
+   "order_id": "SO-57149"
+  },
+  {
+   "order_date": "2022-02-15",
+   "status": "delivered",
+   "currency": "USD",
+   "ship_date": "2022-02-18",
+   "customer_id": "C-10680",
+   "total_amount": 220.8,
+   "order_id": "SO-57152"
+  },
+  {
+   "order_date": "2024-07-02",
+   "status": "shipped",
+   "currency": "USD",
+   "ship_date": "2024-07-06",
+   "customer_id": "C-10487",
+   "total_amount": 3384.53,
+   "order_id": "SO-57156"
+  },
+  {
+   "order_date": "2025-01-19",
+   "status": "shipped",
+   "currency": "USD",
+   "ship_date": "2025-01-20",
+   "customer_id": "C-10411",
+   "total_amount": 3931.27,
+   "order_id": "SO-57158"
+  },
+  {
+   "order_date": "2023-03-13",
+   "status": "refunded",
+   "currency": "USD",
+   "ship_date": "2023-03-19",
+   "customer_id": "C-10882",
+   "total_amount": 3407.89,
+   "order_id": "SO-57161"
+  },
+  {
+   "order_date": "2024-01-09",
+   "status": "refunded",
+   "currency": "USD",
+   "ship_date": "2024-01-13",
+   "customer_id": "C-10212",
+   "total_amount": 4720.17,
+   "order_id": "SO-57165"
+  },
+  {
+   "order_date": "2023-06-08",
+   "status": "refunded",
+   "currency": "USD",
+   "ship_date": "2023-06-09",
+   "customer_id": "C-10710",
+   "total_amount": 1318.13,
+   "order_id": "SO-57167"
+  },
+  {
+   "order_date": "2022-03-08",
+   "status": "delivered",
+   "currency": "USD",
+   "ship_date": "2022-03-13",
+   "customer_id": "C-10537",
+   "total_amount": 3863.52,
+   "order_id": "SO-57171"
+  },
+  {
+   "order_date": "2022-08-11",
+   "status": "refunded",
+   "currency": "USD",
+   "ship_date": "2022-08-14",
+   "customer_id": "C-10754",
+   "total_amount": 2346.93,
+   "order_id": "SO-57174"
+  },
+  {
+   "order_date": "2024-09-24",
+   "status": "pending",
+   "currency": "USD",
+   "customer_id": "C-10134",
+   "total_amount": 4299.07,
+   "order_id": "SO-57177"
+  },
+  {
+   "order_date": "2023-08-14",
+   "status": "delivered",
+   "currency": "USD",
+   "ship_date": "2023-08-17",
+   "customer_id": "C-10321",
+   "total_amount": 4676.46,
+   "order_id": "SO-57178"
+  },
+  {
+   "order_date": "2023-07-30",
+   "status": "pending",
+   "currency": "USD",
+   "customer_id": "C-10873",
+   "total_amount": 1186.87,
+   "order_id": "SO-57183"
+  },
+  {
+   "order_date": "2022-04-21",
+   "status": "delivered",
+   "currency": "USD",
+   "ship_date": "2022-04-24",
+   "customer_id": "C-10196",
+   "total_amount": 3711.86,
+   "order_id": "SO-57185"
+  }
+ ]
+}

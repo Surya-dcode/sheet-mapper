@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sheet-mapper review</title>
+<style>
+  :root { --bg:#fafaf8; --fg:#1d1d1b; --muted:#6b6b66; --line:#deddd6; --card:#fff;
+          --high:#1f7a45; --medium:#9a6a00; --low:#b3261e; --accent:#2b5fab; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:14px/1.45 system-ui, sans-serif; background:var(--bg); color:var(--fg); }
+  main { max-width:1200px; margin:0 auto; padding:16px; }
+  h1 { font-size:20px; margin:8px 0 4px; }
+  h2 { font-size:16px; margin:24px 0 8px; }
+  form, .panel { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:12px; }
+  form { display:flex; flex-wrap:wrap; gap:12px; align-items:end; }
+  label { display:flex; flex-direction:column; gap:4px; font-size:12px; color:var(--muted); }
+  input, select, button { font:inherit; padding:6px 8px; border:1px solid var(--line); border-radius:6px; background:#fff; }
+  button { background:var(--accent); color:#fff; border-color:var(--accent); cursor:pointer; }
+  button.secondary { background:#fff; color:var(--accent); }
+  table { width:100%; border-collapse:collapse; background:var(--card); }
+  th, td { text-align:left; vertical-align:top; padding:8px; border-bottom:1px solid var(--line); }
+  th { font-size:12px; color:var(--muted); font-weight:600; }
+  .samples code { display:inline-block; background:#f1f0ea; border-radius:4px; padding:0 4px; margin:0 4px 4px 0; }
+  .badge { font-size:12px; font-weight:600; padding:2px 8px; border-radius:10px; color:#fff; white-space:nowrap; }
+  .high { background:var(--high); } .medium { background:var(--medium); } .low { background:var(--low); }
+  ul.reasons { margin:0; padding-left:16px; color:var(--muted); font-size:12px; }
+  .muted { color:var(--muted); font-size:12px; }
+  .warn { background:#fff6e0; border:1px solid #e8cf8a; border-radius:8px; padding:8px 12px; margin:12px 0; }
+  .err { color:var(--low); }
+  .scroll { overflow-x:auto; }
+  .actions { display:flex; gap:8px; margin:12px 0; flex-wrap:wrap; }
+  pre { white-space:pre-wrap; font-size:12px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>sheet-mapper review</h1>
+  <p class="muted">Upload a customer export. Every column gets a proposed target with its evidence.
+    Nothing is imported from this page: run the dry run, then confirm to save the mapping for this customer.</p>
+
+  <form id="upload">
+    <label>Export file (CSV or XLSX)<input type="file" name="file" required></label>
+    <label>Import as<select name="entity" id="entity"></select></label>
+    <label>Customer<input name="customer" placeholder="acme-tools"></label>
+    <label>Tier<select name="tier" id="tier"></select></label>
+    <button type="submit">Propose mapping</button>
+  </form>
+
+  <div id="status" class="muted"></div>
+  <div id="drift"></div>
+  <div id="sheetinfo" class="muted"></div>
+
+  <div class="scroll"><table id="cols" hidden>
+    <thead><tr><th>Source column</th><th>Sample values</th><th>Target</th><th>Confidence</th><th>Why</th><th>Decision</th></tr></thead>
+    <tbody></tbody>
+  </table></div>
+
+  <div class="actions" id="actions" hidden>
+    <button class="secondary" id="dry">Run dry run</button>
+    <button id="confirm">Confirm mapping</button>
+  </div>
+  <div id="report"></div>
+</main>
+<script>
+let schema = null, state = null;
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+async function api(path, opts) {
+  const r = await fetch(path, opts);
+  const body = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(body.detail || r.statusText);
+  return body;
+}
+
+async function init() {
+  schema = await api("/api/schema");
+  $("#entity").innerHTML = Object.keys(schema.entities).map((e) => `<option>${e}</option>`).join("");
+  $("#tier").innerHTML = schema.tiers.map((t) => `<option ${t === "combined" ? "selected" : ""}>${t}</option>`).join("");
+}
+
+$("#upload").addEventListener("submit", async (ev) => {
+  ev.preventDefault();
+  $("#status").textContent = "Reading the file and scoring columns...";
+  $("#report").innerHTML = "";
+  try {
+    state = await api("/api/analyze", { method: "POST", body: new FormData(ev.target) });
+    state.customer = new FormData(ev.target).get("customer");
+    render();
+    $("#status").textContent = "";
+  } catch (e) { $("#status").innerHTML = `<span class="err">${esc(e.message)}</span>`; }
+});
+
+function render() {
+  const targets = schema.entities[state.entity].targets;
+  const cols = Object.fromEntries(state.columns.map((c) => [c.name, c]));
+  $("#sheetinfo").textContent = `${state.file}: header on row ${state.header_row}, ${state.rows} data rows. ` + state.notes.join("; ");
+  const d = state.drift;
+  $("#drift").innerHTML = !d ? "" : d.clean
+    ? `<div class="warn">Same headers as the confirmed mapping for this customer${d.reordered ? " (columns reordered)" : ""}. Confirmed columns are pre-accepted.</div>`
+    : `<div class="warn"><b>Headers changed since the last confirmed export.</b>
+       ${d.added.length ? `New: ${d.added.map(esc).join(", ")}. ` : ""}
+       ${d.removed.length ? `Gone: ${d.removed.map(esc).join(", ")}. ` : ""}
+       ${d.renamed.map((r) => `Renamed? ${esc(r.old)} &rarr; ${esc(r.new)}. `).join("")}
+       ${d.format_changes.map(esc).join(". ")}</div>`;
+  const rows = state.mapping.proposals.map((p, i) => {
+    const samples = p.sources.flatMap((s) => (cols[s]?.samples || []).slice(0, 4));
+    const opts = [`<option value="">(no match / skip)</option>`]
+      .concat(targets.map((t) => `<option ${t === p.target ? "selected" : ""}>${t}</option>`)).join("");
+    const t = p.transform ? `<div class="muted">${esc(JSON.stringify(p.transform))}</div>` : "";
+    return `<tr>
+      <td><b>${p.sources.map(esc).join(" + ")}</b><div class="muted">${esc(cols[p.sources[0]]?.evidence)}</div></td>
+      <td class="samples">${samples.map((s) => `<code>${esc(s)}</code>`).join("")}</td>
+      <td><select data-i="${i}" class="target">${opts}</select>${t}</td>
+      <td><span class="badge ${p.level}">${p.level} ${p.confidence.toFixed(2)}</span><div class="muted">${esc(p.tier)}</div></td>
+      <td><ul class="reasons">${p.reasons.map((r) => `<li>${esc(r)}</li>`).join("")}</ul></td>
+      <td><select data-i="${i}" class="decision">
+        ${["proposed","accepted","skipped"].map((x) => `<option ${x === p.decision ? "selected" : ""}>${x}</option>`).join("")}
+        ${p.decision === "changed" ? "<option selected>changed</option>" : ""}
+      </select></td></tr>`;
+  });
+  $("#cols tbody").innerHTML = rows.join("");
+  $("#cols").hidden = false; $("#actions").hidden = false;
+  document.querySelectorAll("select.target").forEach((el) => el.addEventListener("change", () => {
+    const p = state.mapping.proposals[el.dataset.i];
+    p.target = el.value || null; p.decision = el.value ? "changed" : "skipped"; render();
+  }));
+  document.querySelectorAll("select.decision").forEach((el) => el.addEventListener("change", () => {
+    state.mapping.proposals[el.dataset.i].decision = el.value;
+  }));
+}
+
+function renderReport(r) {
+  const list = (obj) => Object.entries(obj).map(([k, v]) => `<li>${esc(k)}: ${esc(typeof v === "object" ? JSON.stringify(v) : v)}</li>`).join("") || "<li>none</li>";
+  $("#report").innerHTML = `<h2>Dry run: nothing imported</h2><div class="panel">
+    <p><b>${r.rows_ok}</b> of ${r.rows_total} rows would import; <b class="${r.rows_failing ? "err" : ""}">${r.rows_failing}</b> would fail.</p>
+    ${r.unmapped_required.length ? `<p class="err">Required fields with no column: ${r.unmapped_required.join(", ")}</p>` : ""}
+    <p>Why rows fail</p><ul>${list(r.failure_reasons)}</ul>
+    <p>Values changed to fit the schema</p><ul>${list(Object.fromEntries(Object.entries(r.coerced).map(([k, v]) => [k, `${v.count} values, e.g. ${v.examples.map((e) => `${e[0]} -> ${JSON.stringify(e[1])}`).join("; ")}`])))}</ul>
+    <p>Values that became empty because they could not be read</p><ul>${list(r.nulls_introduced)}</ul>
+    <p>Values not in an allowed list (with suggestions)</p><ul>${list(r.enum_misses)}</ul>
+    <p>Rows dropped by the reader</p><ul>${r.dropped_rows.map((d) => `<li>row ${d.row}: ${esc(d.reason)} ${esc(d.preview)}</li>`).join("") || "<li>none</li>"}</ul>
+    <details><summary>First failing rows</summary><pre>${esc(JSON.stringify(r.failures.slice(0, 20), null, 1))}</pre></details>
+  </div>`;
+}
+
+$("#dry").addEventListener("click", async () => {
+  try { renderReport(await api("/api/dryrun", { method: "POST", headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({ token: state.token, mapping: state.mapping }) })); }
+  catch (e) { $("#report").innerHTML = `<p class="err">${esc(e.message)}</p>`; }
+});
+
+$("#confirm").addEventListener("click", async () => {
+  const customer = state.customer || prompt("Customer name for this mapping?");
+  if (!customer) return;
+  try {
+    const r = await api("/api/confirm", { method: "POST", headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({ token: state.token, mapping: state.mapping, customer }) });
+    $("#status").textContent = `Saved for ${customer} at ${r.confirmed_at}. Import with: sheetmapper import FILE --customer ${customer}`;
+  } catch (e) { $("#status").innerHTML = `<span class="err">${esc(e.message)}</span>`; }
+});
+
+init();
+</script>
+</body>
+</html>

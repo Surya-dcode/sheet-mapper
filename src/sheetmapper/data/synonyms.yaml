@@ -1,0 +1,93 @@
+# Header synonyms for the deterministic tier, written against normalized headers
+# (lowercase, abbreviations expanded, punctuation and units removed; see headers.py).
+#
+# `names` are headers that mean the field. `secondary` are headers that, when the field
+# is already mapped from another column, merge into it (`position` says which side).
+
+customers:
+  customer_id:
+    names: [customer id, customer number, account number, account id, account, client id, customer code, id]
+  first_name:
+    names: [first name, given name, first, forename]
+  last_name:
+    names: [last name, surname, family name, last]
+  full_name:
+    names: [name, full name, customer name, contact name, contact, client name]
+  email:
+    names: [email, email address, contact email, mail]
+  phone:
+    names: [phone, phone number, telephone, mobile, cell, contact phone, mobile number]
+    secondary: {names: [area code], position: before, sep: ""}
+  company:
+    names: [company, company name, organization, business, business name, employer]
+  street:
+    names: [street, address, street address, address line 1, address 1, address1]
+    secondary: {names: [address line 2, address 2, address2, suite, unit, apartment], position: after, sep: " "}
+  city:
+    names: [city, town]
+  state:
+    names: [state, province, region, state province]
+  postal_code:
+    names: [zip, zip code, postal code, postcode, zip postal]
+  city_state_zip:
+    names: [city state zip, location]
+  country:
+    names: [country, country code, nation]
+  created_at:
+    names: [created, created at, created date, date created, signup date, customer since, opened date, open date, join date]
+  is_active:
+    names: [active, is active, status active, active flag, enabled]
+  credit_limit:
+    names: [credit limit, credit, credit line, limit]
+  tier:
+    names: [tier, level, loyalty tier, price tier, membership]
+
+orders:
+  order_id:
+    names: [order id, order number, order, invoice number, sales order, so number]
+  customer_id:
+    names: [customer id, customer number, account number, customer, account, client id]
+  order_date:
+    names: [order date, date, ordered, date ordered, placed, order placed]
+  ship_date:
+    names: [ship date, shipped, shipped date, date shipped, dispatch date]
+  status:
+    names: [status, order status, state of order, stage]
+  total_amount:
+    names: [total, order total, amount, total amount, grand total, value]
+  currency:
+    names: [currency, currency code]
+  ship_city:
+    names: [ship city, shipping city, ship to city, city]
+  ship_state:
+    names: [ship state, shipping state, ship to state, state]
+  ship_postal_code:
+    names: [ship zip, shipping zip, ship to zip, ship postal code, zip, postal code]
+  ship_city_state_zip:
+    names: [ship to, shipping address, destination]
+  is_gift:
+    names: [gift, is gift, gift order]
+  notes:
+    names: [notes, comments, remarks, instructions, order notes]
+
+line_items:
+  order_id:
+    names: [order id, order number, order, invoice number]
+  line_number:
+    names: [line, line number, line item, position, item number]
+  sku:
+    names: [sku, item code, product code, part number, item, product id]
+  product_name:
+    names: [product, product name, description, item description, item name]
+  quantity:
+    names: [quantity, units, count, ordered quantity]
+  unit_price:
+    names: [unit price, price, price each, each, rate]
+  discount_pct:
+    names: [discount, discount percent, percent off, markdown]
+  length_ft:
+    names: [length, item length, cut length]
+  weight_lb:
+    names: [weight, shipping weight, item weight]
+  taxable:
+    names: [taxable, tax, is taxable, tax flag]

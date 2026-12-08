@@ -1,0 +1,28 @@
+CSZ,CRTD_DT,EMAIL_ADDR,CUST_NM,UPD_DT,COMPANY,CREDIT_LIM,CUST_ID
+"Denver, CO 80202",10/30/23,aisha.reyes42@example.com,"REYES, AISHA",06/24/25,Tidewater Marine,2500.25,C-12105
+"Fresno, CA 93721",12/26/24,aisha.alvarez72@example.com,"ALVAREZ, AISHA",03/15/25,Quarry Hill Farms,1500.50,C-12113
+"Madison, WI 53703",11/03/22,ethan.mensah75@example.com,"MENSAH, ETHAN",07/12/25,Copperline Electric,7500.00,C-12117
+"Savannah, GA 31401",11/12/22,sofia.patel55@example.com,"PATEL, SOFIA",08/12/25,Copperline Electric,2500.00,C-12122
+"Portland, OR 97205",12/29/23,ines.tanaka78@example.com,"TANAKA, INES",06/16/25,Tidewater Marine,12000.50,C-12131
+"Boston, MA 02134",05/16/23,samuel.nguyen44@example.com,"NGUYEN, SAMUEL",10/05/25,Juniper & Vale,500.00,C-12135
+"Austin, TX 78701",11/08/24,kofi.murphy38@example.com,"MURPHY, KOFI",09/25/25,Harbor Lane Bakery,5000.25,C-12143
+"Providence, RI 02903",02/13/22,ravi.novak55@example.com,"NOVAK, RAVI",05/22/25,Quarry Hill Farms,1500.00,C-12155
+"Boise, ID 83702",10/10/23,grace.patel37@example.com,"PATEL, GRACE",04/17/25,Northgate Dental,5000.00,C-12161
+"Raleigh, NC 27601",07/03/22,grace.chowdhury18@example.com,"CHOWDHURY, GRACE",04/10/25,Copperline Electric,2500.00,C-12166
+"Columbus, OH 43215",05/01/24,aisha.osei33@example.com,"OSEI, AISHA",03/23/25,Copperline Electric,1500.00,C-12170
+"Tucson, AZ 85701",12/20/22,james.nguyen37@example.com,"NGUYEN, JAMES",03/26/25,Copperline Electric,1500.00,C-12181
+"Spokane, WA 99201",05/23/23,grace.novak34@example.com,"NOVAK, GRACE",10/03/25,Tidewater Marine,500.00,C-12190
+"Spokane, WA 99201",12/05/22,ravi.chowdhury31@example.com,"CHOWDHURY, RAVI",03/24/25,Redwood Print Co,1500.00,C-12195
+"Denver, CO 80202",10/03/22,grace.moreau79@example.com,"MOREAU, GRACE",03/17/25,Juniper & Vale,12000.00,C-12203
+"Burlington, VT 05401",11/09/24,ravi.tanaka71@example.com,"TANAKA, RAVI",03/03/25,Mossbank Supply,2500.25,C-12208
+"Boston, MA 02134",07/26/24,omar.brennan26@example.com,"BRENNAN, OMAR",08/15/25,Lantern Books,1500.00,C-12214
+"Newark, NJ 07102",06/19/24,ravi.kowalski10@example.com,"KOWALSKI, RAVI",10/27/25,Orchard Street Cafe,5000.25,C-12224
+"Portland, OR 97205",03/16/22,noah.lindqvist78@example.com,"LINDQVIST, NOAH",09/25/25,Summit Physio,5000.25,C-12226
+"Fresno, CA 93721",01/31/25,lucas.rossi32@example.com,"ROSSI, LUCAS",03/08/25,Bluefin Outfitters,12000.50,C-12239
+"Portland, OR 97205",01/13/25,omar.reyes69@example.com,"REYES, OMAR",08/09/25,Harbor Lane Bakery,5000.25,C-12245
+CSZ,CRTD_DT,EMAIL_ADDR,CUST_NM,UPD_DT,COMPANY,CREDIT_LIM,CUST_ID
+"Madison, WI 53703",05/20/24,omar.garcia34@example.com,"GARCIA, OMAR",03/10/25,Northgate Dental,1000.50,C-12251
+"Austin, TX 78701",12/23/22,mateo.fischer67@example.com,"FISCHER, MATEO",06/20/25,Redwood Print Co,1000.25,C-12259
+"Raleigh, NC 27601",08/05/24,ethan.nguyen50@example.com,"NGUYEN, ETHAN",06/12/25,Juniper & Vale,7500.25,C-12263
+"Raleigh, NC 27601",04/17/24,sofia.haddad41@example.com,"HADDAD, SOFIA",03/12/25,Bluefin Outfitters,12000.50,C-12272
+*** END OF REPORT *** 25 RECORDS

@@ -1,0 +1,774 @@
+{
+ "file": "09_oldcrm_orders.csv",
+ "system": "oldcrm",
+ "entity": "orders",
+ "columns": [
+  {
+   "source": "SHIP_DT",
+   "target": "ship_date",
+   "transform": {
+    "op": "parse_date",
+    "format": "%m/%d/%y"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "UPD_USR",
+   "target": null,
+   "transform": null,
+   "merge_into": null
+  },
+  {
+   "source": "SHIPTO_CSZ",
+   "target": "ship_city_state_zip",
+   "transform": {
+    "op": "split_city_state_zip"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "FILLER",
+   "target": null,
+   "transform": null,
+   "merge_into": null
+  },
+  {
+   "source": "ENTRY_DT",
+   "target": "order_date",
+   "transform": {
+    "op": "parse_date",
+    "format": "%m/%d/%y"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "CUST_ID",
+   "target": "customer_id",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "ORD_NOTES",
+   "target": "notes",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "TOT_AMT",
+   "target": "total_amount",
+   "transform": {
+    "op": "parse_number",
+    "decimal": "."
+   },
+   "merge_into": null
+  },
+  {
+   "source": "ORD_STAT",
+   "target": "status",
+   "transform": {
+    "op": "map_enum"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "ORDNUM",
+   "target": "order_id",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "GIFT_FLG",
+   "target": "is_gift",
+   "transform": {
+    "op": "parse_bool"
+   },
+   "merge_into": null
+  }
+ ],
+ "records": [
+  {
+   "ship_date": "2023-07-15",
+   "ship_city": "Newark",
+   "ship_state": "NJ",
+   "ship_postal_code": "07102",
+   "order_date": "2023-07-14",
+   "customer_id": "C-10148",
+   "total_amount": 317.28,
+   "status": "shipped",
+   "order_id": "SO-57400",
+   "is_gift": false
+  },
+  {
+   "ship_date": "2024-04-01",
+   "ship_city": "Tucson",
+   "ship_state": "AZ",
+   "ship_postal_code": "85701",
+   "order_date": "2024-03-25",
+   "customer_id": "C-10136",
+   "total_amount": 2052.09,
+   "status": "shipped",
+   "order_id": "SO-57405",
+   "is_gift": false
+  },
+  {
+   "ship_date": "2023-08-23",
+   "ship_city": "Madison",
+   "ship_state": "WI",
+   "ship_postal_code": "53703",
+   "order_date": "2023-08-22",
+   "customer_id": "C-10275",
+   "notes": "Leave at back door",
+   "total_amount": 1503.49,
+   "status": "delivered",
+   "order_id": "SO-57406",
+   "is_gift": false
+  },
+  {
+   "ship_city": "Providence",
+   "ship_state": "RI",
+   "ship_postal_code": "02903",
+   "order_date": "2022-05-03",
+   "customer_id": "C-10608",
+   "notes": "Fragile",
+   "total_amount": 4751.65,
+   "status": "pending",
+   "order_id": "SO-57409",
+   "is_gift": true
+  },
+  {
+   "ship_city": "Columbus",
+   "ship_state": "OH",
+   "ship_postal_code": "43215",
+   "order_date": "2023-05-18",
+   "customer_id": "C-10401",
+   "total_amount": 3864.97,
+   "status": "paid",
+   "order_id": "SO-57414",
+   "is_gift": false
+  },
+  {
+   "ship_city": "Denver",
+   "ship_state": "CO",
+   "ship_postal_code": "80202",
+   "order_date": "2023-07-21",
+   "customer_id": "C-10223",
+   "notes": "Gift wrap please",
+   "total_amount": 785.36,
+   "status": "paid",
+   "order_id": "SO-57417",
+   "is_gift": false
+  },
+  {
+   "ship_city": "Madison",
+   "ship_state": "WI",
+   "ship_postal_code": "53703",
+   "order_date": "2022-06-26",
+   "customer_id": "C-10236",
+   "total_amount": 992.01,
+   "status": "pending",
+   "order_id": "SO-57420",
+   "is_gift": false
+  },
+  {
+   "ship_date": "2022-06-22",
+   "ship_city": "Providence",
+   "ship_state": "RI",
+   "ship_postal_code": "02903",
+   "order_date": "2022-06-19",
+   "customer_id": "C-10364",
+   "notes": "Fragile",
+   "total_amount": 879.07,
+   "status": "delivered",
+   "order_id": "SO-57423",
+   "is_gift": true
+  },
+  {
+   "ship_city": "Boston",
+   "ship_state": "MA",
+   "ship_postal_code": "02134",
+   "order_date": "2024-10-07",
+   "customer_id": "C-10467",
+   "total_amount": 2077.52,
+   "status": "cancelled",
+   "order_id": "SO-57424",
+   "is_gift": true
+  },
+  {
+   "ship_date": "2023-06-06",
+   "ship_city": "Columbus",
+   "ship_state": "OH",
+   "ship_postal_code": "43215",
+   "order_date": "2023-05-31",
+   "customer_id": "C-10859",
+   "total_amount": 2796.58,
+   "status": "shipped",
+   "order_id": "SO-57428",
+   "is_gift": false
+  },
+  {
+   "ship_city": "Boise",
+   "ship_state": "ID",
+   "ship_postal_code": "83702",
+   "order_date": "2022-05-25",
+   "customer_id": "C-10355",
+   "total_amount": 2534.05,
+   "status": "paid",
+   "order_id": "SO-57431",
+   "is_gift": false
+  },
+  {
+   "ship_date": "2024-07-10",
+   "ship_city": "Portland",
+   "ship_state": "OR",
+   "ship_postal_code": "97205",
+   "order_date": "2024-07-05",
+   "customer_id": "C-10230",
+   "notes": "Call before delivery",
+   "total_amount": 1979.25,
+   "status": "shipped",
+   "order_id": "SO-57433",
+   "is_gift": false
+  },
+  {
+   "ship_date": "2023-07-25",
+   "ship_city": "Denver",
+   "ship_state": "CO",
+   "ship_postal_code": "80202",
+   "order_date": "2023-07-24",
+   "customer_id": "C-10630",
+   "notes": "Leave at back door",
+   "total_amount": 789.12,
+   "status": "refunded",
+   "order_id": "SO-57438",
+   "is_gift": false
+  },
+  {
+   "ship_date": "2022-08-18",
+   "ship_city": "Columbus",
+   "ship_state": "OH",
+   "ship_postal_code": "43215",
+   "order_date": "2022-08-16",
+   "customer_id": "C-10603",
+   "total_amount": 4501.81,
+   "status": "shipped",
+   "order_id": "SO-57441",
+   "is_gift": false
+  },
+  {
+   "ship_city": "Providence",
+   "ship_state": "RI",
+   "ship_postal_code": "02903",
+   "order_date": "2025-03-13",
+   "customer_id": "C-10441",
+   "notes": "Gift wrap please",
+   "total_amount": 273.31,
+   "status": "paid",
+   "order_id": "SO-57443",
+   "is_gift": false
+  },
+  {
+   "ship_date": "2023-08-28",
+   "ship_city": "Raleigh",
+   "ship_state": "NC",
+   "ship_postal_code": "27601",
+   "order_date": "2023-08-21",
+   "customer_id": "C-10091",
+   "total_amount": 633.66,
+   "status": "refunded",
+   "order_id": "SO-57446",
+   "is_gift": false
+  },
+  {
+   "ship_date": "2024-06-01",
+   "ship_city": "Denver",
+   "ship_state": "CO",
+   "ship_postal_code": "80202",
+   "order_date": "2024-05-26",
+   "customer_id": "C-10604",
+   "total_amount": 2559.63,
+   "status": "delivered",
+   "order_id": "SO-57448",
+   "is_gift": false
+  },
+  {
+   "ship_city": "Denver",
+   "ship_state": "CO",
+   "ship_postal_code": "80202",
+   "order_date": "2023-01-24",
+   "customer_id": "C-10243",
+   "total_amount": 1155.51,
+   "status": "pending",
+   "order_id": "SO-57452",
+   "is_gift": false
+  },
+  {
+   "ship_date": "2025-02-21",
+   "ship_city": "Tucson",
+   "ship_state": "AZ",
+   "ship_postal_code": "85701",
+   "order_date": "2025-02-17",
+   "customer_id": "C-10803",
+   "total_amount": 15.77,
+   "status": "delivered",
+   "order_id": "SO-57454",
+   "is_gift": false
+  },
+  {
+   "ship_city": "Austin",
+   "ship_state": "TX",
+   "ship_postal_code": "78701",
+   "order_date": "2022-11-15",
+   "customer_id": "C-10817",
+   "notes": "Call before delivery",
+   "total_amount": 130.3,
+   "status": "cancelled",
+   "order_id": "SO-57457",
+   "is_gift": false
+  },
+  {
+   "ship_date": "2023-11-18",
+   "ship_city": "Madison",
+   "ship_state": "WI",
+   "ship_postal_code": "53703",
+   "order_date": "2023-11-13",
+   "customer_id": "C-10096",
+   "total_amount": 4217.97,
+   "status": "refunded",
+   "order_id": "SO-57460",
+   "is_gift": false
+  },
+  {
+   "ship_city": "Savannah",
+   "ship_state": "GA",
+   "ship_postal_code": "31401",
+   "order_date": "2022-03-28",
+   "customer_id": "C-10874",
+   "total_amount": 3235.68,
+   "status": "cancelled",
+   "order_id": "SO-57463",
+   "is_gift": true
+  },
+  {
+   "ship_date": "2023-10-07",
+   "ship_city": "Madison",
+   "ship_state": "WI",
+   "ship_postal_code": "53703",
+   "order_date": "2023-09-30",
+   "customer_id": "C-10759",
+   "notes": "Gift wrap please",
+   "total_amount": 1481.0,
+   "status": "shipped",
+   "order_id": "SO-57468",
+   "is_gift": false
+  },
+  {
+   "ship_city": "Columbus",
+   "ship_state": "OH",
+   "ship_postal_code": "43215",
+   "order_date": "2022-09-03",
+   "customer_id": "C-10666",
+   "notes": "Leave at back door",
+   "total_amount": 66.27,
+   "status": "cancelled",
+   "order_id": "SO-57471",
+   "is_gift": true
+  },
+  {
+   "ship_date": "2022-09-18",
+   "ship_city": "Denver",
+   "ship_state": "CO",
+   "ship_postal_code": "80202",
+   "order_date": "2022-09-10",
+   "customer_id": "C-10251",
+   "notes": "Gift wrap please",
+   "total_amount": 4385.63,
+   "status": "refunded",
+   "order_id": "SO-57472",
+   "is_gift": false
+  },
+  {
+   "ship_date": "2023-09-03",
+   "ship_city": "Denver",
+   "ship_state": "CO",
+   "ship_postal_code": "80202",
+   "order_date": "2023-08-30",
+   "customer_id": "C-10476",
+   "total_amount": 3342.44,
+   "status": "shipped",
+   "order_id": "SO-57476",
+   "is_gift": false
+  },
+  {
+   "ship_date": "2022-06-09",
+   "ship_city": "Austin",
+   "ship_state": "TX",
+   "ship_postal_code": "78701",
+   "order_date": "2022-06-01",
+   "customer_id": "C-10636",
+   "total_amount": 992.82,
+   "status": "shipped",
+   "order_id": "SO-57480",
+   "is_gift": false
+  },
+  {
+   "ship_date": "2024-03-23",
+   "ship_city": "Boston",
+   "ship_state": "MA",
+   "ship_postal_code": "02134",
+   "order_date": "2024-03-19",
+   "customer_id": "C-10474",
+   "notes": "Gift wrap please",
+   "total_amount": 1193.05,
+   "status": "delivered",
+   "order_id": "SO-57483",
+   "is_gift": false
+  },
+  {
+   "ship_date": "2024-08-31",
+   "ship_city": "Newark",
+   "ship_state": "NJ",
+   "ship_postal_code": "07102",
+   "order_date": "2024-08-29",
+   "customer_id": "C-10772",
+   "notes": "Fragile",
+   "total_amount": 2852.22,
+   "status": "delivered",
+   "order_id": "SO-57485",
+   "is_gift": false
+  },
+  {
+   "ship_date": "2023-03-19",
+   "ship_city": "Portland",
+   "ship_state": "OR",
+   "ship_postal_code": "97205",
+   "order_date": "2023-03-15",
+   "customer_id": "C-10397",
+   "notes": "Fragile",
+   "total_amount": 2028.22,
+   "status": "refunded",
+   "order_id": "SO-57488",
+   "is_gift": false
+  },
+  {
+   "ship_date": "2024-03-05",
+   "ship_city": "Boston",
+   "ship_state": "MA",
+   "ship_postal_code": "02134",
+   "order_date": "2024-03-02",
+   "customer_id": "C-10538",
+   "total_amount": 3841.53,
+   "status": "delivered",
+   "order_id": "SO-57491",
+   "is_gift": false
+  },
+  {
+   "ship_city": "Boston",
+   "ship_state": "MA",
+   "ship_postal_code": "02134",
+   "order_date": "2022-04-03",
+   "customer_id": "C-10777",
+   "total_amount": 2419.15,
+   "status": "cancelled",
+   "order_id": "SO-57493",
+   "is_gift": false
+  },
+  {
+   "ship_date": "2023-09-28",
+   "ship_city": "Columbus",
+   "ship_state": "OH",
+   "ship_postal_code": "43215",
+   "order_date": "2023-09-27",
+   "customer_id": "C-10137",
+   "total_amount": 3398.63,
+   "status": "shipped",
+   "order_id": "SO-57497",
+   "is_gift": false
+  },
+  {
+   "ship_date": "2025-04-06",
+   "ship_city": "Columbus",
+   "ship_state": "OH",
+   "ship_postal_code": "43215",
+   "order_date": "2025-03-31",
+   "customer_id": "C-10728",
+   "notes": "Gift wrap please",
+   "total_amount": 4111.07,
+   "status": "shipped",
+   "order_id": "SO-57500",
+   "is_gift": false
+  },
+  {
+   "ship_city": "Denver",
+   "ship_state": "CO",
+   "ship_postal_code": "80202",
+   "order_date": "2024-08-02",
+   "customer_id": "C-10835",
+   "total_amount": 1311.56,
+   "status": "cancelled",
+   "order_id": "SO-57503",
+   "is_gift": false
+  },
+  {
+   "ship_date": "2023-07-28",
+   "ship_city": "Newark",
+   "ship_state": "NJ",
+   "ship_postal_code": "07102",
+   "order_date": "2023-07-22",
+   "customer_id": "C-10113",
+   "notes": "Gift wrap please",
+   "total_amount": 2155.71,
+   "status": "delivered",
+   "order_id": "SO-57505",
+   "is_gift": false
+  },
+  {
+   "ship_city": "Raleigh",
+   "ship_state": "NC",
+   "ship_postal_code": "27601",
+   "order_date": "2023-04-10",
+   "customer_id": "C-10254",
+   "notes": "Fragile",
+   "total_amount": 754.56,
+   "status": "cancelled",
+   "order_id": "SO-57509",
+   "is_gift": false
+  },
+  {
+   "ship_city": "Denver",
+   "ship_state": "CO",
+   "ship_postal_code": "80202",
+   "order_date": "2024-04-23",
+   "customer_id": "C-10439",
+   "notes": "Leave at back door",
+   "total_amount": 1918.05,
+   "status": "pending",
+   "order_id": "SO-57513",
+   "is_gift": true
+  },
+  {
+   "ship_city": "Boston",
+   "ship_state": "MA",
+   "ship_postal_code": "02134",
+   "order_date": "2024-08-17",
+   "customer_id": "C-10388",
+   "notes": "Gift wrap please",
+   "total_amount": 3820.21,
+   "status": "cancelled",
+   "order_id": "SO-57516",
+   "is_gift": false
+  },
+  {
+   "ship_date": "2024-03-15",
+   "ship_city": "Boise",
+   "ship_state": "ID",
+   "ship_postal_code": "83702",
+   "order_date": "2024-03-12",
+   "customer_id": "C-10290",
+   "total_amount": 587.35,
+   "status": "shipped",
+   "order_id": "SO-57517",
+   "is_gift": false
+  },
+  {
+   "ship_date": "2023-09-10",
+   "ship_city": "Columbus",
+   "ship_state": "OH",
+   "ship_postal_code": "43215",
+   "order_date": "2023-09-09",
+   "customer_id": "C-10567",
+   "notes": "Leave at back door",
+   "total_amount": 3182.37,
+   "status": "refunded",
+   "order_id": "SO-57521",
+   "is_gift": false
+  },
+  {
+   "ship_city": "Fresno",
+   "ship_state": "CA",
+   "ship_postal_code": "93721",
+   "order_date": "2022-12-06",
+   "customer_id": "C-10834",
+   "notes": "Gift wrap please",
+   "total_amount": 2085.47,
+   "status": "cancelled",
+   "order_id": "SO-57524",
+   "is_gift": false
+  },
+  {
+   "ship_date": "2023-10-22",
+   "ship_city": "Columbus",
+   "ship_state": "OH",
+   "ship_postal_code": "43215",
+   "order_date": "2023-10-14",
+   "customer_id": "C-10313",
+   "total_amount": 162.74,
+   "status": "shipped",
+   "order_id": "SO-57526",
+   "is_gift": false
+  },
+  {
+   "ship_date": "2023-06-29",
+   "ship_city": "Denver",
+   "ship_state": "CO",
+   "ship_postal_code": "80202",
+   "order_date": "2023-06-24",
+   "customer_id": "C-10172",
+   "notes": "Fragile",
+   "total_amount": 4727.5,
+   "status": "refunded",
+   "order_id": "SO-57530",
+   "is_gift": false
+  },
+  {
+   "ship_city": "Portland",
+   "ship_state": "OR",
+   "ship_postal_code": "97205",
+   "order_date": "2022-03-14",
+   "customer_id": "C-10392",
+   "total_amount": 1558.91,
+   "status": "paid",
+   "order_id": "SO-57532",
+   "is_gift": false
+  },
+  {
+   "ship_city": "Boston",
+   "ship_state": "MA",
+   "ship_postal_code": "02134",
+   "order_date": "2023-08-23",
+   "customer_id": "C-10018",
+   "notes": "Leave at back door",
+   "total_amount": 2613.82,
+   "status": "pending",
+   "order_id": "SO-57536",
+   "is_gift": false
+  },
+  {
+   "ship_date": "2025-01-16",
+   "ship_city": "Tucson",
+   "ship_state": "AZ",
+   "ship_postal_code": "85701",
+   "order_date": "2025-01-09",
+   "customer_id": "C-10826",
+   "total_amount": 520.52,
+   "status": "delivered",
+   "order_id": "SO-57538",
+   "is_gift": false
+  },
+  {
+   "ship_city": "Austin",
+   "ship_state": "TX",
+   "ship_postal_code": "78701",
+   "order_date": "2024-02-25",
+   "customer_id": "C-10887",
+   "notes": "Fragile",
+   "total_amount": 1040.39,
+   "status": "pending",
+   "order_id": "SO-57542",
+   "is_gift": false
+  },
+  {
+   "ship_city": "Tucson",
+   "ship_state": "AZ",
+   "ship_postal_code": "85701",
+   "order_date": "2024-08-24",
+   "customer_id": "C-10193",
+   "total_amount": 4703.32,
+   "status": "cancelled",
+   "order_id": "SO-57545",
+   "is_gift": true
+  },
+  {
+   "ship_date": "2024-06-11",
+   "ship_city": "Newark",
+   "ship_state": "NJ",
+   "ship_postal_code": "07102",
+   "order_date": "2024-06-04",
+   "customer_id": "C-10103",
+   "notes": "Fragile",
+   "total_amount": 2178.7,
+   "status": "refunded",
+   "order_id": "SO-57549",
+   "is_gift": false
+  },
+  {
+   "ship_date": "2022-04-21",
+   "ship_city": "Portland",
+   "ship_state": "OR",
+   "ship_postal_code": "97205",
+   "order_date": "2022-04-17",
+   "customer_id": "C-10359",
+   "total_amount": 408.32,
+   "status": "delivered",
+   "order_id": "SO-57550",
+   "is_gift": false
+  },
+  {
+   "ship_date": "2023-11-14",
+   "ship_city": "Boise",
+   "ship_state": "ID",
+   "ship_postal_code": "83702",
+   "order_date": "2023-11-10",
+   "customer_id": "C-10891",
+   "notes": "Call before delivery",
+   "total_amount": 2895.94,
+   "status": "refunded",
+   "order_id": "SO-57553",
+   "is_gift": false
+  },
+  {
+   "ship_city": "Madison",
+   "ship_state": "WI",
+   "ship_postal_code": "53703",
+   "order_date": "2022-06-17",
+   "customer_id": "C-10811",
+   "notes": "Leave at back door",
+   "total_amount": 1415.94,
+   "status": "paid",
+   "order_id": "SO-57558",
+   "is_gift": false
+  },
+  {
+   "ship_date": "2025-03-10",
+   "ship_city": "Providence",
+   "ship_state": "RI",
+   "ship_postal_code": "02903",
+   "order_date": "2025-03-03",
+   "customer_id": "C-10455",
+   "total_amount": 1755.21,
+   "status": "delivered",
+   "order_id": "SO-57561",
+   "is_gift": false
+  },
+  {
+   "ship_date": "2022-12-27",
+   "ship_city": "Providence",
+   "ship_state": "RI",
+   "ship_postal_code": "02903",
+   "order_date": "2022-12-24",
+   "customer_id": "C-10000",
+   "notes": "Call before delivery",
+   "total_amount": 1489.01,
+   "status": "refunded",
+   "order_id": "SO-57562",
+   "is_gift": false
+  },
+  {
+   "ship_date": "2022-10-06",
+   "ship_city": "Denver",
+   "ship_state": "CO",
+   "ship_postal_code": "80202",
+   "order_date": "2022-10-03",
+   "customer_id": "C-10468",
+   "total_amount": 417.98,
+   "status": "refunded",
+   "order_id": "SO-57565",
+   "is_gift": false
+  }
+ ]
+}

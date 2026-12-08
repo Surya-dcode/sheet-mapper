@@ -1,0 +1,40 @@
+Company;First Name;Last Date Modified;County;Customer Price Group;City;Last Name;ZIP Code;Street;Address 2;E-Mail Address;Country/Region Code;No.;Credit Limit;Fax No.
+Quarry Hill Farms;Kofi;26.03.2025;Wisconsin;STANDARD;Madison;Alvarez;53703;5117 Dogwood Dr;;kofi.alvarez10@example.com;United States;C-10701;1.500,50;503-400-6295
+Northgate Dental;Elena;19.03.2025;Idaho;STANDARD;Boise;Chowdhury;83702;6456 Alder St;Suite 210;elena.chowdhury72@example.com;United States;C-10708;1.000,25;617-509-4872
+Northgate Dental;Kofi;11.08.2025;Massachusetts;PREMIUM;Boston;Lindqvist;02134;8608 Hawthorn Way;;kofi.lindqvist50@example.com;United States;C-10719;7.500,25;973-400-1790
+Harbor Lane Bakery;Omar;24.02.2025;Massachusetts;STANDARD;Boston;Moreau;02134;9203 Dogwood Dr;Apt 12C;omar.moreau45@example.com;United States;C-10721;1.500,25;973-411-6362
+Summit Physio;James;26.08.2025;Rhode Island;STANDARD;Providence;Larsen;02903;506 Grove Rd;Suite 210;james.larsen67@example.com;United States;C-10732;500,25;512-212-6537
+Mossbank Supply;James;12.08.2025;Colorado;STANDARD;Denver;Brennan;80202;724 Elm St;;james.brennan53@example.com;United States;C-10739;1.500,00;303-712-4853
+Northgate Dental;Maria;26.08.2025;Oregon;VIP;Portland;Haddad;97205;152 Elm St;;maria.haddad59@example.com;United States;C-10745;1.500,50;512-345-4214
+Summit Physio;Grace;27.07.2025;Oregon;STANDARD;Portland;Dubois;97205;9063 Ivy Pl;;grace.dubois30@example.com;United States;C-10752;2.500,00;512-958-3969
+Mossbank Supply;Mateo;09.08.2025;Oregon;PREMIUM;Portland;Dubois;97205;3859 Ivy Pl;Apt 3;mateo.dubois73@example.com;United States;C-10759;5.000,50;208-801-6900
+Mossbank Supply;Mateo;28.04.2025;New Jersey;STANDARD;Newark;Reyes;07102;3094 Fir Ct;Apt 3;mateo.reyes33@example.com;United States;C-10764;1.000,00;208-434-2973
+Quarry Hill Farms;Samuel;05.03.2025;Texas;SILVER;Austin;Moreau;78701;1963 Alder St;Suite 210;samuel.moreau39@example.com;United States;C-10773;500,50;401-642-5128
+Juniper & Vale;Ethan;14.05.2025;New Jersey;PREMIUM;Newark;Dubois;07102;3575 Alder St;;ethan.dubois10@example.com;United States;C-10782;500,00;503-629-3971
+Harbor Lane Bakery;James;24.07.2025;Washington;STANDARD;Spokane;Dubois;99201;3342 Alder St;;james.dubois11@example.com;United States;C-10785;500,25;617-456-6939
+Copperline Electric;Lucas;05.09.2025;North Carolina;VIP;Raleigh;Osei;27601;5049 Grove Rd;Apt 3;lucas.osei21@example.com;United States;C-10795;1.500,25;401-220-6706
+Redwood Print Co;Maria;23.09.2025;Ohio;SILVER;Columbus;Mensah;43215;1870 Birch Ave;Apt 12C;maria.mensah61@example.com;United States;C-10803;2.500,00;617-870-5374
+Northgate Dental;Maria;06.01.2025;North Carolina;VIP;Raleigh;Lindqvist;27601;2400 Fir Ct;Unit B;maria.lindqvist60@example.com;United States;C-10811;500,00;520-701-1742
+Redwood Print Co;Zara;20.01.2025;New Jersey;VIP;Newark;Kowalski;07102;1423 Juniper Blvd;Suite 210;zara.kowalski71@example.com;United States;C-10812;5.000,00;973-756-3569
+Quarry Hill Farms;Sofia;24.03.2025;Colorado;PREMIUM;Denver;Murphy;80202;683 Ivy Pl;Apt 3;sofia.murphy30@example.com;United States;C-10823;5.000,25;303-731-5705
+Bluefin Outfitters;Samuel;21.02.2025;New Jersey;SILVER;Newark;Alvarez;07102;67 Juniper Blvd;;samuel.alvarez59@example.com;United States;C-10829;2.500,25;208-667-8864
+Orchard Street Cafe;Zara;15.04.2025;Oregon;STANDARD;Portland;Fischer;97205;677 Alder St;Suite 210;zara.fischer65@example.com;United States;C-10835;1.500,00;401-724-0263
+Copperline Electric;Diego;09.07.2025;Ohio;SILVER;Columbus;Fischer;43215;2715 Dogwood Dr;;diego.fischer13@example.com;United States;C-10841;5.000,50;919-551-6723
+Mossbank Supply;Omar;22.08.2025;New Jersey;VIP;Newark;Dubois;07102;8300 Dogwood Dr;;omar.dubois28@example.com;United States;C-10850;1.000,00;303-900-3011
+Bluefin Outfitters;Sofia;20.07.2025;California;VIP;Fresno;Kim;93721;5904 Hawthorn Way;Floor 2;sofia.kim58@example.com;United States;C-10856;500,50;919-981-2005
+Summit Physio;Ava;02.07.2025;New Jersey;PREMIUM;Newark;Mensah;07102;3779 Cedar Ln;;ava.mensah83@example.com;United States;C-10863;5.000,50;512-458-4495
+Orchard Street Cafe;Samuel;15.07.2025;California;VIP;Fresno;Murphy;93721;7091 Grove Rd;;samuel.murphy10@example.com;United States;C-10870;500,00;520-262-0218
+Lantern Books;Priya;08.02.2025;Ohio;VIP;Columbus;Dubois;43215;3684 Grove Rd;Floor 2;priya.dubois10@example.com;United States;C-10875;1.000,50;520-630-5769
+Orchard Street Cafe;Sofia;25.10.2025;Texas;VIP;Austin;Garcia;78701;4429 Grove Rd;;sofia.garcia29@example.com;United States;C-10883;500,50;973-311-3677
+Quarry Hill Farms;Elena;05.06.2025;Washington;SILVER;Spokane;Novak;99201;2618 Alder St;;elena.novak10@example.com;United States;C-10890;5.000,00;520-739-3586
+Harbor Lane Bakery;Mei;20.07.2025;North Carolina;VIP;Raleigh;Kowalski;27601;4929 Alder St;;mei.kowalski92@example.com;United States;C-10900;500,25;401-417-2695
+Harbor Lane Bakery;Ava;08.03.2025;Oregon;PREMIUM;Portland;Moreau;97205;5507 Elm St;;ava.moreau32@example.com;United States;C-10906;5.000,25;503-849-3164
+Quarry Hill Farms;Hannah;29.08.2025;California;SILVER;Fresno;Kim;93721;3332 Cedar Ln;;hannah.kim20@example.com;United States;C-10911;2.500,50;919-938-3702
+Bluefin Outfitters;Lucas;16.03.2025;California;VIP;Fresno;Kim;93721;7173 Dogwood Dr;;lucas.kim78@example.com;United States;C-10922;12.000,00;608-882-6771
+Juniper & Vale;Elena;28.08.2025;Oregon;STANDARD;Portland;Murphy;97205;2333 Alder St;;elena.murphy28@example.com;United States;C-10925;7.500,00;973-978-8982
+Tidewater Marine;Ava;06.03.2025;Oregon;STANDARD;Portland;Lindqvist;97205;6298 Birch Ave;;ava.lindqvist56@example.com;United States;C-10937;500,00;401-563-3775
+Orchard Street Cafe;Samuel;17.05.2025;Georgia;PREMIUM;Savannah;Patel;31401;3368 Elm St;;samuel.patel46@example.com;United States;C-10943;1.500,00;520-903-4154
+Mossbank Supply;Mateo;07.08.2025;Texas;PREMIUM;Austin;Rossi;78701;517 Grove Rd;;mateo.rossi51@example.com;United States;C-10947;12.000,00;617-693-0044
+Lantern Books;Zara;24.05.2025;Texas;VIP;Austin;Larsen;78701;3320 Elm St;;zara.larsen21@example.com;United States;C-10953;2.500,00;608-450-4945
+Quarry Hill Farms;Kofi;14.06.2025;Rhode Island;VIP;Providence;Smith;02903;3803 Hawthorn Way;;kofi.smith75@example.com;United States;C-10965;7.500,00;401-696-7020
+Tidewater Marine;Kofi;13.02.2025;Vermont;SILVER;Burlington;Silva;05401;1421 Grove Rd;Apt 3;kofi.silva55@example.com;United States;C-10968;1.500,25;608-356-4967

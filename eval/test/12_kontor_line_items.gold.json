@@ -1,0 +1,298 @@
+{
+ "file": "12_kontor_line_items.csv",
+ "system": "kontor",
+ "entity": "line_items",
+ "columns": [
+  {
+   "source": "Line Discount %",
+   "target": "discount_pct",
+   "transform": {
+    "op": "parse_percent",
+    "decimal": ","
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Line No.",
+   "target": "line_number",
+   "transform": {
+    "op": "parse_integer",
+    "decimal": "."
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Quantity",
+   "target": "quantity",
+   "transform": {
+    "op": "parse_integer",
+    "decimal": "."
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Document No.",
+   "target": "order_id",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Item No.",
+   "target": "sku",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Unit Price Excl. VAT",
+   "target": "unit_price",
+   "transform": {
+    "op": "parse_number",
+    "decimal": ","
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Length (m)",
+   "target": "length_ft",
+   "transform": {
+    "op": "parse_unit",
+    "from": "m"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Last Date Modified",
+   "target": null,
+   "transform": null,
+   "merge_into": null
+  },
+  {
+   "source": "Salesperson Code",
+   "target": null,
+   "transform": null,
+   "merge_into": null
+  }
+ ],
+ "records": [
+  {
+   "discount_pct": 15.0,
+   "line_number": 1,
+   "quantity": 10,
+   "order_id": "SO-55330",
+   "sku": "ROPE-NY-38",
+   "unit_price": 34.1,
+   "length_ft": 29.0
+  },
+  {
+   "discount_pct": 0.0,
+   "line_number": 2,
+   "quantity": 7,
+   "order_id": "SO-55330",
+   "sku": "BRKT-ST-4",
+   "unit_price": 240.61,
+   "length_ft": 12.5
+  },
+  {
+   "discount_pct": 5.0,
+   "line_number": 3,
+   "quantity": 31,
+   "order_id": "SO-55330",
+   "sku": "LUM-2X4",
+   "unit_price": 87.55,
+   "length_ft": 12.5
+  },
+  {
+   "discount_pct": 5.0,
+   "line_number": 1,
+   "quantity": 12,
+   "order_id": "SO-55333",
+   "sku": "LUM-2X4",
+   "unit_price": 26.72,
+   "length_ft": 27.49
+  },
+  {
+   "discount_pct": 25.0,
+   "line_number": 2,
+   "quantity": 6,
+   "order_id": "SO-55333",
+   "sku": "CBL-12-2",
+   "unit_price": 169.83,
+   "length_ft": 2.49
+  },
+  {
+   "discount_pct": 25.0,
+   "line_number": 3,
+   "quantity": 29,
+   "order_id": "SO-55333",
+   "sku": "LUM-2X4",
+   "unit_price": 301.26,
+   "length_ft": 33.01
+  },
+  {
+   "discount_pct": 0.0,
+   "line_number": 1,
+   "quantity": 34,
+   "order_id": "SO-55336",
+   "sku": "HOSE-50",
+   "unit_price": 14.6,
+   "length_ft": 19.0
+  },
+  {
+   "discount_pct": 25.0,
+   "line_number": 2,
+   "quantity": 10,
+   "order_id": "SO-55336",
+   "sku": "RAIL-AL-10",
+   "unit_price": 10.38,
+   "length_ft": 27.0
+  },
+  {
+   "discount_pct": 0.0,
+   "line_number": 3,
+   "quantity": 24,
+   "order_id": "SO-55336",
+   "sku": "BRKT-ST-4",
+   "unit_price": 302.96,
+   "length_ft": 18.01
+  },
+  {
+   "discount_pct": 25.0,
+   "line_number": 1,
+   "quantity": 32,
+   "order_id": "SO-55339",
+   "sku": "CBL-12-2",
+   "unit_price": 305.26,
+   "length_ft": 35.01
+  },
+  {
+   "discount_pct": 15.0,
+   "line_number": 2,
+   "quantity": 12,
+   "order_id": "SO-55339",
+   "sku": "LUM-2X4",
+   "unit_price": 47.75,
+   "length_ft": 16.99
+  },
+  {
+   "discount_pct": 0.0,
+   "line_number": 3,
+   "quantity": 18,
+   "order_id": "SO-55339",
+   "sku": "BRKT-ST-4",
+   "unit_price": 86.26,
+   "length_ft": 5.51
+  },
+  {
+   "discount_pct": 0.0,
+   "line_number": 1,
+   "quantity": 33,
+   "order_id": "SO-55342",
+   "sku": "CBL-12-2",
+   "unit_price": 171.86,
+   "length_ft": 39.5
+  },
+  {
+   "discount_pct": 0.0,
+   "line_number": 2,
+   "quantity": 15,
+   "order_id": "SO-55342",
+   "sku": "ROPE-NY-38",
+   "unit_price": 101.25,
+   "length_ft": 2.99
+  },
+  {
+   "discount_pct": 25.0,
+   "line_number": 3,
+   "quantity": 31,
+   "order_id": "SO-55342",
+   "sku": "LUM-2X4",
+   "unit_price": 278.44,
+   "length_ft": 27.99
+  },
+  {
+   "discount_pct": 25.0,
+   "line_number": 1,
+   "quantity": 14,
+   "order_id": "SO-55345",
+   "sku": "HOSE-50",
+   "unit_price": 47.12,
+   "length_ft": 24.02
+  },
+  {
+   "discount_pct": 5.0,
+   "line_number": 2,
+   "quantity": 36,
+   "order_id": "SO-55345",
+   "sku": "ROPE-NY-38",
+   "unit_price": 264.03,
+   "length_ft": 39.01
+  },
+  {
+   "discount_pct": 25.0,
+   "line_number": 3,
+   "quantity": 8,
+   "order_id": "SO-55345",
+   "sku": "CBL-12-2",
+   "unit_price": 232.0,
+   "length_ft": 14.01
+  },
+  {
+   "discount_pct": 15.0,
+   "line_number": 1,
+   "quantity": 4,
+   "order_id": "SO-55348",
+   "sku": "TRM-OAK-08",
+   "unit_price": 210.44,
+   "length_ft": 1.51
+  },
+  {
+   "discount_pct": 25.0,
+   "line_number": 2,
+   "quantity": 9,
+   "order_id": "SO-55348",
+   "sku": "PIPE-075-CU",
+   "unit_price": 106.5,
+   "length_ft": 17.49
+  },
+  {
+   "discount_pct": 10.0,
+   "line_number": 3,
+   "quantity": 34,
+   "order_id": "SO-55348",
+   "sku": "ROPE-NY-38",
+   "unit_price": 126.08,
+   "length_ft": 10.99
+  },
+  {
+   "discount_pct": 0.0,
+   "line_number": 1,
+   "quantity": 2,
+   "order_id": "SO-55351",
+   "sku": "LUM-2X4",
+   "unit_price": 104.49,
+   "length_ft": 16.5
+  },
+  {
+   "discount_pct": 0.0,
+   "line_number": 2,
+   "quantity": 3,
+   "order_id": "SO-55351",
+   "sku": "ROPE-NY-38",
+   "unit_price": 77.68,
+   "length_ft": 6.99
+  },
+  {
+   "discount_pct": 0.0,
+   "line_number": 3,
+   "quantity": 21,
+   "order_id": "SO-55351",
+   "sku": "LUM-2X4",
+   "unit_price": 291.27,
+   "length_ft": 33.5
+  }
+ ]
+}

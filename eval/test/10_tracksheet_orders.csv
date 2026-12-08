@@ -1,0 +1,43 @@
+"Orders - updated by hand, ask Dana before editing"
+
+Notes,Ship ST,Order #,Ship Zip,Shipped On,Follow up?,Gift?,Internal Note,Fax,Cust #,Amount,Date,Ship City,Status
+,VT,SO-57702,05401,03/13/2024,Y,N,,973-923-4263,C-10546,"$1,083.43",03/06/2024,Burlington,Delivered
+Fragile,VT,SO-57704,05401,11/21/2024,N,N,,401-678-9283,C-10693,"$2,812.39",11/14/2024,Burlington,Refunded
+,RI,SO-57707,02903,,,N,vip?,503-454-2091,C-10840,"$1,964.10",07/17/2023,Providence,Paid
+,CO,SO-57709,80202,,,Y,,303-541-7301,C-10570,"$2,447.24",08/02/2024,Denver,Cancelled
+Fragile,WI,SO-57712,53703,,Y,N,call back,617-656-1245,C-10265,"$3,014.26",06/01/2024,Madison,Pending
+Call before delivery,CO,SO-57716,80202,,N,N,n/a,520-716-1411,C-10444,"$3,424.42",08/20/2024,Denver,Paid
+Gift wrap please,MA,SO-57718,02134,03/21/2024,,N,,303-547-4994,C-10673,$116.85,03/16/2024,Boston,Refunded
+Fragile,NC,SO-57721,27601,2023-04-21,,N,call back,608-238-9942,C-10131,"$3,221.63",04/20/2023,Raleigh,Shipped
+,NJ,SO-57726,07102,,Y,Y,,512-227-1536,C-10827,$789.48,09/19/2023,Newark,Cancelled
+,OR,SO-57729,97205,,N,N,n/a,401-582-1616,C-10377,"$3,386.61",09/05/2023,Portland,Pending
+,NC,SO-57730,27601,,Y,N,,973-619-1072,C-10535,"$2,233.51",04/29/2024,Raleigh,Pending
+Fragile,AZ,SO-57733,85701,08/11/2022,Y,N,,503-709-7081,C-10389,"$1,552.64",08/07/2022,Tucson,Delivered
+,AZ,SO-57738,85701,,Y,N,n/a,208-680-4983,C-10285,"$4,005.60",2024-03-16,Tucson,Cancelled
+Gift wrap please,RI,SO-57739,02903,,,N,check address,973-884-0045,C-10451,"$1,878.16",06/22/2023,Providence,Paid
+Call before delivery,MA,SO-57743,02134,,Y,N,,208-679-6207,C-10152,"$4,505.51",11/29/2024,Boston,Paid
+Fragile,OR,SO-57746,97205,,,N,check address,512-539-5028,C-10083,$174.12,02/22/2025,Portland,Pending
+Fragile,NJ,SO-57748,07102,06/21/2024,,N,n/a,512-640-7536,C-10104,"$1,951.53",06/19/2024,Newark,Refunded
+,TX,SO-57751,78701,02/16/2024,Y,Y,check address,401-511-8739,C-10817,$436.78,2024-02-08,Austin,Shipped
+Gift wrap please,CO,SO-57756,80202,,,Y,call back,617-528-0977,C-10199,"$2,905.72",06/16/2022,Denver,Pending
+,GA,SO-57758,31401,05/07/2024,Y,N,,303-950-6245,C-10600,"$1,509.48",05/03/2024,Savannah,Delivered
+Leave at back door,WA,SO-57762,99201,,,Y,check address,208-988-5332,C-10418,"$1,473.84",07/19/2022,Spokane,Cancelled
+Fragile,OR,SO-57765,97205,,Y,N,vip?,401-728-6319,C-10710,"$1,040.70",05/26/2024,Portland,Pending
+Gift wrap please,NJ,SO-57766,07102,10/21/2024,,N,,608-219-8648,C-10588,$114.41,10/14/2024,Newark,Shipped
+Gift wrap please,NJ,SO-57771,07102,02/03/2025,Y,N,call back,520-760-1052,C-10657,$462.66,02/01/2025,Newark,Shipped
+Gift wrap please,CO,SO-57773,80202,,N,N,vip?,973-754-0662,C-10520,"$3,998.08",01/26/2024,Denver,Pending
+Gift wrap please,WI,SO-57777,53703,05/26/2023,,N,vip?,401-323-3551,C-10280,"$4,753.16",05/22/2023,Madison,Delivered
+Leave at back door,GA,SO-57780,31401,,N,N,vip?,512-255-4231,C-10663,$624.86,02/22/2023,Savannah,Paid
+,OR,SO-57781,97205,06/17/2023,,N,check address,608-332-3033,C-10369,"$3,314.99",06/12/2023,Portland,Refunded
+,RI,SO-57786,02903,12/28/2022,,Y,check address,401-482-4122,C-10098,"$3,175.25",12/23/2022,Providence,Refunded
+,OH,SO-57788,43215,12/22/2024,N,N,vip?,303-911-0333,C-10044,"$4,599.21",12/18/2024,Columbus,Refunded
+,AZ,SO-57792,85701,02/10/2023,Y,N,,608-300-4617,C-10712,"$1,938.45",02/05/2023,Tucson,Shipped
+Fragile,AZ,SO-57793,85701,01/26/2023,,N,vip?,401-309-1521,C-10524,"$4,764.39",01/20/2023,Tucson,Delivered
+Gift wrap please,OR,SO-57798,97205,05/11/2023,Y,N,call back,503-883-6573,C-10077,"$4,002.24",05/08/2023,Portland,Refunded
+Call before delivery,CA,SO-57800,93721,08/04/2024,N,N,n/a,401-319-0509,C-10319,"$4,722.83",07/29/2024,Fresno,Delivered
+,,,,,,,,,,,,,
+Call before delivery,GA,SO-57802,31401,01/24/2025,N,N,n/a,608-664-8711,C-10174,$757.35,01/22/2025,Savannah,Refunded
+Fragile,RI,SO-57807,02903,,N,N,call back,973-628-4623,C-10158,$699.18,11/21/2023,Providence,Pending
+,VT,SO-57809,05401,11/10/2023,N,N,,303-853-7874,C-10084,$998.09,11/05/2023,Burlington,Shipped
+Call before delivery,CO,SO-57811,80202,02/25/2024,Y,Y,,503-780-7274,C-10451,"$3,777.09",02/18/2024,Denver,Delivered
+TOTAL,,,,,,,,,,"$88,630.24",,,

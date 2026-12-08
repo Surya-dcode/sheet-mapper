@@ -1,0 +1,48 @@
+"Customers - updated by hand, ask Dana before editing"
+
+Cust #,Company / Org,Location,Active?,Cust Nm,Tier,E-mail,Follow up?,Last Contacted,Customer Since,Fax,Phone (w/ ext)
+C-23303,Redwood Print Co,"Boston, MA 02134",Y,Ravi Larsen,Silver,ravi.larsen20@example.com,N,02/20/2025,07/25/2023,512-595-8005,(503) 345-0156
+C-23308,Orchard Street Cafe,"Burlington, VT 05401",N,Ines Smith,Platinum,ines.smith84@example.com,Y,07/12/2025,10/16/2022,973-237-9413,(503) 541-1731
+C-23316,Copperline Electric,"Columbus, OH 43215",Y,Diego Kim,Bronze,diego.kim21@example.com,Y,05/22/2025,03/13/2024,208-587-5277,(512) 260-7377
+C-23322,Bluefin Outfitters,"Burlington, VT 05401",Y,Ava Chowdhury,Silver,ava.chowdhury43@example.com,Y,06/21/2025,2025-01-11,973-850-3638,(208) 719-5429
+C-23328,Orchard Street Cafe,"Austin, TX 78701",Y,Elena Smith,Bronze,elena.smith12@example.com,Y,01/13/2025,02/19/2022,520-805-4567,(973) 827-0569
+C-23341,Summit Physio,"Denver, CO 80202",Y,Noah Moreau,Platinum,noah.moreau43@example.com,,07/25/2025,09/05/2022,401-962-6493,(617) 284-3303
+C-23346,Mossbank Supply,"Fresno, CA 93721",N,Liam Alvarez,Bronze,liam.alvarez63@example.com,,09/30/2025,01/26/2022,617-839-4100,(503) 587-7379 ext. 123
+C-23350,Lantern Books,"Boston, MA 02134",Y,Elena Dubois,Gold,elena.dubois66@example.com,Y,04/18/2025,05/12/2023,919-549-3534,(303) 979-4689
+C-23356,Copperline Electric,"Columbus, OH 43215",Y,Sofia Osei,Platinum,sofia.osei17@example.com,N,01/13/2025,01/22/2024,617-301-9959,(919) 396-8494
+C-23365,Harbor Lane Bakery,"Spokane, WA 99201",Y,Lucas Kowalski,Gold,lucas.kowalski26@example.com,Y,09/25/2025,2025-02-04,503-982-5484,(208) 481-3837
+C-23373,Harbor Lane Bakery,"Austin, TX 78701",Y,Ava Osei,Gold,ava.osei58@example.com,N,10/26/2025,05/05/2023,608-370-5560,(303) 228-0080
+C-23382,Mossbank Supply,"Newark, NJ 07102",Y,Sofia Brennan,Bronze,sofia.brennan30@example.com,Y,08/21/2025,2023-01-19,208-769-1602,(401) 819-5956 ext. 282
+C-23384,Redwood Print Co,"Newark, NJ 07102",N,Omar Silva,Bronze,omar.silva53@example.com,Y,03/20/2025,10/04/2024,303-286-9093,(973) 675-0488
+C-23395,Summit Physio,"Boston, MA 02134",Y,Kofi Silva,Bronze,kofi.silva91@example.com,,10/08/2025,09/22/2022,512-508-3298,(512) 228-3497
+C-23401,Northgate Dental,"Denver, CO 80202",Y,Nora Smith,Silver,nora.smith29@example.com,Y,03/17/2025,10/08/2022,503-764-3065,(608) 273-5508
+,,,,,,,,,,,
+C-23411,Tidewater Marine,"Fresno, CA 93721",Y,Kofi Smith,Platinum,kofi.smith86@example.com,N,03/29/2025,06/18/2023,919-353-5522,(208) 934-1508 ext. 264
+C-23416,Northgate Dental,"Columbus, OH 43215",N,Ethan Rossi,Gold,ethan.rossi94@example.com,N,07/15/2025,07/31/2023,208-203-4881,(208) 609-0793
+C-23423,Copperline Electric,"Portland, OR 97205",N,Priya Dubois,Platinum,priya.dubois60@example.com,Y,08/24/2025,01/29/2023,617-898-5424,(208) 499-9221
+C-23431,Orchard Street Cafe,"Denver, CO 80202",Y,Aisha Brennan,Gold,aisha.brennan10@example.com,,10/11/2025,02/18/2022,608-291-1595,(401) 226-9526
+C-23435,Quarry Hill Farms,"Denver, CO 80202",Y,Aisha Larsen,Bronze,aisha.larsen14@example.com,Y,01/19/2025,04/03/2023,208-371-8547,(617) 517-1882
+C-23445,Lantern Books,"Raleigh, NC 27601",N,Zara Tanaka,Gold,zara.tanaka24@example.com,,04/15/2025,04/02/2022,512-860-0420,(520) 385-2266
+C-23449,Juniper & Vale,"Providence, RI 02903",Y,Zara Novak,Platinum,zara.novak89@example.com,Y,04/14/2025,06/22/2024,503-802-7696,(208) 763-8432 ext. 267
+C-23458,Redwood Print Co,"Burlington, VT 05401",N,Nora Rossi,Silver,nora.rossi32@example.com,Y,06/20/2025,09/12/2024,919-819-2403,(303) 880-2031
+,,,,,,,,,,,
+C-23463,Copperline Electric,"Austin, TX 78701",Y,Hannah Chowdhury,Silver,hannah.chowdhury35@example.com,Y,03/02/2025,07/09/2022,503-324-3945,(208) 557-3710
+C-23472,Copperline Electric,"Savannah, GA 31401",N,Diego Okafor,Gold,diego.okafor90@example.com,N,09/02/2025,06/01/2023,520-349-9478,(617) 660-0904 ext. 19
+C-23475,Bluefin Outfitters,"Portland, OR 97205",Y,Priya Dubois,Gold,priya.dubois23@example.com,N,05/16/2025,05/17/2023,520-461-4738,(512) 788-2233
+C-23486,Northgate Dental,"Raleigh, NC 27601",N,Liam Tanaka,Bronze,liam.tanaka83@example.com,,02/13/2025,01/25/2024,520-960-3097,(973) 932-3701
+C-23493,Redwood Print Co,"Columbus, OH 43215",N,Samuel Larsen,Platinum,samuel.larsen23@example.com,,07/26/2025,02/11/2024,617-704-6675,(303) 327-8728
+C-23498,Orchard Street Cafe,"Spokane, WA 99201",N,Maria Nguyen,Platinum,maria.nguyen11@example.com,N,01/22/2025,07/10/2022,520-495-7463,(303) 676-4974 ext. 398
+C-23508,Quarry Hill Farms,"Spokane, WA 99201",N,Diego Fischer,Platinum,diego.fischer91@example.com,,03/11/2025,08/27/2024,208-212-8793,(208) 939-8561 ext. 214
+C-23511,Redwood Print Co,"Burlington, VT 05401",N,Priya Alvarez,Gold,priya.alvarez28@example.com,N,01/08/2025,02/24/2024,617-711-7764,(617) 455-2816
+C-23522,Orchard Street Cafe,"Austin, TX 78701",Y,Diego Nguyen,Platinum,diego.nguyen66@example.com,Y,01/28/2025,11/11/2023,503-556-1699,(401) 705-9797 ext. 40
+,,,,,,,,,,,
+C-23529,Juniper & Vale,"Raleigh, NC 27601",Y,Liam Dubois,Bronze,liam.dubois17@example.com,Y,04/23/2025,06/22/2024,973-926-1289,(919) 277-7996
+C-23535,Lantern Books,"Austin, TX 78701",N,Liam Garcia,Bronze,liam.garcia58@example.com,N,07/08/2025,02/25/2022,520-906-3908,(503) 661-0011
+C-23543,Quarry Hill Farms,"Fresno, CA 93721",Y,Chen Garcia,Silver,chen.garcia48@example.com,Y,08/27/2025,03/10/2023,401-249-3485,(303) 367-6469
+C-23546,Quarry Hill Farms,"Columbus, OH 43215",Y,Nora Garcia,Gold,nora.garcia63@example.com,,10/14/2025,05/07/2024,401-248-0248,(512) 443-7237
+C-23554,Mossbank Supply,"Austin, TX 78701",Y,Aisha Chowdhury,Gold,aisha.chowdhury16@example.com,Y,10/27/2025,05/25/2024,520-814-1974,(973) 691-3266
+C-23562,Summit Physio,"Boston, MA 02134",Y,Sofia Smith,Bronze,sofia.smith52@example.com,,05/25/2025,07/12/2023,401-326-4046,(520) 305-2714 ext. 271
+C-23568,Copperline Electric,"Madison, WI 53703",N,Sofia Larsen,Silver,sofia.larsen43@example.com,,07/19/2025,03/28/2022,208-890-5080,(503) 403-2949
+C-23576,Orchard Street Cafe,"Austin, TX 78701",Y,Sofia Haddad,Silver,sofia.haddad44@example.com,,01/10/2025,04/09/2022,303-883-7592,(520) 291-6880
+C-23584,Summit Physio,"Newark, NJ 07102",Y,Ines Fischer,Platinum,ines.fischer44@example.com,Y,06/15/2025,01/18/2025,401-784-4020,(303) 959-5773
+C-23588,Tidewater Marine,"Spokane, WA 99201",Y,Ava Kowalski,Gold,ava.kowalski83@example.com,,10/26/2025,06/19/2024,608-619-5174,(608) 582-4948

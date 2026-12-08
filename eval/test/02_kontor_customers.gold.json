@@ -1,0 +1,670 @@
+{
+ "file": "02_kontor_customers.csv",
+ "system": "kontor",
+ "entity": "customers",
+ "columns": [
+  {
+   "source": "Company",
+   "target": "company",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "First Name",
+   "target": "first_name",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Last Date Modified",
+   "target": null,
+   "transform": null,
+   "merge_into": null
+  },
+  {
+   "source": "County",
+   "target": "state",
+   "transform": {
+    "op": "map_enum"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Customer Price Group",
+   "target": "tier",
+   "transform": {
+    "op": "map_enum"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "City",
+   "target": "city",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Last Name",
+   "target": "last_name",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "ZIP Code",
+   "target": "postal_code",
+   "transform": {
+    "op": "parse_zip"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Street",
+   "target": "street",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Address 2",
+   "target": "street",
+   "transform": null,
+   "merge_into": "street"
+  },
+  {
+   "source": "E-Mail Address",
+   "target": "email",
+   "transform": {
+    "op": "parse_email"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Country/Region Code",
+   "target": "country",
+   "transform": {
+    "op": "map_enum"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "No.",
+   "target": "customer_id",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Credit Limit",
+   "target": "credit_limit",
+   "transform": {
+    "op": "parse_number",
+    "decimal": ","
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Fax No.",
+   "target": null,
+   "transform": null,
+   "merge_into": null
+  }
+ ],
+ "records": [
+  {
+   "company": "Quarry Hill Farms",
+   "first_name": "Kofi",
+   "state": "WI",
+   "tier": "bronze",
+   "city": "Madison",
+   "last_name": "Alvarez",
+   "postal_code": "53703",
+   "street": "5117 Dogwood Dr",
+   "email": "kofi.alvarez10@example.com",
+   "country": "US",
+   "customer_id": "C-10701",
+   "credit_limit": 1500.5
+  },
+  {
+   "company": "Northgate Dental",
+   "first_name": "Elena",
+   "state": "ID",
+   "tier": "bronze",
+   "city": "Boise",
+   "last_name": "Chowdhury",
+   "postal_code": "83702",
+   "street": "6456 Alder St Suite 210",
+   "email": "elena.chowdhury72@example.com",
+   "country": "US",
+   "customer_id": "C-10708",
+   "credit_limit": 1000.25
+  },
+  {
+   "company": "Northgate Dental",
+   "first_name": "Kofi",
+   "state": "MA",
+   "tier": "gold",
+   "city": "Boston",
+   "last_name": "Lindqvist",
+   "postal_code": "02134",
+   "street": "8608 Hawthorn Way",
+   "email": "kofi.lindqvist50@example.com",
+   "country": "US",
+   "customer_id": "C-10719",
+   "credit_limit": 7500.25
+  },
+  {
+   "company": "Harbor Lane Bakery",
+   "first_name": "Omar",
+   "state": "MA",
+   "tier": "bronze",
+   "city": "Boston",
+   "last_name": "Moreau",
+   "postal_code": "02134",
+   "street": "9203 Dogwood Dr Apt 12C",
+   "email": "omar.moreau45@example.com",
+   "country": "US",
+   "customer_id": "C-10721",
+   "credit_limit": 1500.25
+  },
+  {
+   "company": "Summit Physio",
+   "first_name": "James",
+   "state": "RI",
+   "tier": "bronze",
+   "city": "Providence",
+   "last_name": "Larsen",
+   "postal_code": "02903",
+   "street": "506 Grove Rd Suite 210",
+   "email": "james.larsen67@example.com",
+   "country": "US",
+   "customer_id": "C-10732",
+   "credit_limit": 500.25
+  },
+  {
+   "company": "Mossbank Supply",
+   "first_name": "James",
+   "state": "CO",
+   "tier": "bronze",
+   "city": "Denver",
+   "last_name": "Brennan",
+   "postal_code": "80202",
+   "street": "724 Elm St",
+   "email": "james.brennan53@example.com",
+   "country": "US",
+   "customer_id": "C-10739",
+   "credit_limit": 1500
+  },
+  {
+   "company": "Northgate Dental",
+   "first_name": "Maria",
+   "state": "OR",
+   "tier": "platinum",
+   "city": "Portland",
+   "last_name": "Haddad",
+   "postal_code": "97205",
+   "street": "152 Elm St",
+   "email": "maria.haddad59@example.com",
+   "country": "US",
+   "customer_id": "C-10745",
+   "credit_limit": 1500.5
+  },
+  {
+   "company": "Summit Physio",
+   "first_name": "Grace",
+   "state": "OR",
+   "tier": "bronze",
+   "city": "Portland",
+   "last_name": "Dubois",
+   "postal_code": "97205",
+   "street": "9063 Ivy Pl",
+   "email": "grace.dubois30@example.com",
+   "country": "US",
+   "customer_id": "C-10752",
+   "credit_limit": 2500
+  },
+  {
+   "company": "Mossbank Supply",
+   "first_name": "Mateo",
+   "state": "OR",
+   "tier": "gold",
+   "city": "Portland",
+   "last_name": "Dubois",
+   "postal_code": "97205",
+   "street": "3859 Ivy Pl Apt 3",
+   "email": "mateo.dubois73@example.com",
+   "country": "US",
+   "customer_id": "C-10759",
+   "credit_limit": 5000.5
+  },
+  {
+   "company": "Mossbank Supply",
+   "first_name": "Mateo",
+   "state": "NJ",
+   "tier": "bronze",
+   "city": "Newark",
+   "last_name": "Reyes",
+   "postal_code": "07102",
+   "street": "3094 Fir Ct Apt 3",
+   "email": "mateo.reyes33@example.com",
+   "country": "US",
+   "customer_id": "C-10764",
+   "credit_limit": 1000
+  },
+  {
+   "company": "Quarry Hill Farms",
+   "first_name": "Samuel",
+   "state": "TX",
+   "tier": "silver",
+   "city": "Austin",
+   "last_name": "Moreau",
+   "postal_code": "78701",
+   "street": "1963 Alder St Suite 210",
+   "email": "samuel.moreau39@example.com",
+   "country": "US",
+   "customer_id": "C-10773",
+   "credit_limit": 500.5
+  },
+  {
+   "company": "Juniper & Vale",
+   "first_name": "Ethan",
+   "state": "NJ",
+   "tier": "gold",
+   "city": "Newark",
+   "last_name": "Dubois",
+   "postal_code": "07102",
+   "street": "3575 Alder St",
+   "email": "ethan.dubois10@example.com",
+   "country": "US",
+   "customer_id": "C-10782",
+   "credit_limit": 500
+  },
+  {
+   "company": "Harbor Lane Bakery",
+   "first_name": "James",
+   "state": "WA",
+   "tier": "bronze",
+   "city": "Spokane",
+   "last_name": "Dubois",
+   "postal_code": "99201",
+   "street": "3342 Alder St",
+   "email": "james.dubois11@example.com",
+   "country": "US",
+   "customer_id": "C-10785",
+   "credit_limit": 500.25
+  },
+  {
+   "company": "Copperline Electric",
+   "first_name": "Lucas",
+   "state": "NC",
+   "tier": "platinum",
+   "city": "Raleigh",
+   "last_name": "Osei",
+   "postal_code": "27601",
+   "street": "5049 Grove Rd Apt 3",
+   "email": "lucas.osei21@example.com",
+   "country": "US",
+   "customer_id": "C-10795",
+   "credit_limit": 1500.25
+  },
+  {
+   "company": "Redwood Print Co",
+   "first_name": "Maria",
+   "state": "OH",
+   "tier": "silver",
+   "city": "Columbus",
+   "last_name": "Mensah",
+   "postal_code": "43215",
+   "street": "1870 Birch Ave Apt 12C",
+   "email": "maria.mensah61@example.com",
+   "country": "US",
+   "customer_id": "C-10803",
+   "credit_limit": 2500
+  },
+  {
+   "company": "Northgate Dental",
+   "first_name": "Maria",
+   "state": "NC",
+   "tier": "platinum",
+   "city": "Raleigh",
+   "last_name": "Lindqvist",
+   "postal_code": "27601",
+   "street": "2400 Fir Ct Unit B",
+   "email": "maria.lindqvist60@example.com",
+   "country": "US",
+   "customer_id": "C-10811",
+   "credit_limit": 500
+  },
+  {
+   "company": "Redwood Print Co",
+   "first_name": "Zara",
+   "state": "NJ",
+   "tier": "platinum",
+   "city": "Newark",
+   "last_name": "Kowalski",
+   "postal_code": "07102",
+   "street": "1423 Juniper Blvd Suite 210",
+   "email": "zara.kowalski71@example.com",
+   "country": "US",
+   "customer_id": "C-10812",
+   "credit_limit": 5000
+  },
+  {
+   "company": "Quarry Hill Farms",
+   "first_name": "Sofia",
+   "state": "CO",
+   "tier": "gold",
+   "city": "Denver",
+   "last_name": "Murphy",
+   "postal_code": "80202",
+   "street": "683 Ivy Pl Apt 3",
+   "email": "sofia.murphy30@example.com",
+   "country": "US",
+   "customer_id": "C-10823",
+   "credit_limit": 5000.25
+  },
+  {
+   "company": "Bluefin Outfitters",
+   "first_name": "Samuel",
+   "state": "NJ",
+   "tier": "silver",
+   "city": "Newark",
+   "last_name": "Alvarez",
+   "postal_code": "07102",
+   "street": "67 Juniper Blvd",
+   "email": "samuel.alvarez59@example.com",
+   "country": "US",
+   "customer_id": "C-10829",
+   "credit_limit": 2500.25
+  },
+  {
+   "company": "Orchard Street Cafe",
+   "first_name": "Zara",
+   "state": "OR",
+   "tier": "bronze",
+   "city": "Portland",
+   "last_name": "Fischer",
+   "postal_code": "97205",
+   "street": "677 Alder St Suite 210",
+   "email": "zara.fischer65@example.com",
+   "country": "US",
+   "customer_id": "C-10835",
+   "credit_limit": 1500
+  },
+  {
+   "company": "Copperline Electric",
+   "first_name": "Diego",
+   "state": "OH",
+   "tier": "silver",
+   "city": "Columbus",
+   "last_name": "Fischer",
+   "postal_code": "43215",
+   "street": "2715 Dogwood Dr",
+   "email": "diego.fischer13@example.com",
+   "country": "US",
+   "customer_id": "C-10841",
+   "credit_limit": 5000.5
+  },
+  {
+   "company": "Mossbank Supply",
+   "first_name": "Omar",
+   "state": "NJ",
+   "tier": "platinum",
+   "city": "Newark",
+   "last_name": "Dubois",
+   "postal_code": "07102",
+   "street": "8300 Dogwood Dr",
+   "email": "omar.dubois28@example.com",
+   "country": "US",
+   "customer_id": "C-10850",
+   "credit_limit": 1000
+  },
+  {
+   "company": "Bluefin Outfitters",
+   "first_name": "Sofia",
+   "state": "CA",
+   "tier": "platinum",
+   "city": "Fresno",
+   "last_name": "Kim",
+   "postal_code": "93721",
+   "street": "5904 Hawthorn Way Floor 2",
+   "email": "sofia.kim58@example.com",
+   "country": "US",
+   "customer_id": "C-10856",
+   "credit_limit": 500.5
+  },
+  {
+   "company": "Summit Physio",
+   "first_name": "Ava",
+   "state": "NJ",
+   "tier": "gold",
+   "city": "Newark",
+   "last_name": "Mensah",
+   "postal_code": "07102",
+   "street": "3779 Cedar Ln",
+   "email": "ava.mensah83@example.com",
+   "country": "US",
+   "customer_id": "C-10863",
+   "credit_limit": 5000.5
+  },
+  {
+   "company": "Orchard Street Cafe",
+   "first_name": "Samuel",
+   "state": "CA",
+   "tier": "platinum",
+   "city": "Fresno",
+   "last_name": "Murphy",
+   "postal_code": "93721",
+   "street": "7091 Grove Rd",
+   "email": "samuel.murphy10@example.com",
+   "country": "US",
+   "customer_id": "C-10870",
+   "credit_limit": 500
+  },
+  {
+   "company": "Lantern Books",
+   "first_name": "Priya",
+   "state": "OH",
+   "tier": "platinum",
+   "city": "Columbus",
+   "last_name": "Dubois",
+   "postal_code": "43215",
+   "street": "3684 Grove Rd Floor 2",
+   "email": "priya.dubois10@example.com",
+   "country": "US",
+   "customer_id": "C-10875",
+   "credit_limit": 1000.5
+  },
+  {
+   "company": "Orchard Street Cafe",
+   "first_name": "Sofia",
+   "state": "TX",
+   "tier": "platinum",
+   "city": "Austin",
+   "last_name": "Garcia",
+   "postal_code": "78701",
+   "street": "4429 Grove Rd",
+   "email": "sofia.garcia29@example.com",
+   "country": "US",
+   "customer_id": "C-10883",
+   "credit_limit": 500.5
+  },
+  {
+   "company": "Quarry Hill Farms",
+   "first_name": "Elena",
+   "state": "WA",
+   "tier": "silver",
+   "city": "Spokane",
+   "last_name": "Novak",
+   "postal_code": "99201",
+   "street": "2618 Alder St",
+   "email": "elena.novak10@example.com",
+   "country": "US",
+   "customer_id": "C-10890",
+   "credit_limit": 5000
+  },
+  {
+   "company": "Harbor Lane Bakery",
+   "first_name": "Mei",
+   "state": "NC",
+   "tier": "platinum",
+   "city": "Raleigh",
+   "last_name": "Kowalski",
+   "postal_code": "27601",
+   "street": "4929 Alder St",
+   "email": "mei.kowalski92@example.com",
+   "country": "US",
+   "customer_id": "C-10900",
+   "credit_limit": 500.25
+  },
+  {
+   "company": "Harbor Lane Bakery",
+   "first_name": "Ava",
+   "state": "OR",
+   "tier": "gold",
+   "city": "Portland",
+   "last_name": "Moreau",
+   "postal_code": "97205",
+   "street": "5507 Elm St",
+   "email": "ava.moreau32@example.com",
+   "country": "US",
+   "customer_id": "C-10906",
+   "credit_limit": 5000.25
+  },
+  {
+   "company": "Quarry Hill Farms",
+   "first_name": "Hannah",
+   "state": "CA",
+   "tier": "silver",
+   "city": "Fresno",
+   "last_name": "Kim",
+   "postal_code": "93721",
+   "street": "3332 Cedar Ln",
+   "email": "hannah.kim20@example.com",
+   "country": "US",
+   "customer_id": "C-10911",
+   "credit_limit": 2500.5
+  },
+  {
+   "company": "Bluefin Outfitters",
+   "first_name": "Lucas",
+   "state": "CA",
+   "tier": "platinum",
+   "city": "Fresno",
+   "last_name": "Kim",
+   "postal_code": "93721",
+   "street": "7173 Dogwood Dr",
+   "email": "lucas.kim78@example.com",
+   "country": "US",
+   "customer_id": "C-10922",
+   "credit_limit": 12000
+  },
+  {
+   "company": "Juniper & Vale",
+   "first_name": "Elena",
+   "state": "OR",
+   "tier": "bronze",
+   "city": "Portland",
+   "last_name": "Murphy",
+   "postal_code": "97205",
+   "street": "2333 Alder St",
+   "email": "elena.murphy28@example.com",
+   "country": "US",
+   "customer_id": "C-10925",
+   "credit_limit": 7500
+  },
+  {
+   "company": "Tidewater Marine",
+   "first_name": "Ava",
+   "state": "OR",
+   "tier": "bronze",
+   "city": "Portland",
+   "last_name": "Lindqvist",
+   "postal_code": "97205",
+   "street": "6298 Birch Ave",
+   "email": "ava.lindqvist56@example.com",
+   "country": "US",
+   "customer_id": "C-10937",
+   "credit_limit": 500
+  },
+  {
+   "company": "Orchard Street Cafe",
+   "first_name": "Samuel",
+   "state": "GA",
+   "tier": "gold",
+   "city": "Savannah",
+   "last_name": "Patel",
+   "postal_code": "31401",
+   "street": "3368 Elm St",
+   "email": "samuel.patel46@example.com",
+   "country": "US",
+   "customer_id": "C-10943",
+   "credit_limit": 1500
+  },
+  {
+   "company": "Mossbank Supply",
+   "first_name": "Mateo",
+   "state": "TX",
+   "tier": "gold",
+   "city": "Austin",
+   "last_name": "Rossi",
+   "postal_code": "78701",
+   "street": "517 Grove Rd",
+   "email": "mateo.rossi51@example.com",
+   "country": "US",
+   "customer_id": "C-10947",
+   "credit_limit": 12000
+  },
+  {
+   "company": "Lantern Books",
+   "first_name": "Zara",
+   "state": "TX",
+   "tier": "platinum",
+   "city": "Austin",
+   "last_name": "Larsen",
+   "postal_code": "78701",
+   "street": "3320 Elm St",
+   "email": "zara.larsen21@example.com",
+   "country": "US",
+   "customer_id": "C-10953",
+   "credit_limit": 2500
+  },
+  {
+   "company": "Quarry Hill Farms",
+   "first_name": "Kofi",
+   "state": "RI",
+   "tier": "platinum",
+   "city": "Providence",
+   "last_name": "Smith",
+   "postal_code": "02903",
+   "street": "3803 Hawthorn Way",
+   "email": "kofi.smith75@example.com",
+   "country": "US",
+   "customer_id": "C-10965",
+   "credit_limit": 7500
+  },
+  {
+   "company": "Tidewater Marine",
+   "first_name": "Kofi",
+   "state": "VT",
+   "tier": "silver",
+   "city": "Burlington",
+   "last_name": "Silva",
+   "postal_code": "05401",
+   "street": "1421 Grove Rd Apt 3",
+   "email": "kofi.silva55@example.com",
+   "country": "US",
+   "customer_id": "C-10968",
+   "credit_limit": 1500.25
+  }
+ ]
+}

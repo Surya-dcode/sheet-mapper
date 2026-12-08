@@ -1,0 +1,65 @@
+{
+ "seed": 1,
+ "files": [
+  {
+   "file": "01_shoplane_customers.csv",
+   "gold": "01_shoplane_customers.gold.json"
+  },
+  {
+   "file": "02_kontor_customers.csv",
+   "gold": "02_kontor_customers.gold.json"
+  },
+  {
+   "file": "03_fieldbook_customers.xlsx",
+   "gold": "03_fieldbook_customers.gold.json"
+  },
+  {
+   "file": "04_oldcrm_customers.csv",
+   "gold": "04_oldcrm_customers.gold.json"
+  },
+  {
+   "file": "05_tracksheet_customers.csv",
+   "gold": "05_tracksheet_customers.gold.json"
+  },
+  {
+   "file": "06_shoplane_orders.csv",
+   "gold": "06_shoplane_orders.gold.json"
+  },
+  {
+   "file": "07_kontor_orders.csv",
+   "gold": "07_kontor_orders.gold.json"
+  },
+  {
+   "file": "08_fieldbook_orders.xlsx",
+   "gold": "08_fieldbook_orders.gold.json"
+  },
+  {
+   "file": "09_oldcrm_orders.csv",
+   "gold": "09_oldcrm_orders.gold.json"
+  },
+  {
+   "file": "10_tracksheet_orders.csv",
+   "gold": "10_tracksheet_orders.gold.json"
+  },
+  {
+   "file": "11_shoplane_line_items.csv",
+   "gold": "11_shoplane_line_items.gold.json"
+  },
+  {
+   "file": "12_kontor_line_items.csv",
+   "gold": "12_kontor_line_items.gold.json"
+  },
+  {
+   "file": "13_fieldbook_line_items.xlsx",
+   "gold": "13_fieldbook_line_items.gold.json"
+  },
+  {
+   "file": "14_oldcrm_line_items.csv",
+   "gold": "14_oldcrm_line_items.gold.json"
+  },
+  {
+   "file": "15_tracksheet_line_items.csv",
+   "gold": "15_tracksheet_line_items.gold.json"
+  }
+ ]
+}

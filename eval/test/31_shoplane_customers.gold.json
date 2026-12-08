@@ -1,0 +1,396 @@
+{
+ "file": "31_shoplane_customers.csv",
+ "system": "shoplane",
+ "entity": "customers",
+ "columns": [
+  {
+   "source": "country_code",
+   "target": "country",
+   "transform": {
+    "op": "map_enum"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "company",
+   "target": "company",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "customer_tier",
+   "target": "tier",
+   "transform": {
+    "op": "map_enum"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "full_name",
+   "target": "full_name",
+   "transform": {
+    "op": "split_name",
+    "order": "first_last"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "updated_at",
+   "target": null,
+   "transform": null,
+   "merge_into": null
+  },
+  {
+   "source": "accepts_marketing_active",
+   "target": "is_active",
+   "transform": {
+    "op": "parse_bool"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "fax",
+   "target": null,
+   "transform": null,
+   "merge_into": null
+  },
+  {
+   "source": "address1",
+   "target": "street",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "address2",
+   "target": "street",
+   "transform": null,
+   "merge_into": "street"
+  },
+  {
+   "source": "admin_graphql_id",
+   "target": null,
+   "transform": null,
+   "merge_into": null
+  },
+  {
+   "source": "signup_date",
+   "target": "created_at",
+   "transform": {
+    "op": "parse_date",
+    "format": "%Y-%m-%d"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "id",
+   "target": "customer_id",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  }
+ ],
+ "records": [
+  {
+   "country": "US",
+   "company": "Quarry Hill Farms",
+   "tier": "gold",
+   "first_name": "Zara",
+   "last_name": "Fischer",
+   "is_active": true,
+   "street": "7429 Ivy Pl",
+   "created_at": "2024-12-10",
+   "customer_id": "C-31002"
+  },
+  {
+   "country": "US",
+   "company": "Juniper & Vale",
+   "tier": "bronze",
+   "first_name": "Hannah",
+   "last_name": "Haddad",
+   "is_active": true,
+   "street": "3569 Cedar Ln",
+   "created_at": "2023-04-11",
+   "customer_id": "C-31013"
+  },
+  {
+   "country": "US",
+   "company": "Orchard Street Cafe",
+   "tier": "gold",
+   "first_name": "Ava",
+   "last_name": "Tanaka",
+   "is_active": true,
+   "street": "3591 Birch Ave",
+   "created_at": "2024-05-12",
+   "customer_id": "C-31020"
+  },
+  {
+   "country": "US",
+   "company": "Bluefin Outfitters",
+   "tier": "gold",
+   "first_name": "Sofia",
+   "last_name": "Murphy",
+   "is_active": true,
+   "street": "5211 Ivy Pl Suite 210",
+   "created_at": "2025-03-23",
+   "customer_id": "C-31022"
+  },
+  {
+   "country": "US",
+   "company": "Quarry Hill Farms",
+   "tier": "gold",
+   "first_name": "Grace",
+   "last_name": "Patel",
+   "is_active": true,
+   "street": "5625 Juniper Blvd Unit B",
+   "created_at": "2022-08-21",
+   "customer_id": "C-31033"
+  },
+  {
+   "country": "US",
+   "company": "Juniper & Vale",
+   "tier": "platinum",
+   "first_name": "Diego",
+   "last_name": "Lindqvist",
+   "is_active": true,
+   "street": "7190 Fir Ct",
+   "created_at": "2022-03-12",
+   "customer_id": "C-31041"
+  },
+  {
+   "country": "US",
+   "company": "Redwood Print Co",
+   "tier": "bronze",
+   "first_name": "Chen",
+   "last_name": "Dubois",
+   "is_active": true,
+   "street": "4614 Juniper Blvd Apt 3",
+   "created_at": "2024-10-12",
+   "customer_id": "C-31042"
+  },
+  {
+   "country": "US",
+   "company": "Summit Physio",
+   "tier": "silver",
+   "first_name": "Noah",
+   "last_name": "Osei",
+   "is_active": true,
+   "street": "847 Ivy Pl",
+   "created_at": "2022-05-17",
+   "customer_id": "C-31052"
+  },
+  {
+   "country": "US",
+   "company": "Lantern Books",
+   "tier": "gold",
+   "first_name": "Ava",
+   "last_name": "Kowalski",
+   "is_active": true,
+   "street": "2024 Alder St",
+   "created_at": "2024-01-21",
+   "customer_id": "C-31060"
+  },
+  {
+   "country": "US",
+   "company": "Juniper & Vale",
+   "tier": "gold",
+   "first_name": "Omar",
+   "last_name": "Alvarez",
+   "is_active": true,
+   "street": "823 Dogwood Dr Apt 12C",
+   "created_at": "2024-02-03",
+   "customer_id": "C-31064"
+  },
+  {
+   "country": "US",
+   "company": "Tidewater Marine",
+   "tier": "platinum",
+   "first_name": "Nora",
+   "last_name": "Mensah",
+   "is_active": true,
+   "street": "5635 Birch Ave Suite 210",
+   "created_at": "2023-07-02",
+   "customer_id": "C-31071"
+  },
+  {
+   "country": "US",
+   "company": "Mossbank Supply",
+   "tier": "platinum",
+   "first_name": "Diego",
+   "last_name": "Dubois",
+   "is_active": false,
+   "street": "4901 Fir Ct",
+   "created_at": "2024-01-07",
+   "customer_id": "C-31078"
+  },
+  {
+   "country": "US",
+   "company": "Tidewater Marine",
+   "tier": "bronze",
+   "first_name": "Sofia",
+   "last_name": "Lindqvist",
+   "is_active": true,
+   "street": "5320 Fir Ct",
+   "created_at": "2024-09-27",
+   "customer_id": "C-31084"
+  },
+  {
+   "country": "US",
+   "company": "Tidewater Marine",
+   "tier": "platinum",
+   "first_name": "Diego",
+   "last_name": "Rossi",
+   "is_active": true,
+   "street": "6108 Juniper Blvd",
+   "created_at": "2023-08-29",
+   "customer_id": "C-31093"
+  },
+  {
+   "country": "US",
+   "company": "Copperline Electric",
+   "tier": "platinum",
+   "first_name": "Ethan",
+   "last_name": "Larsen",
+   "is_active": false,
+   "street": "4679 Ivy Pl",
+   "created_at": "2025-01-15",
+   "customer_id": "C-31098"
+  },
+  {
+   "country": "US",
+   "company": "Tidewater Marine",
+   "tier": "gold",
+   "first_name": "Sofia",
+   "last_name": "Kowalski",
+   "is_active": true,
+   "street": "9209 Cedar Ln",
+   "created_at": "2023-04-04",
+   "customer_id": "C-31105"
+  },
+  {
+   "country": "US",
+   "company": "Mossbank Supply",
+   "tier": "bronze",
+   "first_name": "Maria",
+   "last_name": "Dubois",
+   "is_active": true,
+   "street": "308 Juniper Blvd",
+   "created_at": "2023-09-10",
+   "customer_id": "C-31115"
+  },
+  {
+   "country": "US",
+   "company": "Orchard Street Cafe",
+   "tier": "platinum",
+   "first_name": "Zara",
+   "last_name": "Alvarez",
+   "is_active": true,
+   "street": "3481 Alder St Apt 3",
+   "created_at": "2022-01-11",
+   "customer_id": "C-31122"
+  },
+  {
+   "country": "US",
+   "company": "Northgate Dental",
+   "tier": "gold",
+   "first_name": "Ravi",
+   "last_name": "Okafor",
+   "is_active": true,
+   "street": "2147 Elm St Unit B",
+   "created_at": "2024-03-28",
+   "customer_id": "C-31132"
+  },
+  {
+   "country": "US",
+   "company": "Copperline Electric",
+   "tier": "silver",
+   "first_name": "Maria",
+   "last_name": "Lindqvist",
+   "is_active": true,
+   "street": "9576 Juniper Blvd",
+   "created_at": "2024-09-05",
+   "customer_id": "C-31133"
+  },
+  {
+   "country": "US",
+   "company": "Northgate Dental",
+   "tier": "gold",
+   "first_name": "Liam",
+   "last_name": "Novak",
+   "is_active": true,
+   "street": "1413 Hawthorn Way",
+   "created_at": "2024-12-01",
+   "customer_id": "C-31144"
+  },
+  {
+   "country": "US",
+   "company": "Mossbank Supply",
+   "tier": "bronze",
+   "first_name": "Ethan",
+   "last_name": "Smith",
+   "is_active": true,
+   "street": "4522 Dogwood Dr",
+   "created_at": "2024-05-05",
+   "customer_id": "C-31151"
+  },
+  {
+   "country": "US",
+   "company": "Orchard Street Cafe",
+   "tier": "platinum",
+   "first_name": "Lucas",
+   "last_name": "Reyes",
+   "is_active": true,
+   "street": "5846 Grove Rd Apt 12C",
+   "created_at": "2022-04-02",
+   "customer_id": "C-31155"
+  },
+  {
+   "country": "US",
+   "company": "Harbor Lane Bakery",
+   "tier": "gold",
+   "first_name": "Mateo",
+   "last_name": "Nguyen",
+   "is_active": true,
+   "street": "2281 Alder St",
+   "created_at": "2024-05-06",
+   "customer_id": "C-31165"
+  },
+  {
+   "country": "US",
+   "company": "Lantern Books",
+   "tier": "silver",
+   "first_name": "Omar",
+   "last_name": "Tanaka",
+   "is_active": true,
+   "street": "5265 Cedar Ln",
+   "created_at": "2022-02-27",
+   "customer_id": "C-31169"
+  },
+  {
+   "country": "US",
+   "company": "Juniper & Vale",
+   "tier": "gold",
+   "first_name": "Maria",
+   "last_name": "Rossi",
+   "is_active": true,
+   "street": "6494 Grove Rd",
+   "created_at": "2024-06-24",
+   "customer_id": "C-31181"
+  },
+  {
+   "country": "US",
+   "company": "Juniper & Vale",
+   "tier": "gold",
+   "first_name": "Mateo",
+   "last_name": "Silva",
+   "is_active": true,
+   "street": "9967 Hawthorn Way",
+   "created_at": "2023-06-22",
+   "customer_id": "C-31184"
+  }
+ ]
+}

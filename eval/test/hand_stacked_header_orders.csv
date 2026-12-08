@@ -1,0 +1,6 @@
+Order,Order,Customer,Ship To,Ship To,Ship To,Order
+Number,Date,Account,City,State,Zip,Total
+SO-7001,2024-06-01,C-10007,Austin,TX,78701,410.00
+SO-7002,2024-06-03,C-10012,Boston,MA,2134,95.50
+SO-7003,2024-06-03,C-10007,Spokane,Wash.,99201,1200.00
+SO-7004,2024-06-09,C-10101,Savannah,Georgia,31401,18.75

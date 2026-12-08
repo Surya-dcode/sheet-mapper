@@ -1,0 +1,678 @@
+{
+ "file": "23_fieldbook_orders.xlsx",
+ "system": "fieldbook",
+ "entity": "orders",
+ "columns": [
+  {
+   "source": "Currency",
+   "target": "currency",
+   "transform": {
+    "op": "map_enum"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Ship Date",
+   "target": "ship_date",
+   "transform": {
+    "op": "parse_date",
+    "format": "%Y-%m-%d"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Customer",
+   "target": "customer_id",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Order Date",
+   "target": "order_date",
+   "transform": {
+    "op": "parse_date",
+    "format": "%Y-%m-%d"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Gift?",
+   "target": "is_gift",
+   "transform": {
+    "op": "parse_bool"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "State",
+   "target": "ship_state",
+   "transform": {
+    "op": "map_enum"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "City",
+   "target": "ship_city",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Total",
+   "target": "total_amount",
+   "transform": {
+    "op": "parse_number",
+    "decimal": "."
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Zip",
+   "target": "ship_postal_code",
+   "transform": {
+    "op": "parse_zip"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Order #",
+   "target": "order_id",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Notes",
+   "target": "notes",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Fax",
+   "target": null,
+   "transform": null,
+   "merge_into": null
+  },
+  {
+   "source": "Color Code",
+   "target": null,
+   "transform": null,
+   "merge_into": null
+  }
+ ],
+ "records": [
+  {
+   "currency": "USD",
+   "customer_id": "C-10435",
+   "order_date": "2022-08-24",
+   "is_gift": false,
+   "ship_state": "OH",
+   "ship_city": "Columbus",
+   "total_amount": 2629.1,
+   "ship_postal_code": "43215",
+   "order_id": "SO-61602",
+   "notes": "Fragile"
+  },
+  {
+   "currency": "USD",
+   "ship_date": "2024-10-04",
+   "customer_id": "C-10671",
+   "order_date": "2024-09-27",
+   "is_gift": false,
+   "ship_state": "NJ",
+   "ship_city": "Newark",
+   "total_amount": 94.1,
+   "ship_postal_code": "07102",
+   "order_id": "SO-61604",
+   "notes": "Gift wrap please"
+  },
+  {
+   "currency": "USD",
+   "ship_date": "2023-06-06",
+   "customer_id": "C-10019",
+   "order_date": "2023-06-02",
+   "is_gift": true,
+   "ship_state": "NC",
+   "ship_city": "Raleigh",
+   "total_amount": 4492.83,
+   "ship_postal_code": "27601",
+   "order_id": "SO-61608",
+   "notes": "Gift wrap please"
+  },
+  {
+   "currency": "USD",
+   "customer_id": "C-10758",
+   "order_date": "2023-03-06",
+   "is_gift": false,
+   "ship_state": "TX",
+   "ship_city": "Austin",
+   "total_amount": 3408.52,
+   "ship_postal_code": "78701",
+   "order_id": "SO-61611",
+   "notes": "Call before delivery"
+  },
+  {
+   "currency": "USD",
+   "ship_date": "2023-10-10",
+   "customer_id": "C-10446",
+   "order_date": "2023-10-05",
+   "is_gift": false,
+   "ship_state": "NC",
+   "ship_city": "Raleigh",
+   "total_amount": 977.55,
+   "ship_postal_code": "27601",
+   "order_id": "SO-61613"
+  },
+  {
+   "currency": "USD",
+   "customer_id": "C-10868",
+   "order_date": "2023-05-24",
+   "is_gift": false,
+   "ship_state": "OH",
+   "ship_city": "Columbus",
+   "total_amount": 404.45,
+   "ship_postal_code": "43215",
+   "order_id": "SO-61617",
+   "notes": "Call before delivery"
+  },
+  {
+   "currency": "USD",
+   "ship_date": "2023-06-18",
+   "customer_id": "C-10277",
+   "order_date": "2023-06-10",
+   "is_gift": false,
+   "ship_state": "NC",
+   "ship_city": "Raleigh",
+   "total_amount": 942.34,
+   "ship_postal_code": "27601",
+   "order_id": "SO-61620"
+  },
+  {
+   "currency": "USD",
+   "ship_date": "2025-04-20",
+   "customer_id": "C-10053",
+   "order_date": "2025-04-14",
+   "is_gift": false,
+   "ship_state": "GA",
+   "ship_city": "Savannah",
+   "total_amount": 3251.29,
+   "ship_postal_code": "31401",
+   "order_id": "SO-61622"
+  },
+  {
+   "currency": "USD",
+   "customer_id": "C-10728",
+   "order_date": "2024-02-14",
+   "is_gift": false,
+   "ship_state": "ID",
+   "ship_city": "Boise",
+   "total_amount": 684.53,
+   "ship_postal_code": "83702",
+   "order_id": "SO-61625"
+  },
+  {
+   "currency": "USD",
+   "customer_id": "C-10514",
+   "order_date": "2024-06-01",
+   "is_gift": false,
+   "ship_state": "NJ",
+   "ship_city": "Newark",
+   "total_amount": 1459.54,
+   "ship_postal_code": "07102",
+   "order_id": "SO-61629",
+   "notes": "Leave at back door"
+  },
+  {
+   "currency": "USD",
+   "ship_date": "2024-07-25",
+   "customer_id": "C-10366",
+   "order_date": "2024-07-17",
+   "is_gift": false,
+   "ship_state": "NC",
+   "ship_city": "Raleigh",
+   "total_amount": 3683.5,
+   "ship_postal_code": "27601",
+   "order_id": "SO-61631",
+   "notes": "Gift wrap please"
+  },
+  {
+   "currency": "USD",
+   "customer_id": "C-10214",
+   "order_date": "2022-09-14",
+   "is_gift": false,
+   "ship_state": "ID",
+   "ship_city": "Boise",
+   "total_amount": 4068.32,
+   "ship_postal_code": "83702",
+   "order_id": "SO-61635",
+   "notes": "Fragile"
+  },
+  {
+   "currency": "USD",
+   "customer_id": "C-10251",
+   "order_date": "2022-08-09",
+   "is_gift": false,
+   "ship_state": "OR",
+   "ship_city": "Portland",
+   "total_amount": 520.96,
+   "ship_postal_code": "97205",
+   "order_id": "SO-61637",
+   "notes": "Fragile"
+  },
+  {
+   "currency": "USD",
+   "ship_date": "2024-05-28",
+   "customer_id": "C-10562",
+   "order_date": "2024-05-27",
+   "is_gift": true,
+   "ship_state": "NJ",
+   "ship_city": "Newark",
+   "total_amount": 97.33,
+   "ship_postal_code": "07102",
+   "order_id": "SO-61641",
+   "notes": "Call before delivery"
+  },
+  {
+   "currency": "USD",
+   "ship_date": "2022-07-02",
+   "customer_id": "C-10455",
+   "order_date": "2022-06-29",
+   "is_gift": false,
+   "ship_state": "CO",
+   "ship_city": "Denver",
+   "total_amount": 1194.85,
+   "ship_postal_code": "80202",
+   "order_id": "SO-61642"
+  },
+  {
+   "currency": "USD",
+   "ship_date": "2022-06-21",
+   "customer_id": "C-10099",
+   "order_date": "2022-06-20",
+   "is_gift": false,
+   "ship_state": "GA",
+   "ship_city": "Savannah",
+   "total_amount": 3414.48,
+   "ship_postal_code": "31401",
+   "order_id": "SO-61647"
+  },
+  {
+   "currency": "USD",
+   "ship_date": "2024-12-11",
+   "customer_id": "C-10325",
+   "order_date": "2024-12-10",
+   "is_gift": false,
+   "ship_state": "VT",
+   "ship_city": "Burlington",
+   "total_amount": 326.45,
+   "ship_postal_code": "05401",
+   "order_id": "SO-61650"
+  },
+  {
+   "currency": "USD",
+   "customer_id": "C-10193",
+   "order_date": "2022-07-21",
+   "is_gift": false,
+   "ship_state": "NC",
+   "ship_city": "Raleigh",
+   "total_amount": 3613.09,
+   "ship_postal_code": "27601",
+   "order_id": "SO-61652"
+  },
+  {
+   "currency": "USD",
+   "customer_id": "C-10294",
+   "order_date": "2024-01-22",
+   "is_gift": false,
+   "ship_state": "VT",
+   "ship_city": "Burlington",
+   "total_amount": 171.76,
+   "ship_postal_code": "05401",
+   "order_id": "SO-61656",
+   "notes": "Call before delivery"
+  },
+  {
+   "currency": "USD",
+   "customer_id": "C-10251",
+   "order_date": "2023-01-27",
+   "is_gift": true,
+   "ship_state": "MA",
+   "ship_city": "Boston",
+   "total_amount": 3163.63,
+   "ship_postal_code": "02134",
+   "order_id": "SO-61657",
+   "notes": "Call before delivery"
+  },
+  {
+   "currency": "USD",
+   "ship_date": "2022-05-24",
+   "customer_id": "C-10110",
+   "order_date": "2022-05-21",
+   "is_gift": false,
+   "ship_state": "NC",
+   "ship_city": "Raleigh",
+   "total_amount": 3101.84,
+   "ship_postal_code": "27601",
+   "order_id": "SO-61662"
+  },
+  {
+   "currency": "USD",
+   "ship_date": "2025-04-09",
+   "customer_id": "C-10002",
+   "order_date": "2025-04-08",
+   "is_gift": true,
+   "ship_state": "TX",
+   "ship_city": "Austin",
+   "total_amount": 2400.74,
+   "ship_postal_code": "78701",
+   "order_id": "SO-61665",
+   "notes": "Fragile"
+  },
+  {
+   "currency": "USD",
+   "ship_date": "2022-04-19",
+   "customer_id": "C-10178",
+   "order_date": "2022-04-17",
+   "is_gift": false,
+   "ship_state": "AZ",
+   "ship_city": "Tucson",
+   "total_amount": 207.05,
+   "ship_postal_code": "85701",
+   "order_id": "SO-61666"
+  },
+  {
+   "currency": "USD",
+   "customer_id": "C-10731",
+   "order_date": "2022-04-24",
+   "is_gift": false,
+   "ship_state": "OH",
+   "ship_city": "Columbus",
+   "total_amount": 4747.43,
+   "ship_postal_code": "43215",
+   "order_id": "SO-61669"
+  },
+  {
+   "currency": "USD",
+   "customer_id": "C-10119",
+   "order_date": "2022-02-10",
+   "is_gift": false,
+   "ship_state": "MA",
+   "ship_city": "Boston",
+   "total_amount": 3754.44,
+   "ship_postal_code": "02134",
+   "order_id": "SO-61674"
+  },
+  {
+   "currency": "USD",
+   "ship_date": "2024-03-05",
+   "customer_id": "C-10304",
+   "order_date": "2024-02-28",
+   "is_gift": false,
+   "ship_state": "ID",
+   "ship_city": "Boise",
+   "total_amount": 4407.35,
+   "ship_postal_code": "83702",
+   "order_id": "SO-61675",
+   "notes": "Call before delivery"
+  },
+  {
+   "currency": "USD",
+   "customer_id": "C-10505",
+   "order_date": "2024-02-24",
+   "is_gift": true,
+   "ship_state": "TX",
+   "ship_city": "Austin",
+   "total_amount": 1832.03,
+   "ship_postal_code": "78701",
+   "order_id": "SO-61680"
+  },
+  {
+   "currency": "USD",
+   "customer_id": "C-10723",
+   "order_date": "2024-08-29",
+   "is_gift": false,
+   "ship_state": "RI",
+   "ship_city": "Providence",
+   "total_amount": 84.43,
+   "ship_postal_code": "02903",
+   "order_id": "SO-61681",
+   "notes": "Call before delivery"
+  },
+  {
+   "currency": "USD",
+   "customer_id": "C-10786",
+   "order_date": "2025-02-28",
+   "is_gift": false,
+   "ship_state": "MA",
+   "ship_city": "Boston",
+   "total_amount": 4060.11,
+   "ship_postal_code": "02134",
+   "order_id": "SO-61685",
+   "notes": "Leave at back door"
+  },
+  {
+   "currency": "USD",
+   "customer_id": "C-10234",
+   "order_date": "2022-05-06",
+   "is_gift": false,
+   "ship_state": "OH",
+   "ship_city": "Columbus",
+   "total_amount": 906.28,
+   "ship_postal_code": "43215",
+   "order_id": "SO-61689",
+   "notes": "Call before delivery"
+  },
+  {
+   "currency": "USD",
+   "customer_id": "C-10742",
+   "order_date": "2025-03-16",
+   "is_gift": false,
+   "ship_state": "CA",
+   "ship_city": "Fresno",
+   "total_amount": 1160.27,
+   "ship_postal_code": "93721",
+   "order_id": "SO-61691"
+  },
+  {
+   "currency": "USD",
+   "customer_id": "C-10592",
+   "order_date": "2022-08-01",
+   "is_gift": false,
+   "ship_state": "TX",
+   "ship_city": "Austin",
+   "total_amount": 3999.91,
+   "ship_postal_code": "78701",
+   "order_id": "SO-61694",
+   "notes": "Call before delivery"
+  },
+  {
+   "currency": "USD",
+   "customer_id": "C-10718",
+   "order_date": "2023-03-07",
+   "is_gift": false,
+   "ship_state": "CA",
+   "ship_city": "Fresno",
+   "total_amount": 1944.06,
+   "ship_postal_code": "93721",
+   "order_id": "SO-61698"
+  },
+  {
+   "currency": "USD",
+   "ship_date": "2024-02-08",
+   "customer_id": "C-10220",
+   "order_date": "2024-01-31",
+   "is_gift": false,
+   "ship_state": "RI",
+   "ship_city": "Providence",
+   "total_amount": 4442.35,
+   "ship_postal_code": "02903",
+   "order_id": "SO-61699"
+  },
+  {
+   "currency": "USD",
+   "ship_date": "2024-03-02",
+   "customer_id": "C-10190",
+   "order_date": "2024-02-26",
+   "is_gift": false,
+   "ship_state": "CO",
+   "ship_city": "Denver",
+   "total_amount": 2960.51,
+   "ship_postal_code": "80202",
+   "order_id": "SO-61702",
+   "notes": "Gift wrap please"
+  },
+  {
+   "currency": "USD",
+   "customer_id": "C-10482",
+   "order_date": "2023-10-11",
+   "is_gift": false,
+   "ship_state": "OH",
+   "ship_city": "Columbus",
+   "total_amount": 2967.28,
+   "ship_postal_code": "43215",
+   "order_id": "SO-61705"
+  },
+  {
+   "currency": "USD",
+   "ship_date": "2022-04-04",
+   "customer_id": "C-10142",
+   "order_date": "2022-03-31",
+   "is_gift": false,
+   "ship_state": "VT",
+   "ship_city": "Burlington",
+   "total_amount": 2011.3,
+   "ship_postal_code": "05401",
+   "order_id": "SO-61710",
+   "notes": "Gift wrap please"
+  },
+  {
+   "currency": "USD",
+   "ship_date": "2023-03-28",
+   "customer_id": "C-10698",
+   "order_date": "2023-03-20",
+   "is_gift": false,
+   "ship_state": "MA",
+   "ship_city": "Boston",
+   "total_amount": 1618.19,
+   "ship_postal_code": "02134",
+   "order_id": "SO-61713",
+   "notes": "Leave at back door"
+  },
+  {
+   "currency": "USD",
+   "customer_id": "C-10421",
+   "order_date": "2022-11-30",
+   "is_gift": false,
+   "ship_state": "ID",
+   "ship_city": "Boise",
+   "total_amount": 1602.22,
+   "ship_postal_code": "83702",
+   "order_id": "SO-61716"
+  },
+  {
+   "currency": "USD",
+   "customer_id": "C-10476",
+   "order_date": "2024-08-15",
+   "is_gift": false,
+   "ship_state": "WI",
+   "ship_city": "Madison",
+   "total_amount": 2303.26,
+   "ship_postal_code": "53703",
+   "order_id": "SO-61717",
+   "notes": "Gift wrap please"
+  },
+  {
+   "currency": "USD",
+   "customer_id": "C-10170",
+   "order_date": "2022-12-24",
+   "is_gift": false,
+   "ship_state": "GA",
+   "ship_city": "Savannah",
+   "total_amount": 1442.55,
+   "ship_postal_code": "31401",
+   "order_id": "SO-61722",
+   "notes": "Fragile"
+  },
+  {
+   "currency": "USD",
+   "customer_id": "C-10497",
+   "order_date": "2024-01-13",
+   "is_gift": false,
+   "ship_state": "CA",
+   "ship_city": "Fresno",
+   "total_amount": 1736.5,
+   "ship_postal_code": "93721",
+   "order_id": "SO-61724",
+   "notes": "Call before delivery"
+  },
+  {
+   "currency": "USD",
+   "customer_id": "C-10878",
+   "order_date": "2023-04-28",
+   "is_gift": false,
+   "ship_state": "AZ",
+   "ship_city": "Tucson",
+   "total_amount": 4080.19,
+   "ship_postal_code": "85701",
+   "order_id": "SO-61727",
+   "notes": "Gift wrap please"
+  },
+  {
+   "currency": "USD",
+   "customer_id": "C-10069",
+   "order_date": "2024-03-02",
+   "is_gift": false,
+   "ship_state": "RI",
+   "ship_city": "Providence",
+   "total_amount": 670.24,
+   "ship_postal_code": "02903",
+   "order_id": "SO-61730",
+   "notes": "Fragile"
+  },
+  {
+   "currency": "USD",
+   "ship_date": "2024-12-16",
+   "customer_id": "C-10052",
+   "order_date": "2024-12-15",
+   "is_gift": true,
+   "ship_state": "AZ",
+   "ship_city": "Tucson",
+   "total_amount": 3214.33,
+   "ship_postal_code": "85701",
+   "order_id": "SO-61734"
+  },
+  {
+   "currency": "USD",
+   "ship_date": "2022-04-16",
+   "customer_id": "C-10437",
+   "order_date": "2022-04-11",
+   "is_gift": false,
+   "ship_state": "CA",
+   "ship_city": "Fresno",
+   "total_amount": 3097.34,
+   "ship_postal_code": "93721",
+   "order_id": "SO-61736",
+   "notes": "Call before delivery"
+  },
+  {
+   "currency": "USD",
+   "ship_date": "2024-11-22",
+   "customer_id": "C-10807",
+   "order_date": "2024-11-18",
+   "is_gift": true,
+   "ship_state": "OH",
+   "ship_city": "Columbus",
+   "total_amount": 2422.29,
+   "ship_postal_code": "43215",
+   "order_id": "SO-61738",
+   "notes": "Call before delivery"
+  }
+ ]
+}

@@ -1,0 +1,622 @@
+{
+ "file": "32_kontor_customers.csv",
+ "system": "kontor",
+ "entity": "customers",
+ "columns": [
+  {
+   "source": "Credit Limit (LCY)",
+   "target": "credit_limit",
+   "transform": {
+    "op": "parse_number",
+    "decimal": ","
+   },
+   "merge_into": null
+  },
+  {
+   "source": "E-Mail Address",
+   "target": "email",
+   "transform": {
+    "op": "parse_email"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Phone No.",
+   "target": "phone",
+   "transform": {
+    "op": "parse_phone"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "No.",
+   "target": "customer_id",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Last Name",
+   "target": "last_name",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Country/Region Code",
+   "target": "country",
+   "transform": {
+    "op": "map_enum"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "First Name",
+   "target": "first_name",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Town",
+   "target": "city",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Registration Date",
+   "target": "created_at",
+   "transform": {
+    "op": "parse_date",
+    "format": "%d.%m.%Y"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Street",
+   "target": "street",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Address 2",
+   "target": "street",
+   "transform": null,
+   "merge_into": "street"
+  },
+  {
+   "source": "Fax No.",
+   "target": null,
+   "transform": null,
+   "merge_into": null
+  },
+  {
+   "source": "State",
+   "target": "state",
+   "transform": {
+    "op": "map_enum"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Active",
+   "target": "is_active",
+   "transform": {
+    "op": "parse_bool"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Post Code",
+   "target": "postal_code",
+   "transform": {
+    "op": "parse_zip"
+   },
+   "merge_into": null
+  }
+ ],
+ "records": [
+  {
+   "credit_limit": 7500.5,
+   "email": "mateo.murphy76@example.com",
+   "phone": "+15034642595",
+   "customer_id": "C-31705",
+   "last_name": "Murphy",
+   "country": "US",
+   "first_name": "Mateo",
+   "city": "Tucson",
+   "created_at": "2024-11-09",
+   "street": "9516 Fir Ct",
+   "state": "AZ",
+   "is_active": true,
+   "postal_code": "85701"
+  },
+  {
+   "credit_limit": 5000.5,
+   "email": "mei.rossi18@example.com",
+   "phone": "+13035458131",
+   "customer_id": "C-31708",
+   "last_name": "Rossi",
+   "country": "US",
+   "first_name": "Mei",
+   "city": "Austin",
+   "created_at": "2022-09-25",
+   "street": "5614 Birch Ave",
+   "state": "TX",
+   "is_active": true,
+   "postal_code": "78701"
+  },
+  {
+   "credit_limit": 12000,
+   "email": "priya.lindqvist96@example.com",
+   "phone": "+12082434136",
+   "customer_id": "C-31719",
+   "last_name": "Lindqvist",
+   "country": "US",
+   "first_name": "Priya",
+   "city": "Austin",
+   "created_at": "2024-12-11",
+   "street": "7036 Juniper Blvd",
+   "state": "TX",
+   "is_active": true,
+   "postal_code": "78701"
+  },
+  {
+   "credit_limit": 5000.5,
+   "email": "james.kowalski70@example.com",
+   "phone": "+14018793982x73",
+   "customer_id": "C-31721",
+   "last_name": "Kowalski",
+   "country": "US",
+   "first_name": "James",
+   "city": "Columbus",
+   "created_at": "2024-04-10",
+   "street": "1689 Fir Ct",
+   "state": "OH",
+   "is_active": true,
+   "postal_code": "43215"
+  },
+  {
+   "credit_limit": 1500.5,
+   "email": "diego.fischer19@example.com",
+   "phone": "+12083840334",
+   "customer_id": "C-31734",
+   "last_name": "Fischer",
+   "country": "US",
+   "first_name": "Diego",
+   "city": "Boston",
+   "created_at": "2022-03-30",
+   "street": "7517 Elm St",
+   "state": "MA",
+   "is_active": true,
+   "postal_code": "02134"
+  },
+  {
+   "credit_limit": 500.5,
+   "email": "james.kowalski29@example.com",
+   "phone": "+15203239996",
+   "customer_id": "C-31739",
+   "last_name": "Kowalski",
+   "country": "US",
+   "first_name": "James",
+   "city": "Raleigh",
+   "created_at": "2024-04-02",
+   "street": "5553 Hawthorn Way Apt 12C",
+   "state": "NC",
+   "is_active": true,
+   "postal_code": "27601"
+  },
+  {
+   "credit_limit": 500,
+   "email": "noah.larsen37@example.com",
+   "phone": "+16083942891",
+   "customer_id": "C-31742",
+   "last_name": "Larsen",
+   "country": "US",
+   "first_name": "Noah",
+   "city": "Tucson",
+   "created_at": "2025-02-26",
+   "street": "2733 Hawthorn Way",
+   "state": "AZ",
+   "is_active": true,
+   "postal_code": "85701"
+  },
+  {
+   "credit_limit": 7500.5,
+   "email": "hannah.smith79@example.com",
+   "phone": "+19192801564",
+   "customer_id": "C-31751",
+   "last_name": "Smith",
+   "country": "US",
+   "first_name": "Hannah",
+   "city": "Providence",
+   "created_at": "2024-01-17",
+   "street": "8145 Ivy Pl",
+   "state": "RI",
+   "is_active": true,
+   "postal_code": "02903"
+  },
+  {
+   "credit_limit": 500,
+   "email": "ava.smith94@example.com",
+   "phone": "+15204660155x196",
+   "customer_id": "C-31759",
+   "last_name": "Smith",
+   "country": "US",
+   "first_name": "Ava",
+   "city": "Raleigh",
+   "created_at": "2024-12-22",
+   "street": "7056 Hawthorn Way",
+   "state": "NC",
+   "is_active": true,
+   "postal_code": "27601"
+  },
+  {
+   "credit_limit": 7500.25,
+   "email": "lucas.garcia80@example.com",
+   "phone": "+12085876825",
+   "customer_id": "C-31766",
+   "last_name": "Garcia",
+   "country": "US",
+   "first_name": "Lucas",
+   "city": "Raleigh",
+   "created_at": "2025-02-13",
+   "street": "2826 Fir Ct Unit B",
+   "state": "NC",
+   "is_active": true,
+   "postal_code": "27601"
+  },
+  {
+   "credit_limit": 500.5,
+   "email": "priya.rossi40@example.com",
+   "phone": "+15123731117",
+   "customer_id": "C-31776",
+   "last_name": "Rossi",
+   "country": "US",
+   "first_name": "Priya",
+   "city": "Raleigh",
+   "created_at": "2023-05-12",
+   "street": "8376 Hawthorn Way Apt 3",
+   "state": "NC",
+   "is_active": false,
+   "postal_code": "27601"
+  },
+  {
+   "credit_limit": 1500,
+   "email": "samuel.mensah22@example.com",
+   "phone": "+19736743717x225",
+   "customer_id": "C-31780",
+   "last_name": "Mensah",
+   "country": "US",
+   "first_name": "Samuel",
+   "city": "Tucson",
+   "created_at": "2022-04-19",
+   "street": "7722 Birch Ave",
+   "state": "AZ",
+   "is_active": true,
+   "postal_code": "85701"
+  },
+  {
+   "credit_limit": 12000.25,
+   "email": "hannah.fischer64@example.com",
+   "phone": "+14012697277",
+   "customer_id": "C-31785",
+   "last_name": "Fischer",
+   "country": "US",
+   "first_name": "Hannah",
+   "city": "Newark",
+   "created_at": "2024-08-26",
+   "street": "5307 Alder St",
+   "state": "NJ",
+   "is_active": true,
+   "postal_code": "07102"
+  },
+  {
+   "credit_limit": 12000,
+   "email": "kofi.moreau76@example.com",
+   "phone": "+19732554224",
+   "customer_id": "C-31797",
+   "last_name": "Moreau",
+   "country": "US",
+   "first_name": "Kofi",
+   "city": "Columbus",
+   "created_at": "2022-07-11",
+   "street": "9140 Elm St Floor 2",
+   "state": "OH",
+   "is_active": true,
+   "postal_code": "43215"
+  },
+  {
+   "credit_limit": 500,
+   "email": "chen.silva54@example.com",
+   "phone": "+15126651300",
+   "customer_id": "C-31799",
+   "last_name": "Silva",
+   "country": "US",
+   "first_name": "Chen",
+   "city": "Savannah",
+   "created_at": "2023-11-26",
+   "street": "7715 Birch Ave Floor 2",
+   "state": "GA",
+   "is_active": true,
+   "postal_code": "31401"
+  },
+  {
+   "credit_limit": 500.25,
+   "email": "omar.kim76@example.com",
+   "phone": "+14016146463",
+   "customer_id": "C-31808",
+   "last_name": "Kim",
+   "country": "US",
+   "first_name": "Omar",
+   "city": "Burlington",
+   "created_at": "2022-02-18",
+   "street": "4863 Hawthorn Way",
+   "state": "VT",
+   "is_active": true,
+   "postal_code": "05401"
+  },
+  {
+   "credit_limit": 5000,
+   "email": "sofia.nguyen81@example.com",
+   "phone": "+16176263386",
+   "customer_id": "C-31816",
+   "last_name": "Nguyen",
+   "country": "US",
+   "first_name": "Sofia",
+   "city": "Boston",
+   "created_at": "2022-09-07",
+   "street": "7554 Hawthorn Way",
+   "state": "MA",
+   "is_active": true,
+   "postal_code": "02134"
+  },
+  {
+   "credit_limit": 7500,
+   "email": "liam.lindqvist35@example.com",
+   "phone": "+13034236439x387",
+   "customer_id": "C-31820",
+   "last_name": "Lindqvist",
+   "country": "US",
+   "first_name": "Liam",
+   "city": "Boston",
+   "created_at": "2024-02-22",
+   "street": "5197 Dogwood Dr Apt 12C",
+   "state": "MA",
+   "is_active": false,
+   "postal_code": "02134"
+  },
+  {
+   "credit_limit": 5000,
+   "email": "ines.haddad60@example.com",
+   "phone": "+16172912083",
+   "customer_id": "C-31830",
+   "last_name": "Haddad",
+   "country": "US",
+   "first_name": "Ines",
+   "city": "Spokane",
+   "created_at": "2024-10-29",
+   "street": "2573 Birch Ave",
+   "state": "WA",
+   "is_active": true,
+   "postal_code": "99201"
+  },
+  {
+   "credit_limit": 7500,
+   "email": "lucas.reyes47@example.com",
+   "phone": "+13039090552",
+   "customer_id": "C-31834",
+   "last_name": "Reyes",
+   "country": "US",
+   "first_name": "Lucas",
+   "city": "Denver",
+   "created_at": "2023-04-10",
+   "street": "7527 Ivy Pl",
+   "state": "CO",
+   "is_active": true,
+   "postal_code": "80202"
+  },
+  {
+   "credit_limit": 12000.5,
+   "email": "diego.novak76@example.com",
+   "phone": "+16174150179x217",
+   "customer_id": "C-31843",
+   "last_name": "Novak",
+   "country": "US",
+   "first_name": "Diego",
+   "city": "Spokane",
+   "created_at": "2022-09-05",
+   "street": "7357 Elm St",
+   "state": "WA",
+   "is_active": true,
+   "postal_code": "99201"
+  },
+  {
+   "credit_limit": 5000,
+   "email": "grace.mensah17@example.com",
+   "phone": "+13032896028",
+   "customer_id": "C-31849",
+   "last_name": "Mensah",
+   "country": "US",
+   "first_name": "Grace",
+   "city": "Raleigh",
+   "created_at": "2023-03-21",
+   "street": "3455 Elm St",
+   "state": "NC",
+   "is_active": true,
+   "postal_code": "27601"
+  },
+  {
+   "credit_limit": 12000,
+   "email": "samuel.rossi83@example.com",
+   "phone": "+19193231872",
+   "customer_id": "C-31858",
+   "last_name": "Rossi",
+   "country": "US",
+   "first_name": "Samuel",
+   "city": "Denver",
+   "created_at": "2022-06-05",
+   "street": "8191 Birch Ave",
+   "state": "CO",
+   "is_active": true,
+   "postal_code": "80202"
+  },
+  {
+   "credit_limit": 2500.5,
+   "email": "elena.silva63@example.com",
+   "phone": "+15124369441x180",
+   "customer_id": "C-31867",
+   "last_name": "Silva",
+   "country": "US",
+   "first_name": "Elena",
+   "city": "Fresno",
+   "created_at": "2023-12-25",
+   "street": "4413 Ivy Pl",
+   "state": "CA",
+   "is_active": true,
+   "postal_code": "93721"
+  },
+  {
+   "credit_limit": 2500,
+   "email": "mateo.dubois68@example.com",
+   "phone": "+19738694920",
+   "customer_id": "C-31874",
+   "last_name": "Dubois",
+   "country": "US",
+   "first_name": "Mateo",
+   "city": "Columbus",
+   "created_at": "2023-07-26",
+   "street": "3501 Alder St Suite 210",
+   "state": "OH",
+   "is_active": true,
+   "postal_code": "43215"
+  },
+  {
+   "credit_limit": 1000,
+   "email": "aisha.reyes62@example.com",
+   "phone": "+15125654683x396",
+   "customer_id": "C-31878",
+   "last_name": "Reyes",
+   "country": "US",
+   "first_name": "Aisha",
+   "city": "Providence",
+   "created_at": "2024-05-10",
+   "street": "4920 Juniper Blvd Suite 210",
+   "state": "RI",
+   "is_active": true,
+   "postal_code": "02903"
+  },
+  {
+   "credit_limit": 2500.25,
+   "email": "liam.chowdhury98@example.com",
+   "phone": "+15127698656",
+   "customer_id": "C-31888",
+   "last_name": "Chowdhury",
+   "country": "US",
+   "first_name": "Liam",
+   "city": "Boston",
+   "created_at": "2022-03-31",
+   "street": "857 Dogwood Dr",
+   "state": "MA",
+   "is_active": true,
+   "postal_code": "02134"
+  },
+  {
+   "credit_limit": 12000.25,
+   "email": "priya.mensah12@example.com",
+   "phone": "+15035949200",
+   "customer_id": "C-31893",
+   "last_name": "Mensah",
+   "country": "US",
+   "first_name": "Priya",
+   "city": "Newark",
+   "created_at": "2022-08-22",
+   "street": "6373 Hawthorn Way Apt 12C",
+   "state": "NJ",
+   "is_active": true,
+   "postal_code": "07102"
+  },
+  {
+   "credit_limit": 500.25,
+   "email": "sofia.silva32@example.com",
+   "phone": "+16176246046",
+   "customer_id": "C-31901",
+   "last_name": "Silva",
+   "country": "US",
+   "first_name": "Sofia",
+   "city": "Madison",
+   "created_at": "2022-03-06",
+   "street": "8740 Alder St",
+   "state": "WI",
+   "is_active": true,
+   "postal_code": "53703"
+  },
+  {
+   "credit_limit": 1500.25,
+   "email": "ava.brennan12@example.com",
+   "phone": "+13033993155",
+   "customer_id": "C-31904",
+   "last_name": "Brennan",
+   "country": "US",
+   "first_name": "Ava",
+   "city": "Boston",
+   "created_at": "2023-11-30",
+   "street": "8608 Grove Rd",
+   "state": "MA",
+   "is_active": true,
+   "postal_code": "02134"
+  },
+  {
+   "credit_limit": 1000.5,
+   "email": "noah.alvarez31@example.com",
+   "phone": "+16177936682",
+   "customer_id": "C-31915",
+   "last_name": "Alvarez",
+   "country": "US",
+   "first_name": "Noah",
+   "city": "Boise",
+   "created_at": "2025-04-12",
+   "street": "2730 Cedar Ln Unit B",
+   "state": "ID",
+   "is_active": true,
+   "postal_code": "83702"
+  },
+  {
+   "credit_limit": 7500.25,
+   "email": "ines.kowalski46@example.com",
+   "phone": "+19192109671",
+   "customer_id": "C-31921",
+   "last_name": "Kowalski",
+   "country": "US",
+   "first_name": "Ines",
+   "city": "Denver",
+   "created_at": "2023-07-25",
+   "street": "7247 Birch Ave",
+   "state": "CO",
+   "is_active": true,
+   "postal_code": "80202"
+  },
+  {
+   "credit_limit": 500.25,
+   "email": "grace.garcia88@example.com",
+   "phone": "+14016481572",
+   "customer_id": "C-31929",
+   "last_name": "Garcia",
+   "country": "US",
+   "first_name": "Grace",
+   "city": "Providence",
+   "created_at": "2024-03-06",
+   "street": "1137 Ivy Pl",
+   "state": "RI",
+   "is_active": true,
+   "postal_code": "02903"
+  }
+ ]
+}

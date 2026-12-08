@@ -1,0 +1,91 @@
+{
+ "file": "hand_eu_orders.csv",
+ "system": "hand",
+ "entity": "orders",
+ "columns": [
+  {
+   "source": "Order No.",
+   "target": "order_id",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Datum",
+   "target": "order_date",
+   "transform": {
+    "op": "parse_date",
+    "format": "%d.%m.%Y"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Kunden-Nr",
+   "target": "customer_id",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Betrag",
+   "target": "total_amount",
+   "transform": {
+    "op": "parse_number",
+    "decimal": ","
+   },
+   "merge_into": null
+  },
+  {
+   "source": "W\u00e4hrung",
+   "target": "currency",
+   "transform": {
+    "op": "map_enum"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Status",
+   "target": "status",
+   "transform": {
+    "op": "map_enum"
+   },
+   "merge_into": null
+  }
+ ],
+ "records": [
+  {
+   "order_id": "A-1001",
+   "order_date": "2024-02-03",
+   "customer_id": "C-20011",
+   "total_amount": 1234.5,
+   "currency": "EUR",
+   "status": "shipped"
+  },
+  {
+   "order_id": "A-1002",
+   "order_date": "2024-02-14",
+   "customer_id": "C-20019",
+   "total_amount": 89.9,
+   "currency": "EUR",
+   "status": "pending"
+  },
+  {
+   "order_id": "A-1003",
+   "order_date": "2024-02-29",
+   "customer_id": "C-20011",
+   "total_amount": 12000.0,
+   "currency": "EUR",
+   "status": "delivered"
+  },
+  {
+   "order_id": "A-1004",
+   "order_date": "2024-03-01",
+   "customer_id": "C-20044",
+   "total_amount": 7.25,
+   "currency": "EUR",
+   "status": "cancelled"
+  }
+ ]
+}

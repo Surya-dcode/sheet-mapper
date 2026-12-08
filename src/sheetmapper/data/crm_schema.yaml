@@ -1,0 +1,218 @@
+# Target schema for imports: a small CRM with customers, orders and order line items.
+#
+# Field types:
+#   string, integer, decimal, money, percent, date, boolean, email, phone, enum,
+#   length (stored in feet), weight (stored in pounds)
+#
+# `identifier: true` marks code-like values (no spaces, at least one digit), such as
+# C-10021 or PIPE-075-CU, so a column of product names is not taken for a SKU.
+#
+# Composites are source shapes that split into several fields. They are not stored
+# as such; a source column mapped to a composite is split into its parts.
+
+name: crm
+version: 1
+
+entities:
+  customers:
+    description: People or businesses that buy from you.
+    fields:
+      customer_id:
+        type: string
+        identifier: true
+        required: true
+        description: Unique account number or identifier of the customer in the source system.
+        examples: ["C-10021", "ACCT-7781"]
+      first_name:
+        type: string
+        required: true
+        description: Given name of the customer or main contact person.
+        examples: ["Maria", "James"]
+      last_name:
+        type: string
+        required: true
+        description: Family name or surname of the customer or main contact person.
+        examples: ["Okafor", "Lindqvist"]
+      email:
+        type: email
+        description: Email address used to contact the customer.
+        examples: ["maria@example.com"]
+      phone:
+        type: phone
+        description: Telephone number of the customer, with an extension if there is one.
+        examples: ["+15125550142", "+15125550142x31"]
+      company:
+        type: string
+        description: Name of the business or organization the customer works for.
+        examples: ["Bluefin Outfitters"]
+      street:
+        type: string
+        description: Street address of the customer, house number and street name, plus unit or suite.
+        examples: ["412 Alder St Apt 3"]
+      city:
+        type: string
+        description: City or town of the customer's address.
+        examples: ["Springfield"]
+      state:
+        type: enum
+        values: [AL, AK, AZ, AR, CA, CO, CT, DE, FL, GA, HI, ID, IL, IN, IA, KS, KY, LA, ME, MD, MA, MI, MN, MS, MO, MT, NE, NV, NH, NJ, NM, NY, NC, ND, OH, OK, OR, PA, RI, SC, SD, TN, TX, UT, VT, VA, WA, WV, WI, WY, DC]
+        alias_table: us_states
+        description: US state or region of the customer's address, as a two letter code.
+        examples: ["TX", "OR"]
+      postal_code:
+        type: string
+        pattern: '^\d{5}(-\d{4})?$'
+        description: US ZIP or postal code of the customer's address.
+        examples: ["78701", "97205-1123"]
+      country:
+        type: enum
+        values: [US, CA, GB, DE, FR, MX]
+        aliases: {USA: US, "UNITED STATES": US, "U.S.": US, "U.S.A.": US, CANADA: CA, UK: GB, "UNITED KINGDOM": GB, GERMANY: DE, DEUTSCHLAND: DE, FRANCE: FR, MEXICO: MX}
+        description: Country of the customer's address, as a two letter code.
+        examples: ["US"]
+      created_at:
+        type: date
+        description: Date the customer account was created or the customer signed up.
+        examples: ["2024-03-14"]
+      is_active:
+        type: boolean
+        description: Whether the customer account is currently active.
+        examples: ["true"]
+      credit_limit:
+        type: money
+        description: Maximum credit or spending limit allowed for the customer, in dollars.
+        examples: ["2500.00"]
+      tier:
+        type: enum
+        values: [bronze, silver, gold, platinum]
+        aliases: {BRZ: bronze, SLV: silver, GLD: gold, PLT: platinum, PLAT: platinum, STANDARD: bronze, BASIC: bronze, PREMIUM: gold, VIP: platinum}
+        description: Loyalty or pricing tier of the customer.
+        examples: ["gold"]
+    composites:
+      full_name:
+        parts: [first_name, last_name]
+        split: name
+        description: Full name of the customer or contact, first and last name together in one value.
+      city_state_zip:
+        parts: [city, state, postal_code]
+        split: city_state_zip
+        description: City, state and ZIP code together in one value, such as "Austin, TX 78701".
+
+  orders:
+    description: Orders placed by customers.
+    fields:
+      order_id:
+        type: string
+        identifier: true
+        required: true
+        description: Unique order number or identifier.
+        examples: ["SO-55120"]
+      customer_id:
+        type: string
+        identifier: true
+        required: true
+        description: Identifier of the customer account that placed the order.
+        examples: ["C-10021"]
+      order_date:
+        type: date
+        required: true
+        description: Date the order was placed.
+        examples: ["2024-05-02"]
+      ship_date:
+        type: date
+        description: Date the order was shipped or dispatched.
+        examples: ["2024-05-06"]
+      status:
+        type: enum
+        values: [pending, paid, shipped, delivered, cancelled, refunded]
+        aliases: {OPEN: pending, NEW: pending, "ON HOLD": pending, PAID: paid, INVOICED: paid, SENT: shipped, DISPATCHED: shipped, "IN TRANSIT": shipped, COMPLETE: delivered, COMPLETED: delivered, CLOSED: delivered, CANCELED: cancelled, VOID: cancelled, RETURNED: refunded}
+        description: Current state of the order in fulfilment.
+        examples: ["shipped"]
+      total_amount:
+        type: money
+        required: true
+        description: Total amount charged for the order, including tax and shipping.
+        examples: ["1234.50"]
+      currency:
+        type: enum
+        values: [USD, EUR, GBP, CAD]
+        aliases: {"$": USD, "US$": USD, "€": EUR, "£": GBP, "C$": CAD}
+        description: Currency of the order amounts, as a three letter code.
+        examples: ["USD"]
+      ship_city:
+        type: string
+        description: City the order is shipped to.
+        examples: ["Portland"]
+      ship_state:
+        type: enum
+        values: [AL, AK, AZ, AR, CA, CO, CT, DE, FL, GA, HI, ID, IL, IN, IA, KS, KY, LA, ME, MD, MA, MI, MN, MS, MO, MT, NE, NV, NH, NJ, NM, NY, NC, ND, OH, OK, OR, PA, RI, SC, SD, TN, TX, UT, VT, VA, WA, WV, WI, WY, DC]
+        alias_table: us_states
+        description: US state the order is shipped to, as a two letter code.
+        examples: ["OR"]
+      ship_postal_code:
+        type: string
+        pattern: '^\d{5}(-\d{4})?$'
+        description: ZIP or postal code the order is shipped to.
+        examples: ["97205"]
+      is_gift:
+        type: boolean
+        description: Whether the order was marked as a gift.
+        examples: ["false"]
+      notes:
+        type: string
+        description: Free text comments or instructions entered on the order.
+        examples: ["Leave at back door"]
+    composites:
+      ship_city_state_zip:
+        parts: [ship_city, ship_state, ship_postal_code]
+        split: city_state_zip
+        description: Shipping city, state and ZIP code together in one value, such as "Portland, OR 97205".
+
+  line_items:
+    description: Individual products on an order.
+    fields:
+      order_id:
+        type: string
+        identifier: true
+        required: true
+        description: Order number this line belongs to.
+        examples: ["SO-55120"]
+      line_number:
+        type: integer
+        description: Position of the line within its order, starting at 1.
+        examples: ["1"]
+      sku:
+        type: string
+        identifier: true
+        required: true
+        description: Product code or stock keeping unit of the item sold.
+        examples: ["PIPE-075-CU"]
+      product_name:
+        type: string
+        description: Human readable name or description of the product.
+        examples: ["Copper pipe 3/4 in"]
+      quantity:
+        type: integer
+        required: true
+        description: Number of units ordered.
+        examples: ["4"]
+      unit_price:
+        type: money
+        description: Price of one unit before discount, in dollars.
+        examples: ["12.99"]
+      discount_pct:
+        type: percent
+        description: Discount applied to the line, as a percentage from 0 to 100.
+        examples: ["15"]
+      length_ft:
+        type: length
+        description: Length of the item, stored in feet.
+        examples: ["12.5"]
+      weight_lb:
+        type: weight
+        description: Shipping weight of the item, stored in pounds.
+        examples: ["3.2"]
+      taxable:
+        type: boolean
+        description: Whether sales tax applies to this line.
+        examples: ["true"]

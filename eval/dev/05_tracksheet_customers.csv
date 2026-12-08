@@ -1,0 +1,27 @@
+"Customers - updated by hand, ask Dana before editing"
+
+Internal Note,Business,Date Added,Name,"City, State Zip",Cust #,Rep,Credit $,Active?,Tier,E-mail,Last Contacted
+,Mossbank Supply,10/10/2022,Grace Smith,"Denver, CO 80202",C-12803,mpatel,"$7,500.50",Y,Bronze,grace.smith85@example.com,08/21/2025
+,,,,,,,,,,,
+call back,Copperline Electric,11/28/2024,Lucas Chowdhury,"Austin, TX 78701",C-12808,jlee,"$12,000.00",Y,Bronze,lucas.chowdhury40@example.com,01/22/2025
+,,,,,,,,,,,
+call back,Orchard Street Cafe,04/22/2024,Lucas Tanaka,"Portland, OR 97205",C-12818,jlee,"$5,000.00",Y,Silver,lucas.tanaka76@example.com,07/01/2025
+,Bluefin Outfitters,04/01/2022,Aisha Garcia,"Denver, CO 80202",C-12822,kowens,"$12,000.50",Y,Platinum,aisha.garcia95@example.com,06/17/2025
+vip?,Northgate Dental,04/12/2025,Liam Haddad,"Spokane, WA 99201",C-12830,admin,$500.00,Y,Bronze,liam.haddad63@example.com,05/08/2025
+,Summit Physio,07/08/2022,Mei Garcia,"Burlington, VT 05401",C-12836,mpatel,"$5,000.00",Y,Silver,mei.garcia29@example.com,04/22/2025
+,Lantern Books,10/12/2023,Nora Osei,"Spokane, WA 99201",C-12847,admin,$500.00,Y,Gold,nora.osei87@example.com,06/15/2025
+n/a,Quarry Hill Farms,05/07/2022,Chen Nguyen,"Madison, WI 53703",C-12850,jlee,"$5,000.50",Y,Platinum,chen.nguyen24@example.com,05/10/2025
+n/a,Juniper & Vale,12/29/2024,Samuel Lindqvist,"Columbus, OH 43215",C-12858,mpatel,"$5,000.00",Y,Platinum,samuel.lindqvist89@example.com,03/24/2025
+call back,Lantern Books,09/04/2024,Ethan Rossi,"Boise, ID 83702",C-12865,mpatel,"$1,000.50",Y,Bronze,ethan.rossi75@example.com,10/11/2025
+check address,Northgate Dental,10/10/2022,Aisha Garcia,"Providence, RI 02903",C-12870,kowens,"$12,000.00",N,Platinum,aisha.garcia56@example.com,04/19/2025
+vip?,Copperline Electric,2023-08-04,Zara Reyes,"Boise, ID 83702",C-12881,mpatel,"$1,500.00",Y,Platinum,zara.reyes57@example.com,02/27/2025
+n/a,Lantern Books,01/20/2023,Chen Nguyen,"Columbus, OH 43215",C-12888,mpatel,"$5,000.00",Y,Bronze,chen.nguyen91@example.com,05/29/2025
+,,,,,,,,,,,
+check address,Harbor Lane Bakery,06/10/2024,Chen Silva,"Raleigh, NC 27601",C-12897,kowens,"$1,000.50",Y,Silver,chen.silva35@example.com,02/05/2025
+call back,Harbor Lane Bakery,05/29/2024,Aisha Dubois,"Newark, NJ 07102",C-12898,jlee,"$2,500.50",N,Gold,aisha.dubois65@example.com,10/12/2025
+,,,,,,,,,,,
+,Quarry Hill Farms,2022-11-14,Diego Garcia,"Boston, MA 02134",C-12906,mpatel,"$7,500.25",Y,Bronze,diego.garcia17@example.com,10/04/2025
+call back,Tidewater Marine,09/29/2022,Zara Osei,"Spokane, WA 99201",C-12918,mpatel,"$2,500.00",Y,Platinum,zara.osei88@example.com,09/23/2025
+check address,Harbor Lane Bakery,03/23/2025,Ethan Silva,"Savannah, GA 31401",C-12920,admin,"$2,500.50",Y,Platinum,ethan.silva73@example.com,06/28/2025
+,Redwood Print Co,02/17/2023,Lucas Silva,"Tucson, AZ 85701",C-12926,jlee,"$2,500.25",Y,Gold,lucas.silva90@example.com,08/14/2025
+TOTAL,,,,,,,"$90,504.00",,,,

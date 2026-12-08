@@ -1,0 +1,51 @@
+postal_code,source_name,city,state,firstname,email,street_address,address2,credit_limit,tier,phone_number,last_name,customer_id,updated_at,created_at,admin_graphql_id
+83702,POS,Boise,ID,Ravi,ravi.silva17@example.com,7968 Juniper Blvd,Floor 2,1500.25,silver,+1 503-349-5541,Silva,C-20503,2025-05-11,2024-07-19,gid://shop/Customer/205446439
+80202,C3,Denver,CO,James,james.okafor77@example.com,1523 Cedar Ln,,7500.25,bronze,+1 617-290-0604,Okafor,C-20507,2025-08-27,2024-02-06,gid://shop/Customer/638857900
+99201,WEB,Spokane,WA,Nora,nora.mensah63@example.com,7265 Birch Ave,,1500.00,bronze,+1 401-391-6747 x374,Mensah,C-20518,2025-04-12,2025-01-17,gid://shop/Customer/568664902
+05401,A1,Burlington,VT,Diego,diego.silva86@example.com,2381 Hawthorn Way,,5000.00,platinum,+1 617-571-7649,Silva,C-20527,2025-06-11,2023-01-18,gid://shop/Customer/717890982
+31401,A1,Savannah,GA,Mei,mei.rossi11@example.com,7717 Fir Ct,,1000.50,gold,+1 520-608-3663,Rossi,C-20531,2025-01-26,2024-10-07,gid://shop/Customer/949123051
+02134,D7,Boston,MA,Nora,nora.rossi21@example.com,8484 Cedar Ln,Apt 3,1500.00,gold,+1 303-564-2506,Rossi,C-20535,2025-02-24,2023-07-11,gid://shop/Customer/149854912
+27601,WEB,Raleigh,NC,Noah,noah.moreau24@example.com,8997 Hawthorn Way,Unit B,5000.00,silver,+1 503-876-8519 x316,Moreau,C-20546,2025-04-01,2025-01-31,gid://shop/Customer/463312536
+97205,A1,Portland,OR,Mei,mei.smith29@example.com,9180 Alder St,,5000.25,gold,+1 503-742-6830 x249,Smith,C-20555,2025-01-31,2024-12-17,gid://shop/Customer/718966481
+27601,C3,Raleigh,NC,Zara,zara.patel31@example.com,6018 Ivy Pl,,1000.00,bronze,+1 401-364-0183,Patel,C-20557,2025-04-10,2022-03-18,gid://shop/Customer/622378157
+05401,WEB,Burlington,VT,James,james.larsen43@example.com,8289 Hawthorn Way,Suite 210,500.25,bronze,+1 512-913-2030 x170,Larsen,C-20564,2025-09-10,2023-12-10,gid://shop/Customer/862305558
+93721,C3,Fresno,CA,Sofia,sofia.chowdhury82@example.com,3222 Fir Ct,Floor 2,12000.50,gold,+1 919-360-2784 x73,Chowdhury,C-20571,2025-06-26,2022-02-19,gid://shop/Customer/111105762
+31401,C3,Savannah,GA,Aisha,aisha.mensah90@example.com,4301 Cedar Ln,Suite 210,12000.00,silver,+1 303-912-6652,Mensah,C-20579,2025-06-24,2023-09-08,gid://shop/Customer/68393345
+07102,WEB,Newark,NJ,Samuel,samuel.silva10@example.com,8369 Cedar Ln,,7500.50,platinum,+1 401-726-7812,Silva,C-20586,2025-01-31,2023-06-16,gid://shop/Customer/710338856
+80202,POS,Denver,CO,Noah,noah.smith56@example.com,1854 Ivy Pl,,12000.50,platinum,+1 512-953-4405,Smith,C-20595,2025-09-20,2024-10-11,gid://shop/Customer/652044202
+31401,B2,Savannah,GA,Aisha,aisha.smith48@example.com,1162 Elm St,,5000.00,platinum,+1 973-928-1820,Smith,C-20599,2025-01-31,2023-05-24,gid://shop/Customer/639888771
+83702,C3,Boise,ID,Lucas,lucas.tanaka95@example.com,3544 Elm St,Apt 12C,7500.50,bronze,+1 520-832-8172,Tanaka,C-20609,2025-04-24,2022-11-21,gid://shop/Customer/162904443
+83702,A1,Boise,ID,Diego,diego.kim10@example.com,1280 Elm St,Unit B,500.50,platinum,+1 401-503-7157 x249,Kim,C-20616,2025-10-17,2024-07-20,gid://shop/Customer/797844599
+27601,C3,Raleigh,NC,Liam,liam.brennan77@example.com,1818 Birch Ave,,2500.00,bronze,+1 401-880-8921,Brennan,C-20621,2025-08-20,2022-01-10,gid://shop/Customer/503860697
+43215,A1,Columbus,OH,Priya,priya.silva50@example.com,4012 Fir Ct,,1500.25,silver,+1 919-277-0681,Silva,C-20627,2025-01-05,2023-04-12,gid://shop/Customer/600282954
+80202,A1,Denver,CO,Liam,liam.patel11@example.com,4370 Cedar Ln,,12000.50,bronze,+1 919-245-1910,Patel,C-20633,2025-05-16,2023-12-06,gid://shop/Customer/483804707
+85701,C3,Tucson,AZ,Elena,elena.silva43@example.com,1976 Cedar Ln,,12000.00,gold,+1 973-517-6905,Silva,C-20644,2025-06-24,2024-11-02,gid://shop/Customer/940769971
+05401,C3,Burlington,VT,Elena,elena.mensah96@example.com,9970 Grove Rd,,5000.25,gold,+1 503-308-7837,Mensah,C-20649,2025-10-09,2023-10-30,gid://shop/Customer/468895529
+93721,C3,Fresno,CA,Hannah,hannah.brennan79@example.com,8787 Fir Ct,Unit B,12000.00,silver,+1 512-446-2062,Brennan,C-20654,2025-08-20,2023-09-14,gid://shop/Customer/762890280
+83702,D7,Boise,ID,Diego,diego.okafor82@example.com,2259 Birch Ave,Apt 3,2500.00,gold,+1 617-326-8332,Okafor,C-20664,2025-04-28,2022-03-29,gid://shop/Customer/383798507
+97205,C3,Portland,OR,Chen,chen.fischer56@example.com,2402 Elm St,,2500.00,platinum,+1 303-329-0767,Fischer,C-20668,2025-02-01,2024-09-19,gid://shop/Customer/949614851
+99201,D7,Spokane,WA,Samuel,samuel.kim17@example.com,9048 Ivy Pl,,5000.00,platinum,+1 608-834-8437 x315,Kim,C-20676,2025-06-02,2023-06-27,gid://shop/Customer/824325262
+27601,POS,Raleigh,NC,Maria,maria.fischer29@example.com,9502 Alder St,,7500.25,bronze,+1 303-741-8327,Fischer,C-20688,2025-04-21,2024-07-31,gid://shop/Customer/216209609
+05401,A1,Burlington,VT,Diego,diego.okafor25@example.com,8057 Elm St,Apt 12C,1500.50,silver,+1 973-620-5137,Okafor,C-20692,2025-03-31,2023-05-17,gid://shop/Customer/735713318
+31401,C3,Savannah,GA,Samuel,samuel.rossi50@example.com,5944 Hawthorn Way,,5000.50,silver,+1 617-685-9836,Rossi,C-20696,2025-03-21,2024-04-28,gid://shop/Customer/354148304
+78701,D7,Austin,TX,Grace,grace.garcia53@example.com,6744 Dogwood Dr,Suite 210,1500.50,bronze,+1 617-881-7801,Garcia,C-20705,2025-02-02,2023-10-14,gid://shop/Customer/772070962
+93721,POS,Fresno,CA,Noah,noah.larsen41@example.com,341 Ivy Pl,,1500.25,silver,+1 520-349-0027,Larsen,C-20712,2025-06-14,2023-04-16,gid://shop/Customer/696920750
+43215,POS,Columbus,OH,Elena,elena.murphy30@example.com,1339 Dogwood Dr,Suite 210,12000.00,gold,+1 617-455-3952 x292,Murphy,C-20718,2025-03-13,2022-12-23,gid://shop/Customer/525705028
+02134,B2,Boston,MA,Liam,liam.patel58@example.com,8924 Elm St,,500.00,silver,+1 208-509-1615,Patel,C-20724,2025-08-11,2023-11-21,gid://shop/Customer/294495304
+05401,POS,Burlington,VT,Diego,diego.reyes45@example.com,9701 Hawthorn Way,,5000.00,silver,+1 303-919-1872 x381,Reyes,C-20734,2025-07-13,2023-06-11,gid://shop/Customer/705688709
+02903,WEB,Providence,RI,Mateo,mateo.lindqvist67@example.com,2126 Grove Rd,,2500.00,silver,+1 512-367-9259,Lindqvist,C-20743,2025-03-19,2024-11-22,gid://shop/Customer/566111970
+85701,WEB,Tucson,AZ,Nora,nora.chowdhury60@example.com,7488 Dogwood Dr,Floor 2,1000.00,platinum,+1 512-426-5110,Chowdhury,C-20751,2025-05-31,2022-09-15,gid://shop/Customer/109166312
+93721,A1,Fresno,CA,Ethan,ethan.smith73@example.com,4992 Cedar Ln,,12000.00,silver,+1 503-554-1852 x103,Smith,C-20756,2025-10-13,2025-02-05,gid://shop/Customer/770502039
+83702,POS,Boise,ID,Ravi,ravi.murphy43@example.com,6575 Birch Ave,Unit B,7500.50,bronze,+1 208-460-7976,Murphy,C-20759,2025-02-17,2022-04-24,gid://shop/Customer/425759229
+99201,D7,Spokane,WA,Hannah,hannah.alvarez19@example.com,5621 Ivy Pl,,1000.00,platinum,+1 919-806-1914,Alvarez,C-20772,2025-01-09,2023-03-04,gid://shop/Customer/151230656
+53703,B2,Madison,WI,Liam,liam.larsen33@example.com,1905 Cedar Ln,,1500.50,silver,+1 520-637-0002 x41,Larsen,C-20777,2025-01-10,2023-01-18,gid://shop/Customer/268305363
+97205,WEB,Portland,OR,Maria,maria.novak61@example.com,795 Juniper Blvd,Suite 210,5000.00,platinum,+1 512-294-9488,Novak,C-20781,2025-05-19,2022-06-10,gid://shop/Customer/561676360
+27601,B2,Raleigh,NC,Chen,chen.haddad13@example.com,8638 Ivy Pl,,2500.00,platinum,+1 208-679-4203,Haddad,C-20789,2025-04-27,2024-02-15,gid://shop/Customer/564272082
+85701,D7,Tucson,AZ,Liam,liam.nguyen45@example.com,3280 Dogwood Dr,,1000.00,gold,+1 520-954-0191,Nguyen,C-20798,2025-01-02,2023-04-19,gid://shop/Customer/523206294
+97205,A1,Portland,OR,Grace,grace.reyes22@example.com,477 Alder St,Suite 210,1000.00,bronze,+1 608-829-1102,Reyes,C-20801,2025-09-06,2023-11-01,gid://shop/Customer/653405358
+85701,A1,Tucson,AZ,Maria,maria.novak63@example.com,3065 Fir Ct,,2500.00,silver,+1 617-781-5715,Novak,C-20813,2025-07-24,2024-06-20,gid://shop/Customer/704130707
+07102,WEB,Newark,NJ,Aisha,aisha.murphy56@example.com,7357 Hawthorn Way,,1500.00,bronze,+1 919-695-9225,Murphy,C-20818,2025-09-18,2023-05-15,gid://shop/Customer/358659382
+53703,WEB,Madison,WI,Lucas,lucas.kim79@example.com,2407 Ivy Pl,Floor 2,12000.25,gold,+1 617-739-5852,Kim,C-20827,2025-04-29,2024-01-05,gid://shop/Customer/902535591
+53703,POS,Madison,WI,Mei,mei.dubois37@example.com,2969 Grove Rd,,1500.00,gold,+1 617-802-7522,Dubois,C-20833,2025-03-15,2022-10-04,gid://shop/Customer/731976546
+80202,D7,Denver,CO,Priya,priya.murphy11@example.com,5465 Alder St,Unit B,1500.00,gold,+1 919-932-9536 x398,Murphy,C-20838,2025-03-01,2024-04-13,gid://shop/Customer/165291671
+05401,A1,Burlington,VT,Kofi,kofi.smith72@example.com,8060 Birch Ave,Apt 12C,500.00,gold,+1 608-711-1926,Smith,C-20845,2025-06-13,2024-04-11,gid://shop/Customer/287735816

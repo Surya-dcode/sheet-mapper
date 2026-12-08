@@ -1,0 +1,103 @@
+{
+ "file": "hand_stacked_header_orders.csv",
+ "system": "hand",
+ "entity": "orders",
+ "columns": [
+  {
+   "source": "Order Number",
+   "target": "order_id",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Order Date",
+   "target": "order_date",
+   "transform": {
+    "op": "parse_date",
+    "format": "%Y-%m-%d"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Customer Account",
+   "target": "customer_id",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Ship To City",
+   "target": "ship_city",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Ship To State",
+   "target": "ship_state",
+   "transform": {
+    "op": "map_enum"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Ship To Zip",
+   "target": "ship_postal_code",
+   "transform": {
+    "op": "parse_zip"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Order Total",
+   "target": "total_amount",
+   "transform": {
+    "op": "parse_number",
+    "decimal": "."
+   },
+   "merge_into": null
+  }
+ ],
+ "records": [
+  {
+   "order_id": "SO-7001",
+   "order_date": "2024-06-01",
+   "customer_id": "C-10007",
+   "ship_city": "Austin",
+   "ship_state": "TX",
+   "ship_postal_code": "78701",
+   "total_amount": 410.0
+  },
+  {
+   "order_id": "SO-7002",
+   "order_date": "2024-06-03",
+   "customer_id": "C-10012",
+   "ship_city": "Boston",
+   "ship_state": "MA",
+   "ship_postal_code": "02134",
+   "total_amount": 95.5
+  },
+  {
+   "order_id": "SO-7003",
+   "order_date": "2024-06-03",
+   "customer_id": "C-10007",
+   "ship_city": "Spokane",
+   "ship_state": "WA",
+   "ship_postal_code": "99201",
+   "total_amount": 1200.0
+  },
+  {
+   "order_id": "SO-7004",
+   "order_date": "2024-06-09",
+   "customer_id": "C-10101",
+   "ship_city": "Savannah",
+   "ship_state": "GA",
+   "ship_postal_code": "31401",
+   "total_amount": 18.75
+  }
+ ]
+}

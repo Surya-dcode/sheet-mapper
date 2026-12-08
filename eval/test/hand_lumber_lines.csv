@@ -1,0 +1,7 @@
+Invoice,Item #,Desc,Qty,Each,Len,Wt (kg),Tax?
+SO-9001,LUM-2X4,Lumber 2x4 stud,12,$3.98,8',1.8,Y
+SO-9001,TRM-OAK-08,Oak trim,4,$12.50,96 in,0.9,Y
+SO-9001,HOSE-50,Garden hose,1,$29.00,50 ft,2.3,N
+SO-9002,CBL-12-2,Cable 12/2,2,"$1,104.00",250 ft,11.5,Y
+,,,,,,,
+TOTAL,,,,"$1,149.48",,,

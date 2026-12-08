@@ -1,0 +1,374 @@
+{
+ "file": "04_oldcrm_customers.csv",
+ "system": "oldcrm",
+ "entity": "customers",
+ "columns": [
+  {
+   "source": "CSZ",
+   "target": "city_state_zip",
+   "transform": {
+    "op": "split_city_state_zip"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "CRTD_DT",
+   "target": "created_at",
+   "transform": {
+    "op": "parse_date",
+    "format": "%m/%d/%y"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "EMAIL_ADDR",
+   "target": "email",
+   "transform": {
+    "op": "parse_email"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "CUST_NM",
+   "target": "full_name",
+   "transform": {
+    "op": "split_name",
+    "order": "last_first"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "UPD_DT",
+   "target": null,
+   "transform": null,
+   "merge_into": null
+  },
+  {
+   "source": "COMPANY",
+   "target": "company",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "CREDIT_LIM",
+   "target": "credit_limit",
+   "transform": {
+    "op": "parse_number",
+    "decimal": "."
+   },
+   "merge_into": null
+  },
+  {
+   "source": "CUST_ID",
+   "target": "customer_id",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  }
+ ],
+ "records": [
+  {
+   "city": "Denver",
+   "state": "CO",
+   "postal_code": "80202",
+   "created_at": "2023-10-30",
+   "email": "aisha.reyes42@example.com",
+   "first_name": "AISHA",
+   "last_name": "REYES",
+   "company": "Tidewater Marine",
+   "credit_limit": 2500.25,
+   "customer_id": "C-12105"
+  },
+  {
+   "city": "Fresno",
+   "state": "CA",
+   "postal_code": "93721",
+   "created_at": "2024-12-26",
+   "email": "aisha.alvarez72@example.com",
+   "first_name": "AISHA",
+   "last_name": "ALVAREZ",
+   "company": "Quarry Hill Farms",
+   "credit_limit": 1500.5,
+   "customer_id": "C-12113"
+  },
+  {
+   "city": "Madison",
+   "state": "WI",
+   "postal_code": "53703",
+   "created_at": "2022-11-03",
+   "email": "ethan.mensah75@example.com",
+   "first_name": "ETHAN",
+   "last_name": "MENSAH",
+   "company": "Copperline Electric",
+   "credit_limit": 7500,
+   "customer_id": "C-12117"
+  },
+  {
+   "city": "Savannah",
+   "state": "GA",
+   "postal_code": "31401",
+   "created_at": "2022-11-12",
+   "email": "sofia.patel55@example.com",
+   "first_name": "SOFIA",
+   "last_name": "PATEL",
+   "company": "Copperline Electric",
+   "credit_limit": 2500,
+   "customer_id": "C-12122"
+  },
+  {
+   "city": "Portland",
+   "state": "OR",
+   "postal_code": "97205",
+   "created_at": "2023-12-29",
+   "email": "ines.tanaka78@example.com",
+   "first_name": "INES",
+   "last_name": "TANAKA",
+   "company": "Tidewater Marine",
+   "credit_limit": 12000.5,
+   "customer_id": "C-12131"
+  },
+  {
+   "city": "Boston",
+   "state": "MA",
+   "postal_code": "02134",
+   "created_at": "2023-05-16",
+   "email": "samuel.nguyen44@example.com",
+   "first_name": "SAMUEL",
+   "last_name": "NGUYEN",
+   "company": "Juniper & Vale",
+   "credit_limit": 500,
+   "customer_id": "C-12135"
+  },
+  {
+   "city": "Austin",
+   "state": "TX",
+   "postal_code": "78701",
+   "created_at": "2024-11-08",
+   "email": "kofi.murphy38@example.com",
+   "first_name": "KOFI",
+   "last_name": "MURPHY",
+   "company": "Harbor Lane Bakery",
+   "credit_limit": 5000.25,
+   "customer_id": "C-12143"
+  },
+  {
+   "city": "Providence",
+   "state": "RI",
+   "postal_code": "02903",
+   "created_at": "2022-02-13",
+   "email": "ravi.novak55@example.com",
+   "first_name": "RAVI",
+   "last_name": "NOVAK",
+   "company": "Quarry Hill Farms",
+   "credit_limit": 1500,
+   "customer_id": "C-12155"
+  },
+  {
+   "city": "Boise",
+   "state": "ID",
+   "postal_code": "83702",
+   "created_at": "2023-10-10",
+   "email": "grace.patel37@example.com",
+   "first_name": "GRACE",
+   "last_name": "PATEL",
+   "company": "Northgate Dental",
+   "credit_limit": 5000,
+   "customer_id": "C-12161"
+  },
+  {
+   "city": "Raleigh",
+   "state": "NC",
+   "postal_code": "27601",
+   "created_at": "2022-07-03",
+   "email": "grace.chowdhury18@example.com",
+   "first_name": "GRACE",
+   "last_name": "CHOWDHURY",
+   "company": "Copperline Electric",
+   "credit_limit": 2500,
+   "customer_id": "C-12166"
+  },
+  {
+   "city": "Columbus",
+   "state": "OH",
+   "postal_code": "43215",
+   "created_at": "2024-05-01",
+   "email": "aisha.osei33@example.com",
+   "first_name": "AISHA",
+   "last_name": "OSEI",
+   "company": "Copperline Electric",
+   "credit_limit": 1500,
+   "customer_id": "C-12170"
+  },
+  {
+   "city": "Tucson",
+   "state": "AZ",
+   "postal_code": "85701",
+   "created_at": "2022-12-20",
+   "email": "james.nguyen37@example.com",
+   "first_name": "JAMES",
+   "last_name": "NGUYEN",
+   "company": "Copperline Electric",
+   "credit_limit": 1500,
+   "customer_id": "C-12181"
+  },
+  {
+   "city": "Spokane",
+   "state": "WA",
+   "postal_code": "99201",
+   "created_at": "2023-05-23",
+   "email": "grace.novak34@example.com",
+   "first_name": "GRACE",
+   "last_name": "NOVAK",
+   "company": "Tidewater Marine",
+   "credit_limit": 500,
+   "customer_id": "C-12190"
+  },
+  {
+   "city": "Spokane",
+   "state": "WA",
+   "postal_code": "99201",
+   "created_at": "2022-12-05",
+   "email": "ravi.chowdhury31@example.com",
+   "first_name": "RAVI",
+   "last_name": "CHOWDHURY",
+   "company": "Redwood Print Co",
+   "credit_limit": 1500,
+   "customer_id": "C-12195"
+  },
+  {
+   "city": "Denver",
+   "state": "CO",
+   "postal_code": "80202",
+   "created_at": "2022-10-03",
+   "email": "grace.moreau79@example.com",
+   "first_name": "GRACE",
+   "last_name": "MOREAU",
+   "company": "Juniper & Vale",
+   "credit_limit": 12000,
+   "customer_id": "C-12203"
+  },
+  {
+   "city": "Burlington",
+   "state": "VT",
+   "postal_code": "05401",
+   "created_at": "2024-11-09",
+   "email": "ravi.tanaka71@example.com",
+   "first_name": "RAVI",
+   "last_name": "TANAKA",
+   "company": "Mossbank Supply",
+   "credit_limit": 2500.25,
+   "customer_id": "C-12208"
+  },
+  {
+   "city": "Boston",
+   "state": "MA",
+   "postal_code": "02134",
+   "created_at": "2024-07-26",
+   "email": "omar.brennan26@example.com",
+   "first_name": "OMAR",
+   "last_name": "BRENNAN",
+   "company": "Lantern Books",
+   "credit_limit": 1500,
+   "customer_id": "C-12214"
+  },
+  {
+   "city": "Newark",
+   "state": "NJ",
+   "postal_code": "07102",
+   "created_at": "2024-06-19",
+   "email": "ravi.kowalski10@example.com",
+   "first_name": "RAVI",
+   "last_name": "KOWALSKI",
+   "company": "Orchard Street Cafe",
+   "credit_limit": 5000.25,
+   "customer_id": "C-12224"
+  },
+  {
+   "city": "Portland",
+   "state": "OR",
+   "postal_code": "97205",
+   "created_at": "2022-03-16",
+   "email": "noah.lindqvist78@example.com",
+   "first_name": "NOAH",
+   "last_name": "LINDQVIST",
+   "company": "Summit Physio",
+   "credit_limit": 5000.25,
+   "customer_id": "C-12226"
+  },
+  {
+   "city": "Fresno",
+   "state": "CA",
+   "postal_code": "93721",
+   "created_at": "2025-01-31",
+   "email": "lucas.rossi32@example.com",
+   "first_name": "LUCAS",
+   "last_name": "ROSSI",
+   "company": "Bluefin Outfitters",
+   "credit_limit": 12000.5,
+   "customer_id": "C-12239"
+  },
+  {
+   "city": "Portland",
+   "state": "OR",
+   "postal_code": "97205",
+   "created_at": "2025-01-13",
+   "email": "omar.reyes69@example.com",
+   "first_name": "OMAR",
+   "last_name": "REYES",
+   "company": "Harbor Lane Bakery",
+   "credit_limit": 5000.25,
+   "customer_id": "C-12245"
+  },
+  {
+   "city": "Madison",
+   "state": "WI",
+   "postal_code": "53703",
+   "created_at": "2024-05-20",
+   "email": "omar.garcia34@example.com",
+   "first_name": "OMAR",
+   "last_name": "GARCIA",
+   "company": "Northgate Dental",
+   "credit_limit": 1000.5,
+   "customer_id": "C-12251"
+  },
+  {
+   "city": "Austin",
+   "state": "TX",
+   "postal_code": "78701",
+   "created_at": "2022-12-23",
+   "email": "mateo.fischer67@example.com",
+   "first_name": "MATEO",
+   "last_name": "FISCHER",
+   "company": "Redwood Print Co",
+   "credit_limit": 1000.25,
+   "customer_id": "C-12259"
+  },
+  {
+   "city": "Raleigh",
+   "state": "NC",
+   "postal_code": "27601",
+   "created_at": "2024-08-05",
+   "email": "ethan.nguyen50@example.com",
+   "first_name": "ETHAN",
+   "last_name": "NGUYEN",
+   "company": "Juniper & Vale",
+   "credit_limit": 7500.25,
+   "customer_id": "C-12263"
+  },
+  {
+   "city": "Raleigh",
+   "state": "NC",
+   "postal_code": "27601",
+   "created_at": "2024-04-17",
+   "email": "sofia.haddad41@example.com",
+   "first_name": "SOFIA",
+   "last_name": "HADDAD",
+   "company": "Bluefin Outfitters",
+   "credit_limit": 12000.5,
+   "customer_id": "C-12272"
+  }
+ ]
+}

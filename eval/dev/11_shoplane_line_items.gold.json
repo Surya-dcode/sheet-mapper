@@ -1,0 +1,483 @@
+{
+ "file": "11_shoplane_line_items.csv",
+ "system": "shoplane",
+ "entity": "line_items",
+ "columns": [
+  {
+   "source": "variant_sku",
+   "target": "sku",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "quantity",
+   "target": "quantity",
+   "transform": {
+    "op": "parse_integer",
+    "decimal": "."
+   },
+   "merge_into": null
+  },
+  {
+   "source": "updated_at",
+   "target": null,
+   "transform": null,
+   "merge_into": null
+  },
+  {
+   "source": "weight_lb",
+   "target": "weight_lb",
+   "transform": {
+    "op": "parse_unit",
+    "from": "lb"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "taxable",
+   "target": "taxable",
+   "transform": {
+    "op": "parse_bool"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "name",
+   "target": "product_name",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "order_id",
+   "target": "order_id",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "line_number",
+   "target": "line_number",
+   "transform": {
+    "op": "parse_integer",
+    "decimal": "."
+   },
+   "merge_into": null
+  },
+  {
+   "source": "fax",
+   "target": null,
+   "transform": null,
+   "merge_into": null
+  },
+  {
+   "source": "discount_percent",
+   "target": "discount_pct",
+   "transform": {
+    "op": "parse_percent",
+    "decimal": "."
+   },
+   "merge_into": null
+  },
+  {
+   "source": "price",
+   "target": "unit_price",
+   "transform": {
+    "op": "parse_number",
+    "decimal": "."
+   },
+   "merge_into": null
+  }
+ ],
+ "records": [
+  {
+   "sku": "HOSE-50",
+   "quantity": 10,
+   "weight_lb": 18.9,
+   "taxable": false,
+   "product_name": "Garden hose 50 ft",
+   "order_id": "SO-55300",
+   "line_number": 1,
+   "discount_pct": 5.0,
+   "unit_price": 91.98
+  },
+  {
+   "sku": "BRKT-ST-4",
+   "quantity": 14,
+   "weight_lb": 32.0,
+   "taxable": false,
+   "product_name": "Steel bracket 4 in",
+   "order_id": "SO-55300",
+   "line_number": 2,
+   "discount_pct": 0.0,
+   "unit_price": 135.42
+  },
+  {
+   "sku": "PIPE-075-CU",
+   "quantity": 25,
+   "weight_lb": 31.1,
+   "taxable": true,
+   "product_name": "Copper pipe 3/4 in",
+   "order_id": "SO-55300",
+   "line_number": 3,
+   "discount_pct": 5.0,
+   "unit_price": 45.85
+  },
+  {
+   "sku": "CBL-12-2",
+   "quantity": 34,
+   "weight_lb": 22.8,
+   "taxable": false,
+   "product_name": "Cable 12/2 NM-B",
+   "order_id": "SO-55303",
+   "line_number": 1,
+   "discount_pct": 0.0,
+   "unit_price": 75.01
+  },
+  {
+   "sku": "HOSE-50",
+   "quantity": 36,
+   "weight_lb": 31.5,
+   "taxable": true,
+   "product_name": "Garden hose 50 ft",
+   "order_id": "SO-55303",
+   "line_number": 2,
+   "discount_pct": 0.0,
+   "unit_price": 310.33
+  },
+  {
+   "sku": "HOSE-50",
+   "quantity": 2,
+   "weight_lb": 8.9,
+   "taxable": true,
+   "product_name": "Garden hose 50 ft",
+   "order_id": "SO-55303",
+   "line_number": 3,
+   "discount_pct": 25.0,
+   "unit_price": 311.83
+  },
+  {
+   "sku": "CBL-12-2",
+   "quantity": 27,
+   "weight_lb": 3.4,
+   "taxable": true,
+   "product_name": "Cable 12/2 NM-B",
+   "order_id": "SO-55306",
+   "line_number": 1,
+   "discount_pct": 10.0,
+   "unit_price": 37.85
+  },
+  {
+   "sku": "CBL-12-2",
+   "quantity": 15,
+   "weight_lb": 39.6,
+   "taxable": false,
+   "product_name": "Cable 12/2 NM-B",
+   "order_id": "SO-55306",
+   "line_number": 2,
+   "discount_pct": 10.0,
+   "unit_price": 289.05
+  },
+  {
+   "sku": "ROPE-NY-38",
+   "quantity": 17,
+   "weight_lb": 13.4,
+   "taxable": false,
+   "product_name": "Nylon rope 3/8",
+   "order_id": "SO-55306",
+   "line_number": 3,
+   "discount_pct": 10.0,
+   "unit_price": 78.44
+  },
+  {
+   "sku": "PIPE-075-CU",
+   "quantity": 16,
+   "weight_lb": 11.4,
+   "taxable": true,
+   "product_name": "Copper pipe 3/4 in",
+   "order_id": "SO-55309",
+   "line_number": 1,
+   "discount_pct": 0.0,
+   "unit_price": 61.36
+  },
+  {
+   "sku": "RAIL-AL-10",
+   "quantity": 27,
+   "weight_lb": 32.3,
+   "taxable": false,
+   "product_name": "Aluminium rail",
+   "order_id": "SO-55309",
+   "line_number": 2,
+   "discount_pct": 15.0,
+   "unit_price": 18.25
+  },
+  {
+   "sku": "ROPE-NY-38",
+   "quantity": 28,
+   "weight_lb": 23.0,
+   "taxable": true,
+   "product_name": "Nylon rope 3/8",
+   "order_id": "SO-55309",
+   "line_number": 3,
+   "discount_pct": 5.0,
+   "unit_price": 293.31
+  },
+  {
+   "sku": "LUM-2X4",
+   "quantity": 9,
+   "weight_lb": 31.0,
+   "taxable": false,
+   "product_name": "Lumber 2x4 stud",
+   "order_id": "SO-55312",
+   "line_number": 1,
+   "discount_pct": 5.0,
+   "unit_price": 115.16
+  },
+  {
+   "sku": "BRKT-ST-4",
+   "quantity": 17,
+   "weight_lb": 16.0,
+   "taxable": false,
+   "product_name": "Steel bracket 4 in",
+   "order_id": "SO-55312",
+   "line_number": 2,
+   "discount_pct": 10.0,
+   "unit_price": 24.85
+  },
+  {
+   "sku": "PIPE-075-CU",
+   "quantity": 34,
+   "weight_lb": 42.3,
+   "taxable": false,
+   "product_name": "Copper pipe 3/4 in",
+   "order_id": "SO-55312",
+   "line_number": 3,
+   "discount_pct": 0.0,
+   "unit_price": 116.9
+  },
+  {
+   "sku": "LUM-2X4",
+   "quantity": 34,
+   "weight_lb": 45.6,
+   "taxable": false,
+   "product_name": "Lumber 2x4 stud",
+   "order_id": "SO-55315",
+   "line_number": 1,
+   "discount_pct": 0.0,
+   "unit_price": 241.2
+  },
+  {
+   "sku": "CBL-12-2",
+   "quantity": 15,
+   "weight_lb": 11.2,
+   "taxable": true,
+   "product_name": "Cable 12/2 NM-B",
+   "order_id": "SO-55315",
+   "line_number": 2,
+   "discount_pct": 0.0,
+   "unit_price": 88.34
+  },
+  {
+   "sku": "ROPE-NY-38",
+   "quantity": 3,
+   "weight_lb": 21.3,
+   "taxable": true,
+   "product_name": "Nylon rope 3/8",
+   "order_id": "SO-55315",
+   "line_number": 3,
+   "discount_pct": 0.0,
+   "unit_price": 225.33
+  },
+  {
+   "sku": "BRKT-ST-4",
+   "quantity": 20,
+   "weight_lb": 6.4,
+   "taxable": true,
+   "product_name": "Steel bracket 4 in",
+   "order_id": "SO-55318",
+   "line_number": 1,
+   "discount_pct": 10.0,
+   "unit_price": 163.65
+  },
+  {
+   "sku": "HOSE-50",
+   "quantity": 14,
+   "weight_lb": 12.2,
+   "taxable": true,
+   "product_name": "Garden hose 50 ft",
+   "order_id": "SO-55318",
+   "line_number": 2,
+   "discount_pct": 15.0,
+   "unit_price": 137.51
+  },
+  {
+   "sku": "BRKT-ST-4",
+   "quantity": 26,
+   "weight_lb": 36.4,
+   "taxable": false,
+   "product_name": "Steel bracket 4 in",
+   "order_id": "SO-55318",
+   "line_number": 3,
+   "discount_pct": 5.0,
+   "unit_price": 218.16
+  },
+  {
+   "sku": "CBL-12-2",
+   "quantity": 27,
+   "weight_lb": 31.0,
+   "taxable": true,
+   "product_name": "Cable 12/2 NM-B",
+   "order_id": "SO-55321",
+   "line_number": 1,
+   "discount_pct": 0.0,
+   "unit_price": 72.99
+  },
+  {
+   "sku": "CBL-12-2",
+   "quantity": 3,
+   "weight_lb": 5.6,
+   "taxable": false,
+   "product_name": "Cable 12/2 NM-B",
+   "order_id": "SO-55321",
+   "line_number": 2,
+   "discount_pct": 0.0,
+   "unit_price": 27.53
+  },
+  {
+   "sku": "LUM-2X4",
+   "quantity": 9,
+   "weight_lb": 53.0,
+   "taxable": true,
+   "product_name": "Lumber 2x4 stud",
+   "order_id": "SO-55321",
+   "line_number": 3,
+   "discount_pct": 10.0,
+   "unit_price": 28.76
+  },
+  {
+   "sku": "TRM-OAK-08",
+   "quantity": 32,
+   "weight_lb": 15.2,
+   "taxable": true,
+   "product_name": "Oak trim 8 ft",
+   "order_id": "SO-55324",
+   "line_number": 1,
+   "discount_pct": 5.0,
+   "unit_price": 140.39
+  },
+  {
+   "sku": "CBL-12-2",
+   "quantity": 35,
+   "weight_lb": 14.1,
+   "taxable": true,
+   "product_name": "Cable 12/2 NM-B",
+   "order_id": "SO-55324",
+   "line_number": 2,
+   "discount_pct": 15.0,
+   "unit_price": 179.53
+  },
+  {
+   "sku": "TRM-OAK-08",
+   "quantity": 2,
+   "weight_lb": 20.1,
+   "taxable": true,
+   "product_name": "Oak trim 8 ft",
+   "order_id": "SO-55324",
+   "line_number": 3,
+   "discount_pct": 10.0,
+   "unit_price": 314.78
+  },
+  {
+   "sku": "CBL-12-2",
+   "quantity": 39,
+   "weight_lb": 59.5,
+   "taxable": false,
+   "product_name": "Cable 12/2 NM-B",
+   "order_id": "SO-55327",
+   "line_number": 1,
+   "discount_pct": 5.0,
+   "unit_price": 249.49
+  },
+  {
+   "sku": "CBL-12-2",
+   "quantity": 25,
+   "weight_lb": 0.5,
+   "taxable": true,
+   "product_name": "Cable 12/2 NM-B",
+   "order_id": "SO-55327",
+   "line_number": 2,
+   "discount_pct": 5.0,
+   "unit_price": 317.27
+  },
+  {
+   "sku": "CBL-12-2",
+   "quantity": 20,
+   "weight_lb": 22.8,
+   "taxable": false,
+   "product_name": "Cable 12/2 NM-B",
+   "order_id": "SO-55327",
+   "line_number": 3,
+   "discount_pct": 0.0,
+   "unit_price": 234.19
+  },
+  {
+   "sku": "CBL-12-2",
+   "quantity": 38,
+   "weight_lb": 51.6,
+   "taxable": true,
+   "product_name": "Cable 12/2 NM-B",
+   "order_id": "SO-55330",
+   "line_number": 1,
+   "discount_pct": 0.0,
+   "unit_price": 30.19
+  },
+  {
+   "sku": "HOSE-50",
+   "quantity": 33,
+   "weight_lb": 37.4,
+   "taxable": true,
+   "product_name": "Garden hose 50 ft",
+   "order_id": "SO-55330",
+   "line_number": 2,
+   "discount_pct": 0.0,
+   "unit_price": 246.05
+  },
+  {
+   "sku": "CBL-12-2",
+   "quantity": 14,
+   "weight_lb": 39.8,
+   "taxable": true,
+   "product_name": "Cable 12/2 NM-B",
+   "order_id": "SO-55330",
+   "line_number": 3,
+   "discount_pct": 0.0,
+   "unit_price": 86.8
+  },
+  {
+   "sku": "TRM-OAK-08",
+   "quantity": 21,
+   "weight_lb": 59.5,
+   "taxable": true,
+   "product_name": "Oak trim 8 ft",
+   "order_id": "SO-55333",
+   "line_number": 1,
+   "discount_pct": 5.0,
+   "unit_price": 128.97
+  },
+  {
+   "sku": "ROPE-NY-38",
+   "quantity": 26,
+   "weight_lb": 5.2,
+   "taxable": true,
+   "product_name": "Nylon rope 3/8",
+   "order_id": "SO-55333",
+   "line_number": 2,
+   "discount_pct": 25.0,
+   "unit_price": 303.03
+  }
+ ]
+}

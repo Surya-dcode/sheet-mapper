@@ -1,0 +1,481 @@
+{
+ "file": "01_shoplane_customers.csv",
+ "system": "shoplane",
+ "entity": "customers",
+ "columns": [
+  {
+   "source": "id",
+   "target": "customer_id",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "country_code",
+   "target": "country",
+   "transform": {
+    "op": "map_enum"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "city",
+   "target": "city",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "phone",
+   "target": "phone",
+   "transform": {
+    "op": "parse_phone"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "signup_date",
+   "target": "created_at",
+   "transform": {
+    "op": "parse_date",
+    "format": "%Y-%m-%d"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "full_name",
+   "target": "full_name",
+   "transform": {
+    "op": "split_name",
+    "order": "first_last"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "fax",
+   "target": null,
+   "transform": null,
+   "merge_into": null
+  },
+  {
+   "source": "province_code",
+   "target": "state",
+   "transform": {
+    "op": "map_enum"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "email_address",
+   "target": "email",
+   "transform": {
+    "op": "parse_email"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "street_address",
+   "target": "street",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "address2",
+   "target": "street",
+   "transform": null,
+   "merge_into": "street"
+  },
+  {
+   "source": "zip",
+   "target": "postal_code",
+   "transform": {
+    "op": "parse_zip"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "company_name",
+   "target": "company",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "updated_at",
+   "target": null,
+   "transform": null,
+   "merge_into": null
+  }
+ ],
+ "records": [
+  {
+   "customer_id": "C-10006",
+   "country": "US",
+   "city": "Newark",
+   "phone": "+14018676219",
+   "created_at": "2024-06-05",
+   "first_name": "Ravi",
+   "last_name": "Patel",
+   "state": "NJ",
+   "email": "ravi.patel67@example.com",
+   "street": "8003 Alder St Apt 12C",
+   "postal_code": "07102",
+   "company": "Harbor Lane Bakery"
+  },
+  {
+   "customer_id": "C-10007",
+   "country": "US",
+   "city": "Burlington",
+   "phone": "+15122220416",
+   "created_at": "2022-03-01",
+   "first_name": "Mateo",
+   "last_name": "Reyes",
+   "state": "VT",
+   "email": "mateo.reyes50@example.com",
+   "street": "6255 Dogwood Dr Apt 12C",
+   "postal_code": "05401",
+   "company": "Bluefin Outfitters"
+  },
+  {
+   "customer_id": "C-10015",
+   "country": "US",
+   "city": "Madison",
+   "phone": "+19732226818",
+   "created_at": "2022-09-05",
+   "first_name": "Nora",
+   "last_name": "Haddad",
+   "state": "WI",
+   "email": "nora.haddad68@example.com",
+   "street": "1648 Cedar Ln Unit B",
+   "postal_code": "53703",
+   "company": "Lantern Books"
+  },
+  {
+   "customer_id": "C-10024",
+   "country": "US",
+   "city": "Boise",
+   "phone": "+15208030565",
+   "created_at": "2022-12-21",
+   "first_name": "Hannah",
+   "last_name": "Rossi",
+   "state": "ID",
+   "email": "hannah.rossi74@example.com",
+   "street": "6633 Grove Rd",
+   "postal_code": "83702",
+   "company": "Tidewater Marine"
+  },
+  {
+   "customer_id": "C-10029",
+   "country": "US",
+   "city": "Raleigh",
+   "phone": "+15205798023",
+   "created_at": "2025-03-30",
+   "first_name": "Ethan",
+   "last_name": "Osei",
+   "state": "NC",
+   "email": "ethan.osei76@example.com",
+   "street": "722 Elm St Floor 2",
+   "postal_code": "27601",
+   "company": "Summit Physio"
+  },
+  {
+   "customer_id": "C-10039",
+   "country": "US",
+   "city": "Raleigh",
+   "phone": "+15207265633",
+   "created_at": "2023-07-06",
+   "first_name": "Maria",
+   "last_name": "Kowalski",
+   "state": "NC",
+   "email": "maria.kowalski39@example.com",
+   "street": "5798 Hawthorn Way",
+   "postal_code": "27601",
+   "company": "Mossbank Supply"
+  },
+  {
+   "customer_id": "C-10048",
+   "country": "US",
+   "city": "Burlington",
+   "phone": "+13036360919",
+   "created_at": "2024-10-30",
+   "first_name": "Ava",
+   "last_name": "Novak",
+   "state": "VT",
+   "email": "ava.novak81@example.com",
+   "street": "9348 Ivy Pl Suite 210",
+   "postal_code": "05401",
+   "company": "Juniper & Vale"
+  },
+  {
+   "customer_id": "C-10055",
+   "country": "US",
+   "city": "Raleigh",
+   "phone": "+16086699828x127",
+   "created_at": "2025-04-11",
+   "first_name": "Grace",
+   "last_name": "Okafor",
+   "state": "NC",
+   "email": "grace.okafor88@example.com",
+   "street": "2913 Ivy Pl",
+   "postal_code": "27601",
+   "company": "Orchard Street Cafe"
+  },
+  {
+   "customer_id": "C-10059",
+   "country": "US",
+   "city": "Portland",
+   "phone": "+19734554401x329",
+   "created_at": "2022-05-23",
+   "first_name": "Ines",
+   "last_name": "Patel",
+   "state": "OR",
+   "email": "ines.patel11@example.com",
+   "street": "5653 Elm St",
+   "postal_code": "97205",
+   "company": "Northgate Dental"
+  },
+  {
+   "customer_id": "C-10065",
+   "country": "US",
+   "city": "Newark",
+   "phone": "+14013160387",
+   "created_at": "2023-06-14",
+   "first_name": "Samuel",
+   "last_name": "Larsen",
+   "state": "NJ",
+   "email": "samuel.larsen73@example.com",
+   "street": "6906 Dogwood Dr",
+   "postal_code": "07102",
+   "company": "Juniper & Vale"
+  },
+  {
+   "customer_id": "C-10070",
+   "country": "US",
+   "city": "Austin",
+   "phone": "+14019218295",
+   "created_at": "2024-07-12",
+   "first_name": "Maria",
+   "last_name": "Haddad",
+   "state": "TX",
+   "email": "maria.haddad30@example.com",
+   "street": "3624 Ivy Pl",
+   "postal_code": "78701",
+   "company": "Lantern Books"
+  },
+  {
+   "customer_id": "C-10082",
+   "country": "US",
+   "city": "Burlington",
+   "phone": "+15129554892x118",
+   "created_at": "2023-09-28",
+   "first_name": "Ines",
+   "last_name": "Murphy",
+   "state": "VT",
+   "email": "ines.murphy64@example.com",
+   "street": "5029 Birch Ave Apt 3",
+   "postal_code": "05401",
+   "company": "Bluefin Outfitters"
+  },
+  {
+   "customer_id": "C-10090",
+   "country": "US",
+   "city": "Boston",
+   "phone": "+12084229343",
+   "created_at": "2023-02-15",
+   "first_name": "Ravi",
+   "last_name": "Brennan",
+   "state": "MA",
+   "email": "ravi.brennan14@example.com",
+   "street": "8347 Alder St Apt 12C",
+   "postal_code": "02134",
+   "company": "Tidewater Marine"
+  },
+  {
+   "customer_id": "C-10095",
+   "country": "US",
+   "city": "Columbus",
+   "phone": "+15125336591",
+   "created_at": "2023-11-03",
+   "first_name": "Zara",
+   "last_name": "Nguyen",
+   "state": "OH",
+   "email": "zara.nguyen73@example.com",
+   "street": "2581 Dogwood Dr",
+   "postal_code": "43215",
+   "company": "Bluefin Outfitters"
+  },
+  {
+   "customer_id": "C-10104",
+   "country": "US",
+   "city": "Newark",
+   "phone": "+19195528754",
+   "created_at": "2022-03-24",
+   "first_name": "Mei",
+   "last_name": "Kowalski",
+   "state": "NJ",
+   "email": "mei.kowalski58@example.com",
+   "street": "3854 Birch Ave",
+   "postal_code": "07102",
+   "company": "Lantern Books"
+  },
+  {
+   "customer_id": "C-10107",
+   "country": "US",
+   "city": "Boise",
+   "phone": "+16085481866",
+   "created_at": "2025-04-02",
+   "first_name": "Mateo",
+   "last_name": "Tanaka",
+   "state": "ID",
+   "email": "mateo.tanaka57@example.com",
+   "street": "8018 Cedar Ln",
+   "postal_code": "83702",
+   "company": "Mossbank Supply"
+  },
+  {
+   "customer_id": "C-10118",
+   "country": "US",
+   "city": "Tucson",
+   "phone": "+16175491879",
+   "created_at": "2025-01-31",
+   "first_name": "Mei",
+   "last_name": "Patel",
+   "state": "AZ",
+   "email": "mei.patel28@example.com",
+   "street": "1265 Juniper Blvd",
+   "postal_code": "85701",
+   "company": "Redwood Print Co"
+  },
+  {
+   "customer_id": "C-10122",
+   "country": "US",
+   "city": "Raleigh",
+   "phone": "+15032464845x353",
+   "created_at": "2022-08-24",
+   "first_name": "Hannah",
+   "last_name": "Murphy",
+   "state": "NC",
+   "email": "hannah.murphy45@example.com",
+   "street": "1512 Grove Rd",
+   "postal_code": "27601",
+   "company": "Bluefin Outfitters"
+  },
+  {
+   "customer_id": "C-10129",
+   "country": "US",
+   "city": "Tucson",
+   "phone": "+13033621684",
+   "created_at": "2023-06-03",
+   "first_name": "Priya",
+   "last_name": "Murphy",
+   "state": "AZ",
+   "email": "priya.murphy31@example.com",
+   "street": "8905 Elm St Floor 2",
+   "postal_code": "85701",
+   "company": "Redwood Print Co"
+  },
+  {
+   "customer_id": "C-10139",
+   "country": "US",
+   "city": "Austin",
+   "phone": "+12085277370",
+   "created_at": "2024-07-22",
+   "first_name": "Samuel",
+   "last_name": "Tanaka",
+   "state": "TX",
+   "email": "samuel.tanaka47@example.com",
+   "street": "1041 Birch Ave Unit B",
+   "postal_code": "78701",
+   "company": "Redwood Print Co"
+  },
+  {
+   "customer_id": "C-10141",
+   "country": "US",
+   "city": "Raleigh",
+   "phone": "+16082834600x395",
+   "created_at": "2023-04-11",
+   "first_name": "Mateo",
+   "last_name": "Smith",
+   "state": "NC",
+   "email": "mateo.smith41@example.com",
+   "street": "1492 Juniper Blvd Unit B",
+   "postal_code": "27601",
+   "company": "Summit Physio"
+  },
+  {
+   "customer_id": "C-10149",
+   "country": "US",
+   "city": "Burlington",
+   "phone": "+16083038916",
+   "created_at": "2023-03-27",
+   "first_name": "Sofia",
+   "last_name": "Tanaka",
+   "state": "VT",
+   "email": "sofia.tanaka41@example.com",
+   "street": "1518 Dogwood Dr",
+   "postal_code": "05401",
+   "company": "Mossbank Supply"
+  },
+  {
+   "customer_id": "C-10154",
+   "country": "US",
+   "city": "Savannah",
+   "phone": "+15124975884",
+   "created_at": "2022-06-07",
+   "first_name": "Mateo",
+   "last_name": "Silva",
+   "state": "GA",
+   "email": "mateo.silva12@example.com",
+   "street": "1663 Ivy Pl Unit B",
+   "postal_code": "31401",
+   "company": "Northgate Dental"
+  },
+  {
+   "customer_id": "C-10163",
+   "country": "US",
+   "city": "Savannah",
+   "phone": "+19198164808x115",
+   "created_at": "2023-10-10",
+   "first_name": "Liam",
+   "last_name": "Garcia",
+   "state": "GA",
+   "email": "liam.garcia23@example.com",
+   "street": "8947 Alder St",
+   "postal_code": "31401",
+   "company": "Northgate Dental"
+  },
+  {
+   "customer_id": "C-10173",
+   "country": "US",
+   "city": "Raleigh",
+   "phone": "+13034581055",
+   "created_at": "2025-01-13",
+   "first_name": "Hannah",
+   "last_name": "Alvarez",
+   "state": "NC",
+   "email": "hannah.alvarez95@example.com",
+   "street": "7057 Ivy Pl Unit B",
+   "postal_code": "27601",
+   "company": "Summit Physio"
+  },
+  {
+   "customer_id": "C-10175",
+   "country": "US",
+   "city": "Boston",
+   "phone": "+15207840309x191",
+   "created_at": "2022-10-11",
+   "first_name": "Lucas",
+   "last_name": "Tanaka",
+   "state": "MA",
+   "email": "lucas.tanaka92@example.com",
+   "street": "2275 Juniper Blvd Suite 210",
+   "postal_code": "02134",
+   "company": "Mossbank Supply"
+  }
+ ]
+}

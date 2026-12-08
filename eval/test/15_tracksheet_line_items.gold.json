@@ -1,0 +1,316 @@
+{
+ "file": "15_tracksheet_line_items.csv",
+ "system": "tracksheet",
+ "entity": "line_items",
+ "columns": [
+  {
+   "source": "Last Contacted",
+   "target": null,
+   "transform": null,
+   "merge_into": null
+  },
+  {
+   "source": "How many",
+   "target": "quantity",
+   "transform": {
+    "op": "parse_integer",
+    "decimal": "."
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Ln",
+   "target": "line_number",
+   "transform": {
+    "op": "parse_integer",
+    "decimal": "."
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Follow up?",
+   "target": null,
+   "transform": null,
+   "merge_into": null
+  },
+  {
+   "source": "Weight",
+   "target": "weight_lb",
+   "transform": {
+    "op": "parse_unit",
+    "from": "lb"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Length",
+   "target": "length_ft",
+   "transform": {
+    "op": "parse_unit",
+    "from": "ft"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "SKU",
+   "target": "sku",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Order #",
+   "target": "order_id",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Description",
+   "target": "product_name",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Rep",
+   "target": null,
+   "transform": null,
+   "merge_into": null
+  },
+  {
+   "source": "Disc",
+   "target": "discount_pct",
+   "transform": {
+    "op": "parse_percent",
+    "decimal": "."
+   },
+   "merge_into": null
+  }
+ ],
+ "records": [
+  {
+   "quantity": 23,
+   "line_number": 1,
+   "weight_lb": 29.9,
+   "length_ft": 22.01,
+   "sku": "PIPE-075-CU",
+   "order_id": "SO-55420",
+   "product_name": "Copper pipe 3/4 in",
+   "discount_pct": 0.0
+  },
+  {
+   "quantity": 4,
+   "line_number": 2,
+   "weight_lb": 58.2,
+   "length_ft": 36.0,
+   "sku": "RAIL-AL-10",
+   "order_id": "SO-55420",
+   "product_name": "Aluminium rail",
+   "discount_pct": 15.0
+  },
+  {
+   "quantity": 7,
+   "line_number": 3,
+   "weight_lb": 30.2,
+   "length_ft": 4.0,
+   "sku": "RAIL-AL-10",
+   "order_id": "SO-55420",
+   "product_name": "Aluminium rail",
+   "discount_pct": 5.0
+  },
+  {
+   "quantity": 24,
+   "line_number": 1,
+   "weight_lb": 36.1,
+   "length_ft": 29.0,
+   "sku": "RAIL-AL-10",
+   "order_id": "SO-55423",
+   "product_name": "Aluminium rail",
+   "discount_pct": 0.0
+  },
+  {
+   "quantity": 25,
+   "line_number": 2,
+   "weight_lb": 31.7,
+   "length_ft": 24.51,
+   "sku": "RAIL-AL-10",
+   "order_id": "SO-55423",
+   "product_name": "Aluminium rail",
+   "discount_pct": 5.0
+  },
+  {
+   "quantity": 14,
+   "line_number": 3,
+   "weight_lb": 39.4,
+   "length_ft": 26.5,
+   "sku": "ROPE-NY-38",
+   "order_id": "SO-55423",
+   "product_name": "Nylon rope 3/8",
+   "discount_pct": 15.0
+  },
+  {
+   "quantity": 13,
+   "line_number": 1,
+   "weight_lb": 59.8,
+   "length_ft": 20.51,
+   "sku": "CBL-12-2",
+   "order_id": "SO-55426",
+   "product_name": "Cable 12/2 NM-B",
+   "discount_pct": 5.0
+  },
+  {
+   "quantity": 4,
+   "line_number": 2,
+   "weight_lb": 9.6,
+   "length_ft": 29.99,
+   "sku": "RAIL-AL-10",
+   "order_id": "SO-55426",
+   "product_name": "Aluminium rail",
+   "discount_pct": 15.0
+  },
+  {
+   "quantity": 9,
+   "line_number": 3,
+   "weight_lb": 28.1,
+   "length_ft": 8.5,
+   "sku": "ROPE-NY-38",
+   "order_id": "SO-55426",
+   "product_name": "Nylon rope 3/8",
+   "discount_pct": 25.0
+  },
+  {
+   "quantity": 22,
+   "line_number": 1,
+   "weight_lb": 46.9,
+   "length_ft": 34.51,
+   "sku": "TRM-OAK-08",
+   "order_id": "SO-55429",
+   "product_name": "Oak trim 8 ft",
+   "discount_pct": 10.0
+  },
+  {
+   "quantity": 4,
+   "line_number": 2,
+   "weight_lb": 34.8,
+   "length_ft": 29.49,
+   "sku": "PIPE-075-CU",
+   "order_id": "SO-55429",
+   "product_name": "Copper pipe 3/4 in",
+   "discount_pct": 5.0
+  },
+  {
+   "quantity": 24,
+   "line_number": 3,
+   "weight_lb": 53.3,
+   "length_ft": 8.99,
+   "sku": "BRKT-ST-4",
+   "order_id": "SO-55429",
+   "product_name": "Steel bracket 4 in",
+   "discount_pct": 15.0
+  },
+  {
+   "quantity": 34,
+   "line_number": 1,
+   "weight_lb": 31.9,
+   "length_ft": 8.99,
+   "sku": "HOSE-50",
+   "order_id": "SO-55432",
+   "product_name": "Garden hose 50 ft",
+   "discount_pct": 0.0
+  },
+  {
+   "quantity": 28,
+   "line_number": 2,
+   "weight_lb": 8.4,
+   "length_ft": 37.5,
+   "sku": "BRKT-ST-4",
+   "order_id": "SO-55432",
+   "product_name": "Steel bracket 4 in",
+   "discount_pct": 10.0
+  },
+  {
+   "quantity": 36,
+   "line_number": 3,
+   "weight_lb": 6.7,
+   "length_ft": 20.5,
+   "sku": "PIPE-075-CU",
+   "order_id": "SO-55432",
+   "product_name": "Copper pipe 3/4 in",
+   "discount_pct": 5.0
+  },
+  {
+   "quantity": 21,
+   "line_number": 1,
+   "weight_lb": 3.9,
+   "length_ft": 34.5,
+   "sku": "BRKT-ST-4",
+   "order_id": "SO-55435",
+   "product_name": "Steel bracket 4 in",
+   "discount_pct": 15.0
+  },
+  {
+   "quantity": 36,
+   "line_number": 2,
+   "weight_lb": 2.6,
+   "length_ft": 29.0,
+   "sku": "TRM-OAK-08",
+   "order_id": "SO-55435",
+   "product_name": "Oak trim 8 ft",
+   "discount_pct": 0.0
+  },
+  {
+   "quantity": 12,
+   "line_number": 3,
+   "weight_lb": 13.0,
+   "length_ft": 37.0,
+   "sku": "ROPE-NY-38",
+   "order_id": "SO-55435",
+   "product_name": "Nylon rope 3/8",
+   "discount_pct": 5.0
+  },
+  {
+   "quantity": 18,
+   "line_number": 1,
+   "weight_lb": 42.5,
+   "length_ft": 17.0,
+   "sku": "CBL-12-2",
+   "order_id": "SO-55438",
+   "product_name": "Cable 12/2 NM-B",
+   "discount_pct": 10.0
+  },
+  {
+   "quantity": 38,
+   "line_number": 2,
+   "weight_lb": 58.4,
+   "length_ft": 25.0,
+   "sku": "LUM-2X4",
+   "order_id": "SO-55438",
+   "product_name": "Lumber 2x4 stud",
+   "discount_pct": 25.0
+  },
+  {
+   "quantity": 8,
+   "line_number": 3,
+   "weight_lb": 11.2,
+   "length_ft": 8.0,
+   "sku": "HOSE-50",
+   "order_id": "SO-55438",
+   "product_name": "Garden hose 50 ft",
+   "discount_pct": 5.0
+  },
+  {
+   "quantity": 15,
+   "line_number": 1,
+   "weight_lb": 50.1,
+   "length_ft": 32.0,
+   "sku": "ROPE-NY-38",
+   "order_id": "SO-55441",
+   "product_name": "Nylon rope 3/8",
+   "discount_pct": 0.0
+  }
+ ]
+}

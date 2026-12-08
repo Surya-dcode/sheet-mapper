@@ -1,0 +1,51 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "sheet-mapper"
+version = "0.1.0"
+description = "Map a customer's messy spreadsheet export onto your schema, with evidence for every mapping and a person confirming before import."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Surya Doddipatla" }]
+requires-python = ">=3.11"
+dependencies = ["pyyaml>=6", "openpyxl>=3.1", "jsonschema>=4"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Office/Business",
+]
+
+[project.optional-dependencies]
+embed = ["sentence-transformers>=2.6"]
+ui = ["fastapi>=0.110", "uvicorn>=0.29", "python-multipart>=0.0.9"]
+dev = ["pytest>=7", "ruff>=0.4", "fastapi>=0.110", "python-multipart>=0.0.9", "httpx>=0.27"]
+
+[project.scripts]
+sheetmapper = "sheetmapper.cli:main"
+
+[project.urls]
+Repository = "https://github.com/Surya-dcode/sheet-mapper"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/sheetmapper"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM"]
+ignore = ["SIM905"]
+
+[tool.ruff.lint.per-file-ignores]
+"src/sheetmapper/web.py" = ["B008"]  # FastAPI's File()/Form() defaults

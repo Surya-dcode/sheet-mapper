@@ -1,0 +1,603 @@
+{
+ "file": "01_shoplane_customers.csv",
+ "system": "shoplane",
+ "entity": "customers",
+ "columns": [
+  {
+   "source": "postal_code",
+   "target": "postal_code",
+   "transform": {
+    "op": "parse_zip"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "fax",
+   "target": null,
+   "transform": null,
+   "merge_into": null
+  },
+  {
+   "source": "company_name",
+   "target": "company",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "last_name",
+   "target": "last_name",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "country_code",
+   "target": "country",
+   "transform": {
+    "op": "map_enum"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "first_name",
+   "target": "first_name",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "email_address",
+   "target": "email",
+   "transform": {
+    "op": "parse_email"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "default_phone",
+   "target": "phone",
+   "transform": {
+    "op": "parse_phone"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "id",
+   "target": "customer_id",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "tier",
+   "target": "tier",
+   "transform": {
+    "op": "map_enum"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "state",
+   "target": "state",
+   "transform": {
+    "op": "map_enum"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "city",
+   "target": "city",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "tags",
+   "target": null,
+   "transform": null,
+   "merge_into": null
+  }
+ ],
+ "records": [
+  {
+   "postal_code": "43215",
+   "company": "Quarry Hill Farms",
+   "last_name": "Fischer",
+   "country": "US",
+   "first_name": "Liam",
+   "email": "liam.fischer78@example.com",
+   "phone": "+15035749548x269",
+   "customer_id": "C-10006",
+   "tier": "bronze",
+   "state": "OH",
+   "city": "Columbus"
+  },
+  {
+   "postal_code": "80202",
+   "company": "Bluefin Outfitters",
+   "last_name": "Nguyen",
+   "country": "US",
+   "first_name": "Ravi",
+   "email": "ravi.nguyen17@example.com",
+   "phone": "+12087996499x123",
+   "customer_id": "C-10011",
+   "tier": "gold",
+   "state": "CO",
+   "city": "Denver"
+  },
+  {
+   "postal_code": "02134",
+   "company": "Harbor Lane Bakery",
+   "last_name": "Osei",
+   "country": "US",
+   "first_name": "Nora",
+   "email": "nora.osei91@example.com",
+   "phone": "+13035811596",
+   "customer_id": "C-10018",
+   "tier": "gold",
+   "state": "MA",
+   "city": "Boston"
+  },
+  {
+   "postal_code": "93721",
+   "company": "Lantern Books",
+   "last_name": "Murphy",
+   "country": "US",
+   "first_name": "Ethan",
+   "email": "ethan.murphy41@example.com",
+   "phone": "+16179153999x163",
+   "customer_id": "C-10023",
+   "tier": "platinum",
+   "state": "CA",
+   "city": "Fresno"
+  },
+  {
+   "postal_code": "02134",
+   "company": "Juniper & Vale",
+   "last_name": "Tanaka",
+   "country": "US",
+   "first_name": "Sofia",
+   "email": "sofia.tanaka15@example.com",
+   "phone": "+15039829143",
+   "customer_id": "C-10031",
+   "tier": "bronze",
+   "state": "MA",
+   "city": "Boston"
+  },
+  {
+   "postal_code": "99201",
+   "company": "Redwood Print Co",
+   "last_name": "Chowdhury",
+   "country": "US",
+   "first_name": "Mateo",
+   "email": "mateo.chowdhury49@example.com",
+   "phone": "+12088977301",
+   "customer_id": "C-10035",
+   "tier": "platinum",
+   "state": "WA",
+   "city": "Spokane"
+  },
+  {
+   "postal_code": "05401",
+   "company": "Redwood Print Co",
+   "last_name": "Kowalski",
+   "country": "US",
+   "first_name": "James",
+   "email": "james.kowalski41@example.com",
+   "phone": "+15206008134x239",
+   "customer_id": "C-10047",
+   "tier": "gold",
+   "state": "VT",
+   "city": "Burlington"
+  },
+  {
+   "postal_code": "80202",
+   "company": "Northgate Dental",
+   "last_name": "Fischer",
+   "country": "US",
+   "first_name": "Ines",
+   "email": "ines.fischer29@example.com",
+   "phone": "+13038743822x311",
+   "customer_id": "C-10050",
+   "tier": "silver",
+   "state": "CO",
+   "city": "Denver"
+  },
+  {
+   "postal_code": "83702",
+   "company": "Redwood Print Co",
+   "last_name": "Novak",
+   "country": "US",
+   "first_name": "Kofi",
+   "email": "kofi.novak16@example.com",
+   "phone": "+14019989163",
+   "customer_id": "C-10061",
+   "tier": "bronze",
+   "state": "ID",
+   "city": "Boise"
+  },
+  {
+   "postal_code": "02134",
+   "company": "Juniper & Vale",
+   "last_name": "Moreau",
+   "country": "US",
+   "first_name": "Noah",
+   "email": "noah.moreau16@example.com",
+   "phone": "+15032009286x61",
+   "customer_id": "C-10067",
+   "tier": "gold",
+   "state": "MA",
+   "city": "Boston"
+  },
+  {
+   "postal_code": "97205",
+   "company": "Juniper & Vale",
+   "last_name": "Nguyen",
+   "country": "US",
+   "first_name": "Zara",
+   "email": "zara.nguyen71@example.com",
+   "phone": "+14015191407x393",
+   "customer_id": "C-10073",
+   "tier": "silver",
+   "state": "OR",
+   "city": "Portland"
+  },
+  {
+   "postal_code": "93721",
+   "company": "Northgate Dental",
+   "last_name": "Silva",
+   "country": "US",
+   "first_name": "Kofi",
+   "email": "kofi.silva48@example.com",
+   "phone": "+15039124278",
+   "customer_id": "C-10081",
+   "tier": "silver",
+   "state": "CA",
+   "city": "Fresno"
+  },
+  {
+   "postal_code": "99201",
+   "company": "Copperline Electric",
+   "last_name": "Fischer",
+   "country": "US",
+   "first_name": "Priya",
+   "email": "priya.fischer76@example.com",
+   "phone": "+14015640474",
+   "customer_id": "C-10085",
+   "tier": "gold",
+   "state": "WA",
+   "city": "Spokane"
+  },
+  {
+   "postal_code": "80202",
+   "company": "Mossbank Supply",
+   "last_name": "Patel",
+   "country": "US",
+   "first_name": "Grace",
+   "email": "grace.patel35@example.com",
+   "phone": "+16084097907",
+   "customer_id": "C-10094",
+   "tier": "silver",
+   "state": "CO",
+   "city": "Denver"
+  },
+  {
+   "postal_code": "85701",
+   "company": "Harbor Lane Bakery",
+   "last_name": "Smith",
+   "country": "US",
+   "first_name": "Zara",
+   "email": "zara.smith21@example.com",
+   "phone": "+15206746576",
+   "customer_id": "C-10100",
+   "tier": "silver",
+   "state": "AZ",
+   "city": "Tucson"
+  },
+  {
+   "postal_code": "02903",
+   "company": "Orchard Street Cafe",
+   "last_name": "Dubois",
+   "country": "US",
+   "first_name": "Elena",
+   "email": "elena.dubois29@example.com",
+   "phone": "+19197612146x381",
+   "customer_id": "C-10107",
+   "tier": "silver",
+   "state": "RI",
+   "city": "Providence"
+  },
+  {
+   "postal_code": "80202",
+   "company": "Northgate Dental",
+   "last_name": "Brennan",
+   "country": "US",
+   "first_name": "Maria",
+   "email": "maria.brennan85@example.com",
+   "phone": "+16084658918",
+   "customer_id": "C-10113",
+   "tier": "silver",
+   "state": "CO",
+   "city": "Denver"
+  },
+  {
+   "postal_code": "27601",
+   "company": "Northgate Dental",
+   "last_name": "Garcia",
+   "country": "US",
+   "first_name": "Nora",
+   "email": "nora.garcia66@example.com",
+   "phone": "+16178230064",
+   "customer_id": "C-10125",
+   "tier": "gold",
+   "state": "NC",
+   "city": "Raleigh"
+  },
+  {
+   "postal_code": "27601",
+   "company": "Harbor Lane Bakery",
+   "last_name": "Novak",
+   "country": "US",
+   "first_name": "Ines",
+   "email": "ines.novak23@example.com",
+   "phone": "+19192584071x31",
+   "customer_id": "C-10132",
+   "tier": "gold",
+   "state": "NC",
+   "city": "Raleigh"
+  },
+  {
+   "postal_code": "83702",
+   "company": "Lantern Books",
+   "last_name": "Novak",
+   "country": "US",
+   "first_name": "Elena",
+   "email": "elena.novak45@example.com",
+   "phone": "+14017208737",
+   "customer_id": "C-10138",
+   "tier": "silver",
+   "state": "ID",
+   "city": "Boise"
+  },
+  {
+   "postal_code": "85701",
+   "company": "Harbor Lane Bakery",
+   "last_name": "Nguyen",
+   "country": "US",
+   "first_name": "Mei",
+   "email": "mei.nguyen95@example.com",
+   "phone": "+13036381198x165",
+   "customer_id": "C-10140",
+   "tier": "silver",
+   "state": "AZ",
+   "city": "Tucson"
+  },
+  {
+   "postal_code": "85701",
+   "company": "Redwood Print Co",
+   "last_name": "Nguyen",
+   "country": "US",
+   "first_name": "Ava",
+   "email": "ava.nguyen95@example.com",
+   "phone": "+13033657070",
+   "customer_id": "C-10148",
+   "tier": "bronze",
+   "state": "AZ",
+   "city": "Tucson"
+  },
+  {
+   "postal_code": "02903",
+   "company": "Harbor Lane Bakery",
+   "last_name": "Silva",
+   "country": "US",
+   "first_name": "Omar",
+   "email": "omar.silva59@example.com",
+   "phone": "+16087294840",
+   "customer_id": "C-10154",
+   "tier": "silver",
+   "state": "RI",
+   "city": "Providence"
+  },
+  {
+   "postal_code": "31401",
+   "company": "Mossbank Supply",
+   "last_name": "Garcia",
+   "country": "US",
+   "first_name": "Mateo",
+   "email": "mateo.garcia43@example.com",
+   "phone": "+15203528791",
+   "customer_id": "C-10166",
+   "tier": "platinum",
+   "state": "GA",
+   "city": "Savannah"
+  },
+  {
+   "postal_code": "78701",
+   "company": "Summit Physio",
+   "last_name": "Brennan",
+   "country": "US",
+   "first_name": "Aisha",
+   "email": "aisha.brennan43@example.com",
+   "phone": "+15038223643x72",
+   "customer_id": "C-10174",
+   "tier": "bronze",
+   "state": "TX",
+   "city": "Austin"
+  },
+  {
+   "postal_code": "80202",
+   "company": "Orchard Street Cafe",
+   "last_name": "Larsen",
+   "country": "US",
+   "first_name": "Diego",
+   "email": "diego.larsen43@example.com",
+   "phone": "+15123853305",
+   "customer_id": "C-10176",
+   "tier": "gold",
+   "state": "CO",
+   "city": "Denver"
+  },
+  {
+   "postal_code": "07102",
+   "company": "Summit Physio",
+   "last_name": "Okafor",
+   "country": "US",
+   "first_name": "Grace",
+   "email": "grace.okafor74@example.com",
+   "phone": "+19193948425",
+   "customer_id": "C-10182",
+   "tier": "silver",
+   "state": "NJ",
+   "city": "Newark"
+  },
+  {
+   "postal_code": "80202",
+   "company": "Northgate Dental",
+   "last_name": "Tanaka",
+   "country": "US",
+   "first_name": "Priya",
+   "email": "priya.tanaka91@example.com",
+   "phone": "+16176145694",
+   "customer_id": "C-10194",
+   "tier": "platinum",
+   "state": "CO",
+   "city": "Denver"
+  },
+  {
+   "postal_code": "07102",
+   "company": "Bluefin Outfitters",
+   "last_name": "Osei",
+   "country": "US",
+   "first_name": "Diego",
+   "email": "diego.osei47@example.com",
+   "phone": "+15126703036x238",
+   "customer_id": "C-10201",
+   "tier": "silver",
+   "state": "NJ",
+   "city": "Newark"
+  },
+  {
+   "postal_code": "80202",
+   "company": "Orchard Street Cafe",
+   "last_name": "Rossi",
+   "country": "US",
+   "first_name": "James",
+   "email": "james.rossi52@example.com",
+   "phone": "+15202857776",
+   "customer_id": "C-10203",
+   "tier": "bronze",
+   "state": "CO",
+   "city": "Denver"
+  },
+  {
+   "postal_code": "83702",
+   "company": "Northgate Dental",
+   "last_name": "Fischer",
+   "country": "US",
+   "first_name": "Liam",
+   "email": "liam.fischer48@example.com",
+   "phone": "+19738443814x280",
+   "customer_id": "C-10210",
+   "tier": "bronze",
+   "state": "ID",
+   "city": "Boise"
+  },
+  {
+   "postal_code": "43215",
+   "company": "Bluefin Outfitters",
+   "last_name": "Novak",
+   "country": "US",
+   "first_name": "Kofi",
+   "email": "kofi.novak74@example.com",
+   "phone": "+16177368263",
+   "customer_id": "C-10222",
+   "tier": "bronze",
+   "state": "OH",
+   "city": "Columbus"
+  },
+  {
+   "postal_code": "27601",
+   "company": "Bluefin Outfitters",
+   "last_name": "Moreau",
+   "country": "US",
+   "first_name": "Lucas",
+   "email": "lucas.moreau90@example.com",
+   "phone": "+19198974006",
+   "customer_id": "C-10224",
+   "tier": "platinum",
+   "state": "NC",
+   "city": "Raleigh"
+  },
+  {
+   "postal_code": "31401",
+   "company": "Redwood Print Co",
+   "last_name": "Patel",
+   "country": "US",
+   "first_name": "Mateo",
+   "email": "mateo.patel36@example.com",
+   "phone": "+13039577542",
+   "customer_id": "C-10236",
+   "tier": "bronze",
+   "state": "GA",
+   "city": "Savannah"
+  },
+  {
+   "postal_code": "53703",
+   "company": "Bluefin Outfitters",
+   "last_name": "Garcia",
+   "country": "US",
+   "first_name": "Elena",
+   "email": "elena.garcia98@example.com",
+   "phone": "+19738369302x256",
+   "customer_id": "C-10243",
+   "tier": "platinum",
+   "state": "WI",
+   "city": "Madison"
+  },
+  {
+   "postal_code": "05401",
+   "company": "Harbor Lane Bakery",
+   "last_name": "Moreau",
+   "country": "US",
+   "first_name": "Ethan",
+   "email": "ethan.moreau35@example.com",
+   "phone": "+19732877748x244",
+   "customer_id": "C-10249",
+   "tier": "bronze",
+   "state": "VT",
+   "city": "Burlington"
+  },
+  {
+   "postal_code": "27601",
+   "company": "Harbor Lane Bakery",
+   "last_name": "Reyes",
+   "country": "US",
+   "first_name": "Liam",
+   "email": "liam.reyes26@example.com",
+   "phone": "+12088468335",
+   "customer_id": "C-10254",
+   "tier": "platinum",
+   "state": "NC",
+   "city": "Raleigh"
+  },
+  {
+   "postal_code": "85701",
+   "company": "Bluefin Outfitters",
+   "last_name": "Moreau",
+   "country": "US",
+   "first_name": "Ines",
+   "email": "ines.moreau63@example.com",
+   "phone": "+16085855178x179",
+   "customer_id": "C-10260",
+   "tier": "gold",
+   "state": "AZ",
+   "city": "Tucson"
+  }
+ ]
+}

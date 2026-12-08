@@ -1,0 +1,19 @@
+total,currency,customer_id,note,shipping_province_code,status,shipping_zip,shipping_city,created_at,gift,tags,order_number,shipped_at
+668.55,USD,C-10892,Leave at back door,CO,pending,80202,Denver,2022-10-11,false,vip?,SO-56500,
+2615.65,USD,C-10407,,NC,shipped,27601,Raleigh,2025-01-09,false,vip?,SO-56503,2025-01-10
+2240.63,USD,C-10546,Fragile,AZ,cancelled,85701,Tucson,2024-04-07,true,,SO-56508,
+2530.01,USD,C-10632,Fragile,RI,delivered,02903,Providence,2025-02-26,false,n/a,SO-56509,2025-03-02
+207.61,USD,C-10406,Fragile,WI,paid,53703,Madison,2022-10-24,false,n/a,SO-56513,
+3311.60,USD,C-10817,,ID,cancelled,83702,Boise,2024-08-30,true,call back,SO-56515,
+224.50,USD,C-10606,,NC,cancelled,27601,Raleigh,2024-03-08,false,call back,SO-56519,
+1289.12,USD,C-10583,,AZ,cancelled,85701,Tucson,2023-09-06,false,,SO-56521,
+2312.26,USD,C-10215,Fragile,NC,paid,27601,Raleigh,2022-11-29,true,check address,SO-56524,
+485.67,USD,C-10820,,AZ,pending,85701,Tucson,2023-08-03,false,vip?,SO-56527,
+2723.46,USD,C-10838,Leave at back door,ID,delivered,83702,Boise,2024-05-30,false,,SO-56530,2024-06-03
+1629.86,USD,C-10130,,GA,paid,31401,Savannah,2024-04-09,false,vip?,SO-56533,
+1256.14,USD,C-10254,,OH,delivered,43215,Columbus,2024-01-23,false,vip?,SO-56538,2024-01-31
+4155.10,USD,C-10635,Fragile,VT,paid,05401,Burlington,2025-03-05,false,vip?,SO-56540,
+4202.95,USD,C-10429,Fragile,ID,pending,83702,Boise,2023-12-07,false,call back,SO-56542,
+2188.90,USD,C-10782,Gift wrap please,RI,refunded,02903,Providence,2022-08-14,false,,SO-56547,2022-08-18
+633.45,USD,C-10536,,OH,shipped,43215,Columbus,2022-03-17,false,call back,SO-56550,2022-03-23
+144.63,USD,C-10501,Leave at back door,NJ,refunded,07102,Newark,2024-06-25,false,vip?,SO-56551,2024-07-02

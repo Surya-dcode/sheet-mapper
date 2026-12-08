@@ -1,0 +1,260 @@
+{
+ "file": "12_kontor_line_items.csv",
+ "system": "kontor",
+ "entity": "line_items",
+ "columns": [
+  {
+   "source": "No.",
+   "target": "sku",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Description",
+   "target": "product_name",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Gross Weight (kg)",
+   "target": "weight_lb",
+   "transform": {
+    "op": "parse_unit",
+    "from": "kg"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Last Date Modified",
+   "target": null,
+   "transform": null,
+   "merge_into": null
+  },
+  {
+   "source": "Quantity",
+   "target": "quantity",
+   "transform": {
+    "op": "parse_integer",
+    "decimal": "."
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Document No.",
+   "target": "order_id",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Taxable",
+   "target": "taxable",
+   "transform": {
+    "op": "parse_bool"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Line No.",
+   "target": "line_number",
+   "transform": {
+    "op": "parse_integer",
+    "decimal": "."
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Global Dimension 1 Code",
+   "target": null,
+   "transform": null,
+   "merge_into": null
+  }
+ ],
+ "records": [
+  {
+   "sku": "RAIL-AL-10",
+   "product_name": "Aluminium rail",
+   "weight_lb": 52.91,
+   "quantity": 7,
+   "order_id": "SO-55330",
+   "taxable": false,
+   "line_number": 1
+  },
+  {
+   "sku": "LUM-2X4",
+   "product_name": "Lumber 2x4 stud",
+   "weight_lb": 52.01,
+   "quantity": 26,
+   "order_id": "SO-55330",
+   "taxable": true,
+   "line_number": 2
+  },
+  {
+   "sku": "RAIL-AL-10",
+   "product_name": "Aluminium rail",
+   "weight_lb": 5.6,
+   "quantity": 25,
+   "order_id": "SO-55330",
+   "taxable": true,
+   "line_number": 3
+  },
+  {
+   "sku": "RAIL-AL-10",
+   "product_name": "Aluminium rail",
+   "weight_lb": 23.3,
+   "quantity": 8,
+   "order_id": "SO-55333",
+   "taxable": true,
+   "line_number": 1
+  },
+  {
+   "sku": "RAIL-AL-10",
+   "product_name": "Aluminium rail",
+   "weight_lb": 45.3,
+   "quantity": 30,
+   "order_id": "SO-55333",
+   "taxable": false,
+   "line_number": 2
+  },
+  {
+   "sku": "PIPE-075-CU",
+   "product_name": "Copper pipe 3/4 in",
+   "weight_lb": 50.99,
+   "quantity": 37,
+   "order_id": "SO-55333",
+   "taxable": true,
+   "line_number": 3
+  },
+  {
+   "sku": "PIPE-075-CU",
+   "product_name": "Copper pipe 3/4 in",
+   "weight_lb": 33.0,
+   "quantity": 22,
+   "order_id": "SO-55336",
+   "taxable": true,
+   "line_number": 1
+  },
+  {
+   "sku": "BRKT-ST-4",
+   "product_name": "Steel bracket 4 in",
+   "weight_lb": 25.2,
+   "quantity": 4,
+   "order_id": "SO-55336",
+   "taxable": true,
+   "line_number": 2
+  },
+  {
+   "sku": "PIPE-075-CU",
+   "product_name": "Copper pipe 3/4 in",
+   "weight_lb": 10.41,
+   "quantity": 25,
+   "order_id": "SO-55336",
+   "taxable": true,
+   "line_number": 3
+  },
+  {
+   "sku": "RAIL-AL-10",
+   "product_name": "Aluminium rail",
+   "weight_lb": 30.6,
+   "quantity": 20,
+   "order_id": "SO-55339",
+   "taxable": false,
+   "line_number": 1
+  },
+  {
+   "sku": "RAIL-AL-10",
+   "product_name": "Aluminium rail",
+   "weight_lb": 46.21,
+   "quantity": 39,
+   "order_id": "SO-55339",
+   "taxable": true,
+   "line_number": 2
+  },
+  {
+   "sku": "CBL-12-2",
+   "product_name": "Cable 12/2 NM-B",
+   "weight_lb": 11.0,
+   "quantity": 11,
+   "order_id": "SO-55339",
+   "taxable": true,
+   "line_number": 3
+  },
+  {
+   "sku": "LUM-2X4",
+   "product_name": "Lumber 2x4 stud",
+   "weight_lb": 55.29,
+   "quantity": 23,
+   "order_id": "SO-55342",
+   "taxable": true,
+   "line_number": 1
+  },
+  {
+   "sku": "TRM-OAK-08",
+   "product_name": "Oak trim 8 ft",
+   "weight_lb": 14.51,
+   "quantity": 16,
+   "order_id": "SO-55342",
+   "taxable": false,
+   "line_number": 2
+  },
+  {
+   "sku": "LUM-2X4",
+   "product_name": "Lumber 2x4 stud",
+   "weight_lb": 29.61,
+   "quantity": 22,
+   "order_id": "SO-55342",
+   "taxable": true,
+   "line_number": 3
+  },
+  {
+   "sku": "TRM-OAK-08",
+   "product_name": "Oak trim 8 ft",
+   "weight_lb": 41.4,
+   "quantity": 2,
+   "order_id": "SO-55345",
+   "taxable": true,
+   "line_number": 1
+  },
+  {
+   "sku": "BRKT-ST-4",
+   "product_name": "Steel bracket 4 in",
+   "weight_lb": 21.89,
+   "quantity": 2,
+   "order_id": "SO-55345",
+   "taxable": true,
+   "line_number": 2
+  },
+  {
+   "sku": "PIPE-075-CU",
+   "product_name": "Copper pipe 3/4 in",
+   "weight_lb": 21.8,
+   "quantity": 34,
+   "order_id": "SO-55345",
+   "taxable": true,
+   "line_number": 3
+  },
+  {
+   "sku": "PIPE-075-CU",
+   "product_name": "Copper pipe 3/4 in",
+   "weight_lb": 49.1,
+   "quantity": 3,
+   "order_id": "SO-55348",
+   "taxable": false,
+   "line_number": 1
+  },
+  {
+   "sku": "RAIL-AL-10",
+   "product_name": "Aluminium rail",
+   "weight_lb": 14.0,
+   "quantity": 26,
+   "order_id": "SO-55348",
+   "taxable": true,
+   "line_number": 2
+  }
+ ]
+}

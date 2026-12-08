@@ -1,0 +1,117 @@
+{
+ "file": "hand_lumber_lines.csv",
+ "system": "hand",
+ "entity": "line_items",
+ "columns": [
+  {
+   "source": "Invoice",
+   "target": "order_id",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Item #",
+   "target": "sku",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Desc",
+   "target": "product_name",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Qty",
+   "target": "quantity",
+   "transform": {
+    "op": "parse_integer",
+    "decimal": "."
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Each",
+   "target": "unit_price",
+   "transform": {
+    "op": "parse_number",
+    "decimal": "."
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Len",
+   "target": "length_ft",
+   "transform": {
+    "op": "parse_unit",
+    "from": "ft"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Wt (kg)",
+   "target": "weight_lb",
+   "transform": {
+    "op": "parse_unit",
+    "from": "kg"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Tax?",
+   "target": "taxable",
+   "transform": {
+    "op": "parse_bool"
+   },
+   "merge_into": null
+  }
+ ],
+ "records": [
+  {
+   "order_id": "SO-9001",
+   "sku": "LUM-2X4",
+   "product_name": "Lumber 2x4 stud",
+   "quantity": 12,
+   "unit_price": 3.98,
+   "length_ft": 8.0,
+   "weight_lb": 3.97,
+   "taxable": true
+  },
+  {
+   "order_id": "SO-9001",
+   "sku": "TRM-OAK-08",
+   "product_name": "Oak trim",
+   "quantity": 4,
+   "unit_price": 12.5,
+   "length_ft": 8.0,
+   "weight_lb": 1.98,
+   "taxable": true
+  },
+  {
+   "order_id": "SO-9001",
+   "sku": "HOSE-50",
+   "product_name": "Garden hose",
+   "quantity": 1,
+   "unit_price": 29.0,
+   "length_ft": 50.0,
+   "weight_lb": 5.07,
+   "taxable": false
+  },
+  {
+   "order_id": "SO-9002",
+   "sku": "CBL-12-2",
+   "product_name": "Cable 12/2",
+   "quantity": 2,
+   "unit_price": 1104.0,
+   "length_ft": 250.0,
+   "weight_lb": 25.35,
+   "taxable": true
+  }
+ ]
+}

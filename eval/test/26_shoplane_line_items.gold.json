@@ -1,0 +1,331 @@
+{
+ "file": "26_shoplane_line_items.csv",
+ "system": "shoplane",
+ "entity": "line_items",
+ "columns": [
+  {
+   "source": "discount_percent",
+   "target": "discount_pct",
+   "transform": {
+    "op": "parse_percent",
+    "decimal": "."
+   },
+   "merge_into": null
+  },
+  {
+   "source": "length_ft",
+   "target": "length_ft",
+   "transform": {
+    "op": "parse_unit",
+    "from": "ft"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "fax",
+   "target": null,
+   "transform": null,
+   "merge_into": null
+  },
+  {
+   "source": "variant_sku",
+   "target": "sku",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "position",
+   "target": "line_number",
+   "transform": {
+    "op": "parse_integer",
+    "decimal": "."
+   },
+   "merge_into": null
+  },
+  {
+   "source": "order_name",
+   "target": "order_id",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "qty",
+   "target": "quantity",
+   "transform": {
+    "op": "parse_integer",
+    "decimal": "."
+   },
+   "merge_into": null
+  },
+  {
+   "source": "price",
+   "target": "unit_price",
+   "transform": {
+    "op": "parse_number",
+    "decimal": "."
+   },
+   "merge_into": null
+  },
+  {
+   "source": "updated_at",
+   "target": null,
+   "transform": null,
+   "merge_into": null
+  },
+  {
+   "source": "grams_weight",
+   "target": "weight_lb",
+   "transform": {
+    "op": "parse_unit",
+    "from": "g"
+   },
+   "merge_into": null
+  }
+ ],
+ "records": [
+  {
+   "discount_pct": 0.0,
+   "length_ft": 5.0,
+   "sku": "RAIL-AL-10",
+   "line_number": 1,
+   "order_id": "SO-55750",
+   "quantity": 35,
+   "unit_price": 37.35,
+   "weight_lb": 11.1
+  },
+  {
+   "discount_pct": 15.0,
+   "length_ft": 40.0,
+   "sku": "TRM-OAK-08",
+   "line_number": 2,
+   "order_id": "SO-55750",
+   "quantity": 15,
+   "unit_price": 210.29,
+   "weight_lb": 7.4
+  },
+  {
+   "discount_pct": 0.0,
+   "length_ft": 31.5,
+   "sku": "LUM-2X4",
+   "line_number": 3,
+   "order_id": "SO-55750",
+   "quantity": 20,
+   "unit_price": 231.79,
+   "weight_lb": 43.6
+  },
+  {
+   "discount_pct": 0.0,
+   "length_ft": 17.5,
+   "sku": "RAIL-AL-10",
+   "line_number": 1,
+   "order_id": "SO-55753",
+   "quantity": 13,
+   "unit_price": 89.63,
+   "weight_lb": 22.9
+  },
+  {
+   "discount_pct": 25.0,
+   "length_ft": 14.5,
+   "sku": "RAIL-AL-10",
+   "line_number": 2,
+   "order_id": "SO-55753",
+   "quantity": 33,
+   "unit_price": 33.54,
+   "weight_lb": 6.0
+  },
+  {
+   "discount_pct": 10.0,
+   "length_ft": 1.5,
+   "sku": "RAIL-AL-10",
+   "line_number": 3,
+   "order_id": "SO-55753",
+   "quantity": 22,
+   "unit_price": 279.18,
+   "weight_lb": 16.7
+  },
+  {
+   "discount_pct": 5.0,
+   "length_ft": 4.5,
+   "sku": "LUM-2X4",
+   "line_number": 1,
+   "order_id": "SO-55756",
+   "quantity": 32,
+   "unit_price": 93.69,
+   "weight_lb": 12.2
+  },
+  {
+   "discount_pct": 10.0,
+   "length_ft": 37.5,
+   "sku": "HOSE-50",
+   "line_number": 2,
+   "order_id": "SO-55756",
+   "quantity": 7,
+   "unit_price": 74.32,
+   "weight_lb": 58.1
+  },
+  {
+   "discount_pct": 0.0,
+   "length_ft": 4.0,
+   "sku": "TRM-OAK-08",
+   "line_number": 3,
+   "order_id": "SO-55756",
+   "quantity": 27,
+   "unit_price": 81.53,
+   "weight_lb": 45.7
+  },
+  {
+   "discount_pct": 5.0,
+   "length_ft": 24.5,
+   "sku": "RAIL-AL-10",
+   "line_number": 1,
+   "order_id": "SO-55759",
+   "quantity": 30,
+   "unit_price": 129.47,
+   "weight_lb": 1.6
+  },
+  {
+   "discount_pct": 0.0,
+   "length_ft": 11.0,
+   "sku": "HOSE-50",
+   "line_number": 2,
+   "order_id": "SO-55759",
+   "quantity": 30,
+   "unit_price": 65.39,
+   "weight_lb": 56.6
+  },
+  {
+   "discount_pct": 0.0,
+   "length_ft": 33.5,
+   "sku": "ROPE-NY-38",
+   "line_number": 3,
+   "order_id": "SO-55759",
+   "quantity": 9,
+   "unit_price": 20.46,
+   "weight_lb": 3.2
+  },
+  {
+   "discount_pct": 10.0,
+   "length_ft": 30.5,
+   "sku": "HOSE-50",
+   "line_number": 1,
+   "order_id": "SO-55762",
+   "quantity": 23,
+   "unit_price": 10.61,
+   "weight_lb": 58.0
+  },
+  {
+   "discount_pct": 5.0,
+   "length_ft": 28.5,
+   "sku": "HOSE-50",
+   "line_number": 2,
+   "order_id": "SO-55762",
+   "quantity": 24,
+   "unit_price": 102.74,
+   "weight_lb": 31.1
+  },
+  {
+   "discount_pct": 25.0,
+   "length_ft": 35.0,
+   "sku": "ROPE-NY-38",
+   "line_number": 3,
+   "order_id": "SO-55762",
+   "quantity": 32,
+   "unit_price": 232.1,
+   "weight_lb": 37.5
+  },
+  {
+   "discount_pct": 25.0,
+   "length_ft": 4.5,
+   "sku": "LUM-2X4",
+   "line_number": 1,
+   "order_id": "SO-55765",
+   "quantity": 25,
+   "unit_price": 159.66,
+   "weight_lb": 4.4
+  },
+  {
+   "discount_pct": 0.0,
+   "length_ft": 8.0,
+   "sku": "BRKT-ST-4",
+   "line_number": 2,
+   "order_id": "SO-55765",
+   "quantity": 20,
+   "unit_price": 3.79,
+   "weight_lb": 38.6
+  },
+  {
+   "discount_pct": 15.0,
+   "length_ft": 15.5,
+   "sku": "LUM-2X4",
+   "line_number": 3,
+   "order_id": "SO-55765",
+   "quantity": 35,
+   "unit_price": 19.22,
+   "weight_lb": 27.5
+  },
+  {
+   "discount_pct": 0.0,
+   "length_ft": 14.0,
+   "sku": "HOSE-50",
+   "line_number": 1,
+   "order_id": "SO-55768",
+   "quantity": 15,
+   "unit_price": 106.2,
+   "weight_lb": 20.2
+  },
+  {
+   "discount_pct": 0.0,
+   "length_ft": 24.0,
+   "sku": "HOSE-50",
+   "line_number": 2,
+   "order_id": "SO-55768",
+   "quantity": 31,
+   "unit_price": 15.82,
+   "weight_lb": 13.5
+  },
+  {
+   "discount_pct": 0.0,
+   "length_ft": 7.0,
+   "sku": "CBL-12-2",
+   "line_number": 3,
+   "order_id": "SO-55768",
+   "quantity": 16,
+   "unit_price": 246.98,
+   "weight_lb": 25.1
+  },
+  {
+   "discount_pct": 0.0,
+   "length_ft": 25.0,
+   "sku": "CBL-12-2",
+   "line_number": 1,
+   "order_id": "SO-55771",
+   "quantity": 36,
+   "unit_price": 79.04,
+   "weight_lb": 28.3
+  },
+  {
+   "discount_pct": 0.0,
+   "length_ft": 16.0,
+   "sku": "TRM-OAK-08",
+   "line_number": 2,
+   "order_id": "SO-55771",
+   "quantity": 38,
+   "unit_price": 89.04,
+   "weight_lb": 26.2
+  },
+  {
+   "discount_pct": 0.0,
+   "length_ft": 36.0,
+   "sku": "HOSE-50",
+   "line_number": 3,
+   "order_id": "SO-55771",
+   "quantity": 24,
+   "unit_price": 180.49,
+   "weight_lb": 20.0
+  }
+ ]
+}

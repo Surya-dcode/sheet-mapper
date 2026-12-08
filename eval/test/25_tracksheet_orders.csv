@@ -1,0 +1,59 @@
+"Orders - updated by hand, ask Dana before editing"
+
+Internal Note,Status,Rep,Date,Amount,Cust #,Order #
+,Cancelled,mpatel,03/09/2022,$808.31,C-10228,SO-62201
+vip?,Paid,kowens,2023-02-25,"$1,347.14",C-10846,SO-62204
+vip?,Paid,jlee,04/15/2022,$39.96,C-10036,SO-62208
+check address,Refunded,sysbatch,11/15/2023,"$2,237.87",C-10347,SO-62209
+vip?,Cancelled,jlee,06/07/2024,"$4,447.94",C-10177,SO-62213
+,Pending,sysbatch,01/23/2022,$882.52,C-10586,SO-62215
+call back,Pending,sysbatch,02/09/2022,"$1,483.19",C-10292,SO-62219
+vip?,Delivered,jlee,09/25/2022,$681.29,C-10320,SO-62222
+check address,Paid,jlee,2022-03-31,"$4,094.84",C-10331,SO-62225
+,Pending,kowens,2023-05-27,"$1,690.94",C-10131,SO-62227
+,Pending,kowens,04/04/2022,"$1,336.79",C-10149,SO-62230
+,Paid,jlee,04/12/2023,"$4,385.86",C-10709,SO-62235
+,Delivered,sysbatch,10/19/2023,"$4,534.90",C-10742,SO-62236
+,Shipped,jlee,02/09/2023,$685.80,C-10699,SO-62240
+n/a,Refunded,sysbatch,07/08/2022,"$1,005.63",C-10436,SO-62244
+,Delivered,jlee,01/09/2025,"$1,446.18",C-10189,SO-62247
+call back,Shipped,mpatel,2022-12-31,"$1,540.20",C-10149,SO-62248
+call back,Delivered,mpatel,06/05/2023,$234.61,C-10378,SO-62252
+call back,Delivered,sysbatch,12/30/2022,"$1,139.48",C-10758,SO-62254
+vip?,Delivered,kowens,08/21/2024,"$2,962.20",C-10069,SO-62257
+n/a,Refunded,jlee,07/10/2024,"$4,037.32",C-10083,SO-62261
+,Delivered,admin,12/21/2022,"$2,854.76",C-10414,SO-62264
+,Refunded,jlee,09/11/2023,"$2,831.68",C-10410,SO-62268
+call back,Pending,kowens,04/03/2022,"$1,439.45",C-10710,SO-62269
+vip?,Refunded,admin,11/03/2023,"$1,577.28",C-10399,SO-62272
+,Delivered,kowens,04/16/2023,"$4,254.03",C-10073,SO-62276
+,Cancelled,mpatel,06/08/2024,"$3,568.36",C-10241,SO-62279
+n/a,Shipped,sysbatch,08/13/2023,"$1,615.01",C-10556,SO-62283
+vip?,Pending,admin,05/12/2024,"$1,267.57",C-10748,SO-62285
+call back,Refunded,mpatel,02/07/2025,"$4,771.67",C-10339,SO-62288
+,Refunded,admin,01/08/2022,"$1,382.97",C-10056,SO-62292
+n/a,Pending,sysbatch,01/15/2024,"$2,619.27",C-10715,SO-62293
+,,,,,,
+,Cancelled,kowens,06/16/2023,"$1,054.51",C-10216,SO-62297
+,,,,,,
+n/a,Cancelled,admin,04/05/2025,"$2,444.95",C-10212,SO-62300
+,Paid,admin,11/09/2023,"$4,212.14",C-10301,SO-62302
+n/a,Cancelled,jlee,02/07/2024,"$1,250.39",C-10287,SO-62307
+vip?,Delivered,mpatel,2024-08-21,"$1,461.63",C-10685,SO-62309
+,,,,,,
+,Pending,mpatel,2023-01-26,"$1,065.42",C-10817,SO-62313
+n/a,Delivered,sysbatch,04/10/2022,"$2,225.23",C-10017,SO-62315
+vip?,Paid,sysbatch,04/05/2024,$80.34,C-10619,SO-62318
+vip?,Shipped,sysbatch,03/09/2022,"$3,531.15",C-10403,SO-62320
+,Refunded,mpatel,10/13/2022,$675.84,C-10713,SO-62324
+n/a,Cancelled,kowens,2024-02-24,"$4,711.38",C-10718,SO-62327
+vip?,Refunded,jlee,2023-11-19,"$2,528.87",C-10317,SO-62330
+,Pending,jlee,11/16/2024,"$2,621.97",C-10143,SO-62332
+call back,Cancelled,sysbatch,03/02/2023,"$4,078.73",C-10268,SO-62336
+check address,Refunded,admin,04/08/2023,"$1,580.71",C-10380,SO-62339
+n/a,Paid,mpatel,06/26/2022,"$4,281.92",C-10535,SO-62341
+,Cancelled,kowens,08/24/2023,"$2,317.99",C-10836,SO-62345
+check address,Cancelled,admin,01/25/2022,"$3,818.42",C-10863,SO-62347
+n/a,Delivered,sysbatch,11/08/2023,"$1,986.41",C-10806,SO-62351
+call back,Paid,kowens,03/26/2022,"$3,406.68",C-10657,SO-62355
+TOTAL,,,,"$118,539.70",,

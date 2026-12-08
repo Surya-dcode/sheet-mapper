@@ -1,0 +1,39 @@
+postal_code,fax,company_name,last_name,country_code,first_name,email_address,default_phone,id,tier,state,city,tags
+43215,520-551-4616,Quarry Hill Farms,Fischer,US,Liam,liam.fischer78@example.com,+1 503-574-9548 x269,C-10006,bronze,OH,Columbus,
+80202,973-956-4262,Bluefin Outfitters,Nguyen,US,Ravi,ravi.nguyen17@example.com,+1 208-799-6499 x123,C-10011,gold,CO,Denver,
+02134,303-508-7916,Harbor Lane Bakery,Osei,US,Nora,nora.osei91@example.com,+1 303-581-1596,C-10018,gold,MA,Boston,check address
+93721,520-322-2741,Lantern Books,Murphy,US,Ethan,ethan.murphy41@example.com,+1 617-915-3999 x163,C-10023,platinum,CA,Fresno,n/a
+02134,617-276-3405,Juniper & Vale,Tanaka,US,Sofia,sofia.tanaka15@example.com,+1 503-982-9143,C-10031,bronze,MA,Boston,check address
+99201,401-763-3604,Redwood Print Co,Chowdhury,US,Mateo,mateo.chowdhury49@example.com,+1 208-897-7301,C-10035,platinum,WA,Spokane,
+05401,608-977-7372,Redwood Print Co,Kowalski,US,James,james.kowalski41@example.com,+1 520-600-8134 x239,C-10047,gold,VT,Burlington,
+80202,617-760-3152,Northgate Dental,Fischer,US,Ines,ines.fischer29@example.com,+1 303-874-3822 x311,C-10050,silver,CO,Denver,vip?
+83702,503-378-5602,Redwood Print Co,Novak,US,Kofi,kofi.novak16@example.com,+1 401-998-9163,C-10061,bronze,ID,Boise,check address
+02134,503-526-3917,Juniper & Vale,Moreau,US,Noah,noah.moreau16@example.com,+1 503-200-9286 x61,C-10067,gold,MA,Boston,
+97205,973-783-3311,Juniper & Vale,Nguyen,US,Zara,zara.nguyen71@example.com,+1 401-519-1407 x393,C-10073,silver,OR,Portland,call back
+93721,520-592-6781,Northgate Dental,Silva,US,Kofi,kofi.silva48@example.com,+1 503-912-4278,C-10081,silver,CA,Fresno,n/a
+99201,919-415-6174,Copperline Electric,Fischer,US,Priya,priya.fischer76@example.com,+1 401-564-0474,C-10085,gold,WA,Spokane,
+80202,608-970-1016,Mossbank Supply,Patel,US,Grace,grace.patel35@example.com,+1 608-409-7907,C-10094,silver,CO,Denver,
+85701,973-788-5900,Harbor Lane Bakery,Smith,US,Zara,zara.smith21@example.com,+1 520-674-6576,C-10100,silver,AZ,Tucson,vip?
+02903,919-741-3538,Orchard Street Cafe,Dubois,US,Elena,elena.dubois29@example.com,+1 919-761-2146 x381,C-10107,silver,RI,Providence,call back
+80202,973-454-6300,Northgate Dental,Brennan,US,Maria,maria.brennan85@example.com,+1 608-465-8918,C-10113,silver,CO,Denver,
+27601,401-642-5112,Northgate Dental,Garcia,US,Nora,nora.garcia66@example.com,+1 617-823-0064,C-10125,gold,NC,Raleigh,call back
+27601,617-233-6966,Harbor Lane Bakery,Novak,US,Ines,ines.novak23@example.com,+1 919-258-4071 x31,C-10132,gold,NC,Raleigh,n/a
+83702,401-801-8025,Lantern Books,Novak,US,Elena,elena.novak45@example.com,+1 401-720-8737,C-10138,silver,ID,Boise,call back
+85701,503-600-8648,Harbor Lane Bakery,Nguyen,US,Mei,mei.nguyen95@example.com,+1 303-638-1198 x165,C-10140,silver,AZ,Tucson,
+85701,401-454-1786,Redwood Print Co,Nguyen,US,Ava,ava.nguyen95@example.com,+1 303-365-7070,C-10148,bronze,AZ,Tucson,vip?
+02903,617-355-8558,Harbor Lane Bakery,Silva,US,Omar,omar.silva59@example.com,+1 608-729-4840,C-10154,silver,RI,Providence,n/a
+31401,503-939-7492,Mossbank Supply,Garcia,US,Mateo,mateo.garcia43@example.com,+1 520-352-8791,C-10166,platinum,GA,Savannah,call back
+78701,919-995-0647,Summit Physio,Brennan,US,Aisha,aisha.brennan43@example.com,+1 503-822-3643 x72,C-10174,bronze,TX,Austin,call back
+80202,617-438-9328,Orchard Street Cafe,Larsen,US,Diego,diego.larsen43@example.com,+1 512-385-3305,C-10176,gold,CO,Denver,call back
+07102,973-331-4125,Summit Physio,Okafor,US,Grace,grace.okafor74@example.com,+1 919-394-8425,C-10182,silver,NJ,Newark,check address
+80202,520-915-1837,Northgate Dental,Tanaka,US,Priya,priya.tanaka91@example.com,+1 617-614-5694,C-10194,platinum,CO,Denver,call back
+07102,503-507-8592,Bluefin Outfitters,Osei,US,Diego,diego.osei47@example.com,+1 512-670-3036 x238,C-10201,silver,NJ,Newark,check address
+80202,303-597-4274,Orchard Street Cafe,Rossi,US,James,james.rossi52@example.com,+1 520-285-7776,C-10203,bronze,CO,Denver,vip?
+83702,208-201-0171,Northgate Dental,Fischer,US,Liam,liam.fischer48@example.com,+1 973-844-3814 x280,C-10210,bronze,ID,Boise,check address
+43215,973-671-4564,Bluefin Outfitters,Novak,US,Kofi,kofi.novak74@example.com,+1 617-736-8263,C-10222,bronze,OH,Columbus,
+27601,303-686-8622,Bluefin Outfitters,Moreau,US,Lucas,lucas.moreau90@example.com,+1 919-897-4006,C-10224,platinum,NC,Raleigh,vip?
+31401,919-452-0479,Redwood Print Co,Patel,US,Mateo,mateo.patel36@example.com,+1 303-957-7542,C-10236,bronze,GA,Savannah,
+53703,973-256-0356,Bluefin Outfitters,Garcia,US,Elena,elena.garcia98@example.com,+1 973-836-9302 x256,C-10243,platinum,WI,Madison,vip?
+05401,401-890-6881,Harbor Lane Bakery,Moreau,US,Ethan,ethan.moreau35@example.com,+1 973-287-7748 x244,C-10249,bronze,VT,Burlington,call back
+27601,973-433-6952,Harbor Lane Bakery,Reyes,US,Liam,liam.reyes26@example.com,+1 208-846-8335,C-10254,platinum,NC,Raleigh,
+85701,303-704-0558,Bluefin Outfitters,Moreau,US,Ines,ines.moreau63@example.com,+1 608-585-5178 x179,C-10260,gold,AZ,Tucson,n/a

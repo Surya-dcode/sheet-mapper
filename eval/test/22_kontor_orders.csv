@@ -1,0 +1,29 @@
+Remarks;Global Dimension 1 Code;Ship-to Post Code;Ship-to County;Status;Order No.;Ship-to City;Amount;Last Date Modified;Order Date;Customer No.
+;C3;53703;Wisconsin;Closed;SO-61302;Madison;3.885,05;23.04.2025;01.03.2023;C-10057
+Gift wrap please;C3;97205;Oregon;Invoiced;SO-61303;Portland;644,36;30.06.2025;02.12.2022;C-10577
+;POS;99201;Washington;Cancelled;SO-61306;Spokane;2.262,89;12.07.2025;17.03.2024;C-10075
+;C3;53703;Wisconsin;Invoiced;SO-61311;Madison;4.198,16;08.05.2025;28.07.2024;C-10188
+Fragile;B2;85701;Arizona;Returned;SO-61313;Tucson;2.834,37;05.09.2025;20.09.2024;C-10472
+;B2;07102;New Jersey;Open;SO-61315;Newark;1.288,74;01.04.2025;31.01.2022;C-10395
+;D7;83702;Idaho;Invoiced;SO-61319;Boise;881,36;14.05.2025;29.01.2023;C-10863
+Fragile;WEB;31401;Georgia;Invoiced;SO-61321;Savannah;2.869,19;16.03.2025;18.04.2022;C-10146
+;WEB;43215;Ohio;Returned;SO-61324;Columbus;2.674,27;10.10.2025;09.08.2023;C-10336
+;C3;97205;Oregon;Returned;SO-61327;Portland;747,90;25.10.2025;04.12.2022;C-10238
+;C3;53703;Wisconsin;Cancelled;SO-61332;Madison;2.574,13;11.06.2025;13.11.2024;C-10340
+Fragile;D7;02903;Rhode Island;Returned;SO-61335;Providence;2.001,31;09.10.2025;07.06.2023;C-10879
+;WEB;02903;Rhode Island;Returned;SO-61338;Providence;1.442,29;28.03.2025;28.06.2022;C-10806
+Fragile;B2;97205;Oregon;Closed;SO-61341;Portland;2.128,38;17.06.2025;07.11.2023;C-10575
+Fragile;A1;93721;California;Open;SO-61342;Fresno;4.065,78;30.04.2025;15.03.2025;C-10152
+Leave at back door;POS;53703;Wisconsin;Invoiced;SO-61347;Madison;3.494,62;21.07.2025;16.03.2023;C-10595
+Gift wrap please;WEB;93721;California;Invoiced;SO-61348;Fresno;2.657,19;21.09.2025;10.11.2022;C-10706
+Leave at back door;A1;02134;Massachusetts;Dispatched;SO-61351;Boston;2.399,07;07.08.2025;02.09.2022;C-10860
+Leave at back door;POS;05401;Vermont;Closed;SO-61356;Burlington;320,03;27.04.2025;24.05.2024;C-10344
+;C3;43215;Ohio;Invoiced;SO-61359;Columbus;3.048,61;31.08.2025;31.10.2024;C-10742
+Gift wrap please;B2;78701;Texas;Returned;SO-61360;Austin;1.681,02;04.06.2025;16.05.2024;C-10590
+;D7;53703;Wisconsin;Closed;SO-61365;Madison;3.855,90;14.07.2025;14.01.2025;C-10179
+Fragile;B2;97205;Oregon;Invoiced;SO-61366;Portland;3.368,08;15.06.2025;13.02.2024;C-10889
+;B2;85701;Arizona;Closed;SO-61369;Tucson;741,31;11.07.2025;13.05.2022;C-10692
+Call before delivery;WEB;02134;Massachusetts;Closed;SO-61374;Boston;3.358,33;08.07.2025;09.04.2024;C-10019
+;A1;02903;Rhode Island;Invoiced;SO-61377;Providence;3.209,78;19.09.2025;13.05.2024;C-10871
+;C3;07102;New Jersey;Open;SO-61379;Newark;630,30;04.06.2025;01.11.2022;C-10171
+;POS;93721;California;Invoiced;SO-61381;Fresno;263,43;02.10.2025;07.08.2024;C-10507

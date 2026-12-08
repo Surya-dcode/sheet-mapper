@@ -1,0 +1,24 @@
+"Line Items - updated by hand, ask Dana before editing"
+
+Order #,Ln,Item #,Follow up?,Weight,Item,How many,Last Contacted,Tax?
+SO-55420,1,PIPE-075-CU,N,32.3 lb,Copper pipe 3/4 in,12,01/29/2025,N
+SO-55420,2,BRKT-ST-4,N,45.5 lb,Steel bracket 4 in,10,10/14/2025,Y
+SO-55420,3,HOSE-50,N,38 lb,Garden hose 50 ft,8,01/01/2025,N
+,,,,,,,,
+SO-55423,1,HOSE-50,,30.3 lb,Garden hose 50 ft,4,03/05/2025,Y
+SO-55423,2,PIPE-075-CU,N,21.1 lb,Copper pipe 3/4 in,4,09/14/2025,N
+,,,,,,,,
+SO-55423,3,LUM-2X4,Y,23 lb,Lumber 2x4 stud,17,02/07/2025,Y
+,,,,,,,,
+SO-55426,1,BRKT-ST-4,Y,38 lb,Steel bracket 4 in,30,05/03/2025,N
+SO-55426,2,BRKT-ST-4,N,37.7 lb,Steel bracket 4 in,25,08/18/2025,Y
+SO-55426,3,ROPE-NY-38,N,5.8 lb,Nylon rope 3/8,23,05/29/2025,N
+SO-55429,1,RAIL-AL-10,Y,15.5 lb,Aluminium rail,21,05/23/2025,Y
+SO-55429,2,ROPE-NY-38,,25.7 lb,Nylon rope 3/8,6,02/22/2025,N
+SO-55429,3,RAIL-AL-10,,23.2 lb,Aluminium rail,39,03/08/2025,Y
+SO-55432,1,TRM-OAK-08,,11.7 lb,Oak trim 8 ft,15,09/08/2025,Y
+SO-55432,2,RAIL-AL-10,N,43.4 lb,Aluminium rail,3,10/08/2025,Y
+SO-55432,3,RAIL-AL-10,Y,6.2 lb,Aluminium rail,4,06/30/2025,Y
+SO-55435,1,CBL-12-2,Y,58.5 lb,Cable 12/2 NM-B,25,01/29/2025,Y
+SO-55435,2,HOSE-50,Y,7.3 lb,Garden hose 50 ft,20,04/05/2025,N
+SO-55435,3,TRM-OAK-08,N,31.7 lb,Oak trim 8 ft,24,08/21/2025,Y

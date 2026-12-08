@@ -1,0 +1,54 @@
+UPD_DT,FILLER,DISC_PCT,TAX_FLG,PART_NO,DESCR,LEN,ORD_NO,SEQ,QTY_ORD,WT,UPD_USR
+04/12/25,call back,15,N,ROPE-NY-38,Nylon rope 3/8,22.5',SO-55390,1,16,15.9,sysbatch
+07/23/25,call back,0,Y,TRM-OAK-08,Oak trim 8 ft,35',SO-55390,2,4,37.2,sysbatch
+07/25/25,call back,25,Y,PIPE-075-CU,Copper pipe 3/4 in,3',SO-55390,3,28,57.3,mpatel
+04/26/25,n/a,0,N,LUM-2X4,Lumber 2x4 stud,15',SO-55393,1,21,50.8,kowens
+06/23/25,vip?,10,N,ROPE-NY-38,Nylon rope 3/8,32.5',SO-55393,2,6,57.2,jlee
+07/19/25,,0,Y,CBL-12-2,Cable 12/2 NM-B,15.5',SO-55393,3,23,40.7,jlee
+02/09/25,vip?,5,Y,HOSE-50,Garden hose 50 ft,37',SO-55396,1,3,31.2,admin
+06/30/25,n/a,15,Y,CBL-12-2,Cable 12/2 NM-B,8',SO-55396,2,1,6.7,jlee
+08/07/25,check address,15,N,TRM-OAK-08,Oak trim 8 ft,4.5',SO-55396,3,26,55,admin
+08/11/25,,0,N,TRM-OAK-08,Oak trim 8 ft,26.5',SO-55399,1,24,4.8,sysbatch
+03/24/25,n/a,5,Y,TRM-OAK-08,Oak trim 8 ft,33',SO-55399,2,12,51.4,mpatel
+09/21/25,check address,0,Y,RAIL-AL-10,Aluminium rail,1.5',SO-55399,3,1,54.8,mpatel
+01/07/25,check address,5,N,RAIL-AL-10,Aluminium rail,15.5',SO-55402,1,25,22.8,jlee
+08/12/25,vip?,10,Y,RAIL-AL-10,Aluminium rail,29',SO-55402,2,22,10.1,mpatel
+08/13/25,call back,0,N,LUM-2X4,Lumber 2x4 stud,3.5',SO-55402,3,15,55.8,jlee
+08/12/25,vip?,15,Y,RAIL-AL-10,Aluminium rail,15',SO-55405,1,16,31.4,sysbatch
+05/28/25,check address,0,Y,RAIL-AL-10,Aluminium rail,8',SO-55405,2,29,7.9,kowens
+04/06/25,check address,0,N,LUM-2X4,Lumber 2x4 stud,3',SO-55405,3,33,10.3,sysbatch
+07/20/25,vip?,0,N,TRM-OAK-08,Oak trim 8 ft,11.5',SO-55408,1,28,45.1,admin
+06/12/25,call back,0,Y,RAIL-AL-10,Aluminium rail,22.5',SO-55408,2,19,19.9,jlee
+10/15/25,call back,5,N,TRM-OAK-08,Oak trim 8 ft,24.5',SO-55408,3,27,54.6,kowens
+UPD_DT,FILLER,DISC_PCT,TAX_FLG,PART_NO,DESCR,LEN,ORD_NO,SEQ,QTY_ORD,WT,UPD_USR
+01/27/25,check address,0,Y,RAIL-AL-10,Aluminium rail,9',SO-55411,1,2,6.1,kowens
+07/02/25,check address,0,Y,BRKT-ST-4,Steel bracket 4 in,30.5',SO-55411,2,32,27,jlee
+02/24/25,,15,Y,RAIL-AL-10,Aluminium rail,28.5',SO-55411,3,12,15.9,admin
+01/30/25,check address,15,Y,BRKT-ST-4,Steel bracket 4 in,14',SO-55414,1,2,38.3,admin
+08/13/25,vip?,0,Y,LUM-2X4,Lumber 2x4 stud,16',SO-55414,2,36,23.8,admin
+08/23/25,call back,25,Y,PIPE-075-CU,Copper pipe 3/4 in,8.5',SO-55414,3,19,33.6,mpatel
+05/28/25,check address,25,N,RAIL-AL-10,Aluminium rail,12.5',SO-55417,1,8,56.3,jlee
+03/04/25,n/a,5,N,RAIL-AL-10,Aluminium rail,24',SO-55417,2,11,41.1,jlee
+08/08/25,,5,N,ROPE-NY-38,Nylon rope 3/8,17.5',SO-55417,3,7,25.6,sysbatch
+02/13/25,,15,Y,RAIL-AL-10,Aluminium rail,18.5',SO-55420,1,7,54.9,admin
+10/14/25,check address,10,Y,CBL-12-2,Cable 12/2 NM-B,30.5',SO-55420,2,26,11.6,mpatel
+10/22/25,,15,Y,ROPE-NY-38,Nylon rope 3/8,32.5',SO-55420,3,39,35.5,kowens
+09/17/25,,5,Y,BRKT-ST-4,Steel bracket 4 in,4.5',SO-55423,1,17,23.8,admin
+08/25/25,,0,Y,PIPE-075-CU,Copper pipe 3/4 in,8',SO-55423,2,14,51.3,mpatel
+04/17/25,check address,0,Y,RAIL-AL-10,Aluminium rail,6.5',SO-55423,3,1,34.9,sysbatch
+04/09/25,vip?,10,N,RAIL-AL-10,Aluminium rail,9',SO-55426,1,8,37.5,jlee
+05/22/25,n/a,15,N,RAIL-AL-10,Aluminium rail,8.5',SO-55426,2,12,57.3,jlee
+08/15/25,,25,Y,CBL-12-2,Cable 12/2 NM-B,11.5',SO-55426,3,21,0.4,mpatel
+04/17/25,,10,Y,HOSE-50,Garden hose 50 ft,3.5',SO-55429,1,25,20.3,sysbatch
+06/04/25,vip?,10,N,HOSE-50,Garden hose 50 ft,8.5',SO-55429,2,39,28.3,jlee
+UPD_DT,FILLER,DISC_PCT,TAX_FLG,PART_NO,DESCR,LEN,ORD_NO,SEQ,QTY_ORD,WT,UPD_USR
+04/05/25,check address,5,N,CBL-12-2,Cable 12/2 NM-B,34.5',SO-55429,3,36,48.8,jlee
+03/27/25,vip?,25,Y,HOSE-50,Garden hose 50 ft,6',SO-55432,1,13,51.3,kowens
+03/28/25,vip?,0,Y,RAIL-AL-10,Aluminium rail,33',SO-55432,2,35,26,kowens
+05/10/25,,15,Y,RAIL-AL-10,Aluminium rail,27',SO-55432,3,9,47.3,mpatel
+10/13/25,vip?,25,N,LUM-2X4,Lumber 2x4 stud,39.5',SO-55435,1,17,58,kowens
+06/18/25,n/a,0,Y,RAIL-AL-10,Aluminium rail,7.5',SO-55435,2,3,11,jlee
+04/29/25,vip?,15,Y,PIPE-075-CU,Copper pipe 3/4 in,29',SO-55435,3,33,31.1,admin
+01/30/25,call back,0,N,BRKT-ST-4,Steel bracket 4 in,22',SO-55438,1,32,14.5,mpatel
+01/16/25,,10,Y,RAIL-AL-10,Aluminium rail,8',SO-55438,2,7,54.3,sysbatch
+*** END OF REPORT *** 50 RECORDS

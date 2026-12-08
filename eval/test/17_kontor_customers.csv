@@ -1,0 +1,45 @@
+State;Active;Debtor No.;Town;Country;E-Mail;Firm Name;Address;Address 2;First Name;Credit Limit;Fax No.;Created On;Global Dimension 1 Code;Phone No.;Last Name;ZIP Code;Last Date Modified
+Arizona;1;C-21201;Tucson;United States;kofi.reyes91@example.com;Bluefin Outfitters;5614 Juniper Blvd;Floor 2;Kofi;7.500,00;401-301-9427;13.10.2023;A1;+1 (512) 528 8834;Reyes;85701;10.01.2025
+Ohio;1;C-21213;Columbus;United States;sofia.novak44@example.com;Summit Physio;2540 Fir Ct;;Sofia;7.500,00;608-509-3168;17.04.2023;B2;+1 (973) 603 6431;Novak;43215;02.02.2025
+Arizona;1;C-21220;Tucson;United States;maria.brennan21@example.com;Juniper & Vale;481 Birch Ave;;Maria;7.500,00;520-282-3682;20.05.2023;A1;+1 (973) 410 9618;Brennan;85701;27.04.2025
+Massachusetts;1;C-21225;Boston;United States;priya.chowdhury51@example.com;Mossbank Supply;1380 Grove Rd;Apt 12C;Priya;2.500,50;520-420-9827;06.01.2025;A1;+1 (608) 730 2309;Chowdhury;02134;19.03.2025
+Ohio;1;C-21231;Columbus;United States;priya.chowdhury31@example.com;Juniper & Vale;1823 Dogwood Dr;;Priya;7.500,50;512-788-4707;05.08.2024;B2;+1 (401) 801 7448;Chowdhury;43215;12.05.2025
+Arizona;1;C-21237;Tucson;United States;hannah.brennan70@example.com;Northgate Dental;6484 Cedar Ln;;Hannah;1.000,25;401-613-2830;19.01.2024;D7;+1 (973) 272 9471 ext. 311;Brennan;85701;03.04.2025
+North Carolina;1;C-21242;Raleigh;United States;ravi.osei96@example.com;Summit Physio;2202 Cedar Ln;;Ravi;2.500,00;973-864-5818;03.06.2024;D7;+1 (512) 219 1836;Osei;27601;15.09.2025
+California;1;C-21253;Fresno;United States;kofi.kim29@example.com;Northgate Dental;692 Birch Ave;Floor 2;Kofi;7.500,50;303-978-7032;28.08.2023;C3;+1 (512) 488 2295;Kim;93721;16.09.2025
+New Jersey;0;C-21261;Newark;United States;omar.okafor89@example.com;Redwood Print Co;5990 Dogwood Dr;;Omar;2.500,25;617-257-2908;12.02.2023;C3;+1 (973) 574 9623;Okafor;07102;19.10.2025
+Massachusetts;0;C-21266;Boston;United States;hannah.reyes38@example.com;Juniper & Vale;6134 Cedar Ln;;Hannah;1.000,00;512-437-6351;24.12.2024;D7;+1 (503) 610 4311;Reyes;02134;14.10.2025
+Wisconsin;1;C-21271;Madison;United States;diego.rossi14@example.com;Bluefin Outfitters;5569 Hawthorn Way;;Diego;5.000,25;512-573-1956;07.07.2022;B2;+1 (973) 668 4750 ext. 194;Rossi;53703;21.03.2025
+Wisconsin;1;C-21280;Madison;United States;mei.chowdhury96@example.com;Redwood Print Co;6193 Alder St;;Mei;1.500,25;503-472-3837;08.08.2022;A1;+1 (401) 542 9575;Chowdhury;53703;11.10.2025
+California;1;C-21290;Fresno;United States;nora.rossi83@example.com;Summit Physio;6910 Juniper Blvd;;Nora;5.000,00;919-398-6708;30.08.2022;POS;+1 (303) 570 6625;Rossi;93721;14.04.2025
+Rhode Island;1;C-21293;Providence;United States;elena.chowdhury72@example.com;Tidewater Marine;2916 Dogwood Dr;;Elena;5.000,50;608-261-5163;26.03.2022;B2;+1 (401) 639 7971;Chowdhury;02903;07.02.2025
+Colorado;1;C-21304;Denver;United States;elena.osei73@example.com;Bluefin Outfitters;5090 Alder St;;Elena;1.000,25;208-873-5724;10.12.2024;D7;+1 (208) 858 1719;Osei;80202;26.08.2025
+Rhode Island;0;C-21311;Providence;United States;lucas.fischer41@example.com;Juniper & Vale;2529 Grove Rd;;Lucas;500,00;608-778-9305;24.02.2023;B2;+1 (608) 629 4730;Fischer;02903;05.06.2025
+Ohio;1;C-21318;Columbus;United States;nora.novak27@example.com;Harbor Lane Bakery;8697 Ivy Pl;;Nora;7.500,00;617-608-5623;04.07.2024;POS;+1 (520) 711 3585;Novak;43215;27.08.2025
+Idaho;1;C-21319;Boise;United States;grace.larsen79@example.com;Juniper & Vale;3124 Grove Rd;Suite 210;Grace;500,25;919-664-1794;06.03.2022;POS;+1 (512) 532 4301;Larsen;83702;18.06.2025
+Arizona;1;C-21329;Tucson;United States;maria.novak55@example.com;Northgate Dental;6762 Juniper Blvd;;Maria;1.000,50;401-910-1157;27.09.2022;C3;+1 (303) 618 9771 ext. 329;Novak;85701;10.09.2025
+Texas;1;C-21335;Austin;United States;mateo.nguyen44@example.com;Harbor Lane Bakery;6121 Birch Ave;;Mateo;7.500,00;617-630-4409;11.10.2023;WEB;+1 (608) 741 2817;Nguyen;78701;24.07.2025
+Idaho;1;C-21340;Boise;United States;james.alvarez27@example.com;Tidewater Marine;1622 Cedar Ln;;James;500,00;401-637-6779;04.04.2024;POS;+1 (512) 527 5497 ext. 89;Alvarez;83702;03.02.2025
+Rhode Island;1;C-21351;Providence;United States;james.kim74@example.com;Mossbank Supply;8776 Fir Ct;;James;12.000,25;608-380-4200;07.12.2023;POS;+1 (401) 607 4931;Kim;02903;13.08.2025
+California;1;C-21355;Fresno;United States;aisha.mensah93@example.com;Quarry Hill Farms;1903 Juniper Blvd;;Aisha;1.000,00;401-653-7276;23.09.2024;A1;+1 (401) 425 4653 ext. 315;Mensah;93721;27.04.2025
+New Jersey;1;C-21367;Newark;United States;priya.silva45@example.com;Orchard Street Cafe;8038 Birch Ave;;Priya;12.000,50;512-966-6631;18.03.2024;D7;+1 (520) 668 3296;Silva;07102;08.06.2025
+Colorado;1;C-21372;Denver;United States;ravi.lindqvist60@example.com;Copperline Electric;9803 Alder St;;Ravi;1.500,00;919-717-9176;27.05.2023;A1;+1 (401) 962 4305;Lindqvist;80202;06.06.2025
+Oregon;1;C-21378;Portland;United States;chen.dubois68@example.com;Harbor Lane Bakery;7389 Birch Ave;;Chen;500,00;520-781-8742;02.06.2023;D7;+1 (520) 304 5264 ext. 310;Dubois;97205;28.01.2025
+Georgia;0;C-21388;Savannah;United States;noah.moreau25@example.com;Mossbank Supply;9713 Alder St;Apt 3;Noah;7.500,25;512-357-2453;14.11.2023;A1;+1 (919) 815 1889;Moreau;31401;25.10.2025
+Massachusetts;0;C-21393;Boston;United States;maria.nguyen50@example.com;Lantern Books;4163 Fir Ct;;Maria;500,00;973-730-6255;07.07.2022;POS;+1 (401) 548 7611;Nguyen;02134;27.08.2025
+Vermont;0;C-21401;Burlington;United States;sofia.moreau75@example.com;Harbor Lane Bakery;2308 Hawthorn Way;Suite 210;Sofia;1.500,25;973-650-2805;07.02.2025;D7;+1 (608) 837 1176;Moreau;05401;11.02.2025
+Georgia;1;C-21403;Savannah;United States;diego.chowdhury42@example.com;Northgate Dental;5074 Dogwood Dr;Unit B;Diego;2.500,00;512-633-1742;16.04.2023;B2;+1 (503) 232 4183 ext. 81;Chowdhury;31401;06.01.2025
+Vermont;1;C-21413;Burlington;United States;hannah.rossi74@example.com;Copperline Electric;1239 Cedar Ln;;Hannah;12.000,25;973-203-5971;21.04.2022;POS;+1 (973) 810 0777;Rossi;05401;09.09.2025
+New Jersey;0;C-21420;Newark;United States;omar.silva81@example.com;Bluefin Outfitters;6519 Cedar Ln;;Omar;2.500,00;608-303-1683;01.02.2023;WEB;+1 (503) 945 7341;Silva;07102;17.02.2025
+Wisconsin;1;C-21427;Madison;United States;nora.nguyen37@example.com;Mossbank Supply;9123 Fir Ct;;Nora;7.500,50;208-463-8867;27.10.2023;C3;+1 (520) 221 2991;Nguyen;53703;04.02.2025
+Vermont;0;C-21432;Burlington;United States;samuel.kim90@example.com;Orchard Street Cafe;1557 Fir Ct;;Samuel;500,50;401-584-1628;12.12.2022;D7;+1 (973) 328 8660;Kim;05401;17.05.2025
+Idaho;0;C-21438;Boise;United States;mei.chowdhury48@example.com;Tidewater Marine;8936 Ivy Pl;;Mei;500,25;503-414-5862;31.03.2022;B2;+1 (401) 782 4890;Chowdhury;83702;25.05.2025
+Wisconsin;1;C-21445;Madison;United States;liam.kim61@example.com;Orchard Street Cafe;9965 Birch Ave;Floor 2;Liam;7.500,50;520-971-6402;04.04.2022;POS;+1 (503) 657 8283;Kim;53703;22.02.2025
+Oregon;1;C-21457;Portland;United States;ethan.osei94@example.com;Tidewater Marine;1380 Ivy Pl;Unit B;Ethan;1.500,00;512-863-2091;17.04.2024;POS;+1 (973) 684 8782;Osei;97205;27.02.2025
+Massachusetts;1;C-21463;Boston;United States;ines.moreau22@example.com;Harbor Lane Bakery;2431 Ivy Pl;;Ines;7.500,25;303-627-5335;06.02.2023;C3;+1 (608) 944 0641 ext. 383;Moreau;02134;22.01.2025
+Arizona;1;C-21470;Tucson;United States;elena.chowdhury97@example.com;Bluefin Outfitters;9666 Hawthorn Way;;Elena;2.500,00;919-553-5664;11.12.2024;POS;+1 (303) 542 6380;Chowdhury;85701;10.10.2025
+Washington;1;C-21476;Spokane;United States;elena.moreau73@example.com;Redwood Print Co;5287 Dogwood Dr;Unit B;Elena;1.500,50;520-600-6022;18.10.2022;C3;+1 (512) 632 1331;Moreau;99201;01.05.2025
+Idaho;1;C-21484;Boise;United States;omar.reyes27@example.com;Bluefin Outfitters;9995 Alder St;;Omar;5.000,50;208-909-7260;19.07.2023;C3;+1 (401) 333 6418;Reyes;83702;28.03.2025
+Oregon;0;C-21492;Portland;United States;maria.tanaka53@example.com;Copperline Electric;2868 Cedar Ln;;Maria;7.500,00;401-715-5989;16.12.2023;WEB;+1 (608) 911 1540 ext. 246;Tanaka;97205;08.07.2025
+Rhode Island;1;C-21500;Providence;United States;kofi.murphy22@example.com;Mossbank Supply;7620 Grove Rd;Suite 210;Kofi;5.000,00;617-639-8885;28.02.2025;D7;+1 (208) 636 5192;Murphy;02903;19.05.2025
+Massachusetts;1;C-21503;Boston;United States;ava.larsen50@example.com;Juniper & Vale;9630 Elm St;;Ava;1.000,00;608-721-2703;02.05.2024;WEB;+1 (208) 288 6071;Larsen;02134;13.07.2025

@@ -1,0 +1,551 @@
+{
+ "file": "27_kontor_line_items.csv",
+ "system": "kontor",
+ "entity": "line_items",
+ "columns": [
+  {
+   "source": "Salesperson Code",
+   "target": null,
+   "transform": null,
+   "merge_into": null
+  },
+  {
+   "source": "VAT Liable",
+   "target": "taxable",
+   "transform": {
+    "op": "parse_bool"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "No.",
+   "target": "sku",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Description",
+   "target": "product_name",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Fax No.",
+   "target": null,
+   "transform": null,
+   "merge_into": null
+  },
+  {
+   "source": "Document No.",
+   "target": "order_id",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Line Discount %",
+   "target": "discount_pct",
+   "transform": {
+    "op": "parse_percent",
+    "decimal": ","
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Unit Price",
+   "target": "unit_price",
+   "transform": {
+    "op": "parse_number",
+    "decimal": ","
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Weight (kg)",
+   "target": "weight_lb",
+   "transform": {
+    "op": "parse_unit",
+    "from": "kg"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Length (m)",
+   "target": "length_ft",
+   "transform": {
+    "op": "parse_unit",
+    "from": "m"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Quantity",
+   "target": "quantity",
+   "transform": {
+    "op": "parse_integer",
+    "decimal": "."
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Line No.",
+   "target": "line_number",
+   "transform": {
+    "op": "parse_integer",
+    "decimal": "."
+   },
+   "merge_into": null
+  }
+ ],
+ "records": [
+  {
+   "taxable": true,
+   "sku": "TRM-OAK-08",
+   "product_name": "Oak trim 8 ft",
+   "order_id": "SO-55780",
+   "discount_pct": 15.0,
+   "unit_price": 34.87,
+   "weight_lb": 8.6,
+   "length_ft": 17.49,
+   "quantity": 32,
+   "line_number": 1
+  },
+  {
+   "taxable": true,
+   "sku": "ROPE-NY-38",
+   "product_name": "Nylon rope 3/8",
+   "order_id": "SO-55780",
+   "discount_pct": 0.0,
+   "unit_price": 8.39,
+   "weight_lb": 32.8,
+   "length_ft": 35.01,
+   "quantity": 8,
+   "line_number": 2
+  },
+  {
+   "taxable": true,
+   "sku": "HOSE-50",
+   "product_name": "Garden hose 50 ft",
+   "order_id": "SO-55780",
+   "discount_pct": 15.0,
+   "unit_price": 99.43,
+   "weight_lb": 57.81,
+   "length_ft": 12.01,
+   "quantity": 22,
+   "line_number": 3
+  },
+  {
+   "taxable": false,
+   "sku": "ROPE-NY-38",
+   "product_name": "Nylon rope 3/8",
+   "order_id": "SO-55783",
+   "discount_pct": 10.0,
+   "unit_price": 184.38,
+   "weight_lb": 21.1,
+   "length_ft": 21.0,
+   "quantity": 26,
+   "line_number": 1
+  },
+  {
+   "taxable": true,
+   "sku": "PIPE-075-CU",
+   "product_name": "Copper pipe 3/4 in",
+   "order_id": "SO-55783",
+   "discount_pct": 25.0,
+   "unit_price": 66.1,
+   "weight_lb": 30.49,
+   "length_ft": 30.51,
+   "quantity": 1,
+   "line_number": 2
+  },
+  {
+   "taxable": true,
+   "sku": "TRM-OAK-08",
+   "product_name": "Oak trim 8 ft",
+   "order_id": "SO-55783",
+   "discount_pct": 0.0,
+   "unit_price": 152.78,
+   "weight_lb": 15.1,
+   "length_ft": 4.49,
+   "quantity": 25,
+   "line_number": 3
+  },
+  {
+   "taxable": true,
+   "sku": "BRKT-ST-4",
+   "product_name": "Steel bracket 4 in",
+   "order_id": "SO-55786",
+   "discount_pct": 5.0,
+   "unit_price": 60.76,
+   "weight_lb": 46.41,
+   "length_ft": 10.5,
+   "quantity": 35,
+   "line_number": 1
+  },
+  {
+   "taxable": true,
+   "sku": "HOSE-50",
+   "product_name": "Garden hose 50 ft",
+   "order_id": "SO-55786",
+   "discount_pct": 5.0,
+   "unit_price": 78.07,
+   "weight_lb": 53.59,
+   "length_ft": 21.49,
+   "quantity": 26,
+   "line_number": 2
+  },
+  {
+   "taxable": true,
+   "sku": "HOSE-50",
+   "product_name": "Garden hose 50 ft",
+   "order_id": "SO-55786",
+   "discount_pct": 5.0,
+   "unit_price": 94.0,
+   "weight_lb": 4.89,
+   "length_ft": 18.01,
+   "quantity": 18,
+   "line_number": 3
+  },
+  {
+   "taxable": false,
+   "sku": "ROPE-NY-38",
+   "product_name": "Nylon rope 3/8",
+   "order_id": "SO-55789",
+   "discount_pct": 15.0,
+   "unit_price": 67.32,
+   "weight_lb": 11.9,
+   "length_ft": 32.51,
+   "quantity": 25,
+   "line_number": 1
+  },
+  {
+   "taxable": false,
+   "sku": "ROPE-NY-38",
+   "product_name": "Nylon rope 3/8",
+   "order_id": "SO-55789",
+   "discount_pct": 0.0,
+   "unit_price": 275.55,
+   "weight_lb": 2.29,
+   "length_ft": 28.51,
+   "quantity": 13,
+   "line_number": 2
+  },
+  {
+   "taxable": false,
+   "sku": "RAIL-AL-10",
+   "product_name": "Aluminium rail",
+   "order_id": "SO-55789",
+   "discount_pct": 15.0,
+   "unit_price": 114.15,
+   "weight_lb": 30.4,
+   "length_ft": 18.5,
+   "quantity": 26,
+   "line_number": 3
+  },
+  {
+   "taxable": true,
+   "sku": "CBL-12-2",
+   "product_name": "Cable 12/2 NM-B",
+   "order_id": "SO-55792",
+   "discount_pct": 25.0,
+   "unit_price": 192.93,
+   "weight_lb": 7.89,
+   "length_ft": 19.0,
+   "quantity": 19,
+   "line_number": 1
+  },
+  {
+   "taxable": true,
+   "sku": "TRM-OAK-08",
+   "product_name": "Oak trim 8 ft",
+   "order_id": "SO-55792",
+   "discount_pct": 0.0,
+   "unit_price": 143.08,
+   "weight_lb": 6.31,
+   "length_ft": 11.52,
+   "quantity": 13,
+   "line_number": 2
+  },
+  {
+   "taxable": true,
+   "sku": "CBL-12-2",
+   "product_name": "Cable 12/2 NM-B",
+   "order_id": "SO-55792",
+   "discount_pct": 0.0,
+   "unit_price": 170.81,
+   "weight_lb": 39.11,
+   "length_ft": 15.49,
+   "quantity": 39,
+   "line_number": 3
+  },
+  {
+   "taxable": false,
+   "sku": "BRKT-ST-4",
+   "product_name": "Steel bracket 4 in",
+   "order_id": "SO-55795",
+   "discount_pct": 25.0,
+   "unit_price": 116.51,
+   "weight_lb": 24.1,
+   "length_ft": 24.51,
+   "quantity": 3,
+   "line_number": 1
+  },
+  {
+   "taxable": true,
+   "sku": "PIPE-075-CU",
+   "product_name": "Copper pipe 3/4 in",
+   "order_id": "SO-55795",
+   "discount_pct": 10.0,
+   "unit_price": 130.52,
+   "weight_lb": 6.0,
+   "length_ft": 39.5,
+   "quantity": 27,
+   "line_number": 2
+  },
+  {
+   "taxable": false,
+   "sku": "RAIL-AL-10",
+   "product_name": "Aluminium rail",
+   "order_id": "SO-55795",
+   "discount_pct": 5.0,
+   "unit_price": 42.89,
+   "weight_lb": 23.1,
+   "length_ft": 39.99,
+   "quantity": 11,
+   "line_number": 3
+  },
+  {
+   "taxable": false,
+   "sku": "TRM-OAK-08",
+   "product_name": "Oak trim 8 ft",
+   "order_id": "SO-55798",
+   "discount_pct": 0.0,
+   "unit_price": 302.4,
+   "weight_lb": 47.8,
+   "length_ft": 19.49,
+   "quantity": 38,
+   "line_number": 1
+  },
+  {
+   "taxable": true,
+   "sku": "PIPE-075-CU",
+   "product_name": "Copper pipe 3/4 in",
+   "order_id": "SO-55798",
+   "discount_pct": 0.0,
+   "unit_price": 299.06,
+   "weight_lb": 23.19,
+   "length_ft": 10.5,
+   "quantity": 3,
+   "line_number": 2
+  },
+  {
+   "taxable": false,
+   "sku": "HOSE-50",
+   "product_name": "Garden hose 50 ft",
+   "order_id": "SO-55798",
+   "discount_pct": 15.0,
+   "unit_price": 103.92,
+   "weight_lb": 14.99,
+   "length_ft": 33.99,
+   "quantity": 28,
+   "line_number": 3
+  },
+  {
+   "taxable": true,
+   "sku": "BRKT-ST-4",
+   "product_name": "Steel bracket 4 in",
+   "order_id": "SO-55801",
+   "discount_pct": 0.0,
+   "unit_price": 161.71,
+   "weight_lb": 30.91,
+   "length_ft": 14.99,
+   "quantity": 36,
+   "line_number": 1
+  },
+  {
+   "taxable": true,
+   "sku": "ROPE-NY-38",
+   "product_name": "Nylon rope 3/8",
+   "order_id": "SO-55801",
+   "discount_pct": 5.0,
+   "unit_price": 36.65,
+   "weight_lb": 34.19,
+   "length_ft": 31.5,
+   "quantity": 23,
+   "line_number": 2
+  },
+  {
+   "taxable": true,
+   "sku": "TRM-OAK-08",
+   "product_name": "Oak trim 8 ft",
+   "order_id": "SO-55801",
+   "discount_pct": 25.0,
+   "unit_price": 311.38,
+   "weight_lb": 36.91,
+   "length_ft": 15.49,
+   "quantity": 11,
+   "line_number": 3
+  },
+  {
+   "taxable": false,
+   "sku": "TRM-OAK-08",
+   "product_name": "Oak trim 8 ft",
+   "order_id": "SO-55804",
+   "discount_pct": 15.0,
+   "unit_price": 307.87,
+   "weight_lb": 53.11,
+   "length_ft": 15.49,
+   "quantity": 14,
+   "line_number": 1
+  },
+  {
+   "taxable": true,
+   "sku": "LUM-2X4",
+   "product_name": "Lumber 2x4 stud",
+   "order_id": "SO-55804",
+   "discount_pct": 0.0,
+   "unit_price": 177.66,
+   "weight_lb": 4.41,
+   "length_ft": 3.51,
+   "quantity": 16,
+   "line_number": 2
+  },
+  {
+   "taxable": false,
+   "sku": "ROPE-NY-38",
+   "product_name": "Nylon rope 3/8",
+   "order_id": "SO-55804",
+   "discount_pct": 0.0,
+   "unit_price": 250.13,
+   "weight_lb": 16.91,
+   "length_ft": 38.48,
+   "quantity": 38,
+   "line_number": 3
+  },
+  {
+   "taxable": true,
+   "sku": "TRM-OAK-08",
+   "product_name": "Oak trim 8 ft",
+   "order_id": "SO-55807",
+   "discount_pct": 5.0,
+   "unit_price": 248.56,
+   "weight_lb": 46.21,
+   "length_ft": 12.99,
+   "quantity": 21,
+   "line_number": 1
+  },
+  {
+   "taxable": true,
+   "sku": "ROPE-NY-38",
+   "product_name": "Nylon rope 3/8",
+   "order_id": "SO-55807",
+   "discount_pct": 15.0,
+   "unit_price": 115.13,
+   "weight_lb": 31.7,
+   "length_ft": 25.98,
+   "quantity": 18,
+   "line_number": 2
+  },
+  {
+   "taxable": false,
+   "sku": "PIPE-075-CU",
+   "product_name": "Copper pipe 3/4 in",
+   "order_id": "SO-55807",
+   "discount_pct": 25.0,
+   "unit_price": 174.67,
+   "weight_lb": 26.19,
+   "length_ft": 12.99,
+   "quantity": 33,
+   "line_number": 3
+  },
+  {
+   "taxable": true,
+   "sku": "PIPE-075-CU",
+   "product_name": "Copper pipe 3/4 in",
+   "order_id": "SO-55810",
+   "discount_pct": 10.0,
+   "unit_price": 246.77,
+   "weight_lb": 36.09,
+   "length_ft": 16.5,
+   "quantity": 6,
+   "line_number": 1
+  },
+  {
+   "taxable": true,
+   "sku": "CBL-12-2",
+   "product_name": "Cable 12/2 NM-B",
+   "order_id": "SO-55810",
+   "discount_pct": 0.0,
+   "unit_price": 207.54,
+   "weight_lb": 9.59,
+   "length_ft": 0.98,
+   "quantity": 4,
+   "line_number": 2
+  },
+  {
+   "taxable": true,
+   "sku": "PIPE-075-CU",
+   "product_name": "Copper pipe 3/4 in",
+   "order_id": "SO-55810",
+   "discount_pct": 5.0,
+   "unit_price": 131.17,
+   "weight_lb": 46.69,
+   "length_ft": 10.5,
+   "quantity": 35,
+   "line_number": 3
+  },
+  {
+   "taxable": false,
+   "sku": "HOSE-50",
+   "product_name": "Garden hose 50 ft",
+   "order_id": "SO-55813",
+   "discount_pct": 0.0,
+   "unit_price": 298.47,
+   "weight_lb": 28.9,
+   "length_ft": 30.51,
+   "quantity": 23,
+   "line_number": 1
+  },
+  {
+   "taxable": false,
+   "sku": "HOSE-50",
+   "product_name": "Garden hose 50 ft",
+   "order_id": "SO-55813",
+   "discount_pct": 5.0,
+   "unit_price": 69.45,
+   "weight_lb": 13.8,
+   "length_ft": 4.49,
+   "quantity": 21,
+   "line_number": 2
+  },
+  {
+   "taxable": false,
+   "sku": "CBL-12-2",
+   "product_name": "Cable 12/2 NM-B",
+   "order_id": "SO-55813",
+   "discount_pct": 0.0,
+   "unit_price": 275.93,
+   "weight_lb": 16.91,
+   "length_ft": 16.01,
+   "quantity": 1,
+   "line_number": 3
+  },
+  {
+   "taxable": true,
+   "sku": "ROPE-NY-38",
+   "product_name": "Nylon rope 3/8",
+   "order_id": "SO-55816",
+   "discount_pct": 0.0,
+   "unit_price": 53.81,
+   "weight_lb": 32.69,
+   "length_ft": 6.5,
+   "quantity": 37,
+   "line_number": 1
+  }
+ ]
+}

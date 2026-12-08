@@ -1,0 +1,368 @@
+{
+ "file": "05_tracksheet_customers.csv",
+ "system": "tracksheet",
+ "entity": "customers",
+ "columns": [
+  {
+   "source": "Internal Note",
+   "target": null,
+   "transform": null,
+   "merge_into": null
+  },
+  {
+   "source": "Business",
+   "target": "company",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Date Added",
+   "target": "created_at",
+   "transform": {
+    "op": "parse_date",
+    "format": "%m/%d/%Y"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Name",
+   "target": "full_name",
+   "transform": {
+    "op": "split_name",
+    "order": "first_last"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "City, State Zip",
+   "target": "city_state_zip",
+   "transform": {
+    "op": "split_city_state_zip"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Cust #",
+   "target": "customer_id",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Rep",
+   "target": null,
+   "transform": null,
+   "merge_into": null
+  },
+  {
+   "source": "Credit $",
+   "target": "credit_limit",
+   "transform": {
+    "op": "parse_number",
+    "decimal": "."
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Active?",
+   "target": "is_active",
+   "transform": {
+    "op": "parse_bool"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Tier",
+   "target": "tier",
+   "transform": {
+    "op": "map_enum"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "E-mail",
+   "target": "email",
+   "transform": {
+    "op": "parse_email"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Last Contacted",
+   "target": null,
+   "transform": null,
+   "merge_into": null
+  }
+ ],
+ "records": [
+  {
+   "company": "Mossbank Supply",
+   "created_at": "2022-10-10",
+   "first_name": "Grace",
+   "last_name": "Smith",
+   "city": "Denver",
+   "state": "CO",
+   "postal_code": "80202",
+   "customer_id": "C-12803",
+   "credit_limit": 7500.5,
+   "is_active": true,
+   "tier": "bronze",
+   "email": "grace.smith85@example.com"
+  },
+  {
+   "company": "Copperline Electric",
+   "created_at": "2024-11-28",
+   "first_name": "Lucas",
+   "last_name": "Chowdhury",
+   "city": "Austin",
+   "state": "TX",
+   "postal_code": "78701",
+   "customer_id": "C-12808",
+   "credit_limit": 12000,
+   "is_active": true,
+   "tier": "bronze",
+   "email": "lucas.chowdhury40@example.com"
+  },
+  {
+   "company": "Orchard Street Cafe",
+   "created_at": "2024-04-22",
+   "first_name": "Lucas",
+   "last_name": "Tanaka",
+   "city": "Portland",
+   "state": "OR",
+   "postal_code": "97205",
+   "customer_id": "C-12818",
+   "credit_limit": 5000,
+   "is_active": true,
+   "tier": "silver",
+   "email": "lucas.tanaka76@example.com"
+  },
+  {
+   "company": "Bluefin Outfitters",
+   "created_at": "2022-04-01",
+   "first_name": "Aisha",
+   "last_name": "Garcia",
+   "city": "Denver",
+   "state": "CO",
+   "postal_code": "80202",
+   "customer_id": "C-12822",
+   "credit_limit": 12000.5,
+   "is_active": true,
+   "tier": "platinum",
+   "email": "aisha.garcia95@example.com"
+  },
+  {
+   "company": "Northgate Dental",
+   "created_at": "2025-04-12",
+   "first_name": "Liam",
+   "last_name": "Haddad",
+   "city": "Spokane",
+   "state": "WA",
+   "postal_code": "99201",
+   "customer_id": "C-12830",
+   "credit_limit": 500,
+   "is_active": true,
+   "tier": "bronze",
+   "email": "liam.haddad63@example.com"
+  },
+  {
+   "company": "Summit Physio",
+   "created_at": "2022-07-08",
+   "first_name": "Mei",
+   "last_name": "Garcia",
+   "city": "Burlington",
+   "state": "VT",
+   "postal_code": "05401",
+   "customer_id": "C-12836",
+   "credit_limit": 5000,
+   "is_active": true,
+   "tier": "silver",
+   "email": "mei.garcia29@example.com"
+  },
+  {
+   "company": "Lantern Books",
+   "created_at": "2023-10-12",
+   "first_name": "Nora",
+   "last_name": "Osei",
+   "city": "Spokane",
+   "state": "WA",
+   "postal_code": "99201",
+   "customer_id": "C-12847",
+   "credit_limit": 500,
+   "is_active": true,
+   "tier": "gold",
+   "email": "nora.osei87@example.com"
+  },
+  {
+   "company": "Quarry Hill Farms",
+   "created_at": "2022-05-07",
+   "first_name": "Chen",
+   "last_name": "Nguyen",
+   "city": "Madison",
+   "state": "WI",
+   "postal_code": "53703",
+   "customer_id": "C-12850",
+   "credit_limit": 5000.5,
+   "is_active": true,
+   "tier": "platinum",
+   "email": "chen.nguyen24@example.com"
+  },
+  {
+   "company": "Juniper & Vale",
+   "created_at": "2024-12-29",
+   "first_name": "Samuel",
+   "last_name": "Lindqvist",
+   "city": "Columbus",
+   "state": "OH",
+   "postal_code": "43215",
+   "customer_id": "C-12858",
+   "credit_limit": 5000,
+   "is_active": true,
+   "tier": "platinum",
+   "email": "samuel.lindqvist89@example.com"
+  },
+  {
+   "company": "Lantern Books",
+   "created_at": "2024-09-04",
+   "first_name": "Ethan",
+   "last_name": "Rossi",
+   "city": "Boise",
+   "state": "ID",
+   "postal_code": "83702",
+   "customer_id": "C-12865",
+   "credit_limit": 1000.5,
+   "is_active": true,
+   "tier": "bronze",
+   "email": "ethan.rossi75@example.com"
+  },
+  {
+   "company": "Northgate Dental",
+   "created_at": "2022-10-10",
+   "first_name": "Aisha",
+   "last_name": "Garcia",
+   "city": "Providence",
+   "state": "RI",
+   "postal_code": "02903",
+   "customer_id": "C-12870",
+   "credit_limit": 12000,
+   "is_active": false,
+   "tier": "platinum",
+   "email": "aisha.garcia56@example.com"
+  },
+  {
+   "company": "Copperline Electric",
+   "created_at": "2023-08-04",
+   "first_name": "Zara",
+   "last_name": "Reyes",
+   "city": "Boise",
+   "state": "ID",
+   "postal_code": "83702",
+   "customer_id": "C-12881",
+   "credit_limit": 1500,
+   "is_active": true,
+   "tier": "platinum",
+   "email": "zara.reyes57@example.com"
+  },
+  {
+   "company": "Lantern Books",
+   "created_at": "2023-01-20",
+   "first_name": "Chen",
+   "last_name": "Nguyen",
+   "city": "Columbus",
+   "state": "OH",
+   "postal_code": "43215",
+   "customer_id": "C-12888",
+   "credit_limit": 5000,
+   "is_active": true,
+   "tier": "bronze",
+   "email": "chen.nguyen91@example.com"
+  },
+  {
+   "company": "Harbor Lane Bakery",
+   "created_at": "2024-06-10",
+   "first_name": "Chen",
+   "last_name": "Silva",
+   "city": "Raleigh",
+   "state": "NC",
+   "postal_code": "27601",
+   "customer_id": "C-12897",
+   "credit_limit": 1000.5,
+   "is_active": true,
+   "tier": "silver",
+   "email": "chen.silva35@example.com"
+  },
+  {
+   "company": "Harbor Lane Bakery",
+   "created_at": "2024-05-29",
+   "first_name": "Aisha",
+   "last_name": "Dubois",
+   "city": "Newark",
+   "state": "NJ",
+   "postal_code": "07102",
+   "customer_id": "C-12898",
+   "credit_limit": 2500.5,
+   "is_active": false,
+   "tier": "gold",
+   "email": "aisha.dubois65@example.com"
+  },
+  {
+   "company": "Quarry Hill Farms",
+   "created_at": "2022-11-14",
+   "first_name": "Diego",
+   "last_name": "Garcia",
+   "city": "Boston",
+   "state": "MA",
+   "postal_code": "02134",
+   "customer_id": "C-12906",
+   "credit_limit": 7500.25,
+   "is_active": true,
+   "tier": "bronze",
+   "email": "diego.garcia17@example.com"
+  },
+  {
+   "company": "Tidewater Marine",
+   "created_at": "2022-09-29",
+   "first_name": "Zara",
+   "last_name": "Osei",
+   "city": "Spokane",
+   "state": "WA",
+   "postal_code": "99201",
+   "customer_id": "C-12918",
+   "credit_limit": 2500,
+   "is_active": true,
+   "tier": "platinum",
+   "email": "zara.osei88@example.com"
+  },
+  {
+   "company": "Harbor Lane Bakery",
+   "created_at": "2025-03-23",
+   "first_name": "Ethan",
+   "last_name": "Silva",
+   "city": "Savannah",
+   "state": "GA",
+   "postal_code": "31401",
+   "customer_id": "C-12920",
+   "credit_limit": 2500.5,
+   "is_active": true,
+   "tier": "platinum",
+   "email": "ethan.silva73@example.com"
+  },
+  {
+   "company": "Redwood Print Co",
+   "created_at": "2023-02-17",
+   "first_name": "Lucas",
+   "last_name": "Silva",
+   "city": "Tucson",
+   "state": "AZ",
+   "postal_code": "85701",
+   "customer_id": "C-12926",
+   "credit_limit": 2500.25,
+   "is_active": true,
+   "tier": "gold",
+   "email": "lucas.silva90@example.com"
+  }
+ ]
+}

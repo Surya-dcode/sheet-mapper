@@ -1,0 +1,56 @@
+CR_LMT,UPD_USR,CUST_NO,CUSTNAME,CITY,FAX#,ST,UPD_DT,ADDR1,ADDR_LN2,ZIP_CD,EML,LVL,CO_NM
+5000.00,kowens,C-12104,"SILVA, HANNAH",Boise,303-365-5239,ID,08/20/25,5762 Hawthorn Way,,83702,hannah.silva76@example.com,BRONZE,Mossbank Supply
+500.00,mpatel,C-12111,"MENSAH, MEI",Raleigh,208-253-3437,NC,07/04/25,9634 Fir Ct,,27601,mei.mensah83@example.com,GOLD,Summit Physio
+5000.00,jlee,C-12118,"MENSAH, OMAR",Portland,401-386-7123,OR,03/13/25,6905 Cedar Ln,,97205,omar.mensah32@example.com,SILVER,Lantern Books
+1500.25,admin,C-12125,"SMITH, MEI",Austin,512-314-2489,TX,01/05/25,55 Elm St,,78701,mei.smith23@example.com,BRONZE,Bluefin Outfitters
+500.00,mpatel,C-12129,"OKAFOR, RAVI",Columbus,973-354-8235,OH,06/30/25,8436 Cedar Ln,Floor 2,43215,ravi.okafor73@example.com,SILVER,Lantern Books
+1500.50,jlee,C-12135,"NOVAK, DIEGO",Portland,617-675-6507,OR,02/16/25,214 Juniper Blvd,Unit B,97205,diego.novak31@example.com,SILVER,Bluefin Outfitters
+500.25,kowens,C-12146,"BRENNAN, JAMES",Columbus,608-857-6499,OH,06/21/25,905 Dogwood Dr,Apt 12C,43215,james.brennan18@example.com,BRONZE,Bluefin Outfitters
+2500.00,jlee,C-12150,"HADDAD, ELENA",Denver,208-440-3299,CO,01/08/25,4985 Grove Rd,Floor 2,80202,elena.haddad85@example.com,SILVER,Summit Physio
+500.50,jlee,C-12157,"FISCHER, INES",Columbus,617-716-9751,OH,04/29/25,2852 Cedar Ln,,43215,ines.fischer62@example.com,PLATINUM,Harbor Lane Bakery
+1500.50,sysbatch,C-12169,"MENSAH, NORA",Portland,520-915-1718,OR,01/11/25,5764 Ivy Pl,Suite 210,97205,nora.mensah59@example.com,SILVER,Redwood Print Co
+12000.00,jlee,C-12172,"LINDQVIST, MEI",Newark,608-266-1807,NJ,03/03/25,2103 Ivy Pl,,07102,mei.lindqvist29@example.com,SILVER,Lantern Books
+7500.50,kowens,C-12180,"MENSAH, GRACE",Denver,617-738-7020,CO,01/02/25,3359 Dogwood Dr,,80202,grace.mensah90@example.com,PLATINUM,Lantern Books
+5000.00,mpatel,C-12188,"MENSAH, RAVI",Raleigh,303-901-8854,NC,03/17/25,8899 Elm St,Apt 12C,27601,ravi.mensah75@example.com,GOLD,Harbor Lane Bakery
+1500.00,sysbatch,C-12192,"FISCHER, MARIA",Spokane,919-315-8682,WA,07/01/25,4875 Dogwood Dr,Apt 3,99201,maria.fischer39@example.com,PLATINUM,Lantern Books
+7500.25,kowens,C-12201,"MENSAH, HANNAH",Tucson,503-557-3524,AZ,04/25/25,5767 Grove Rd,,85701,hannah.mensah90@example.com,SILVER,Orchard Street Cafe
+2500.00,jlee,C-12206,"MENSAH, LUCAS",Fresno,973-920-2903,CA,01/08/25,672 Grove Rd,,93721,lucas.mensah47@example.com,GOLD,Tidewater Marine
+500.00,admin,C-12214,"FISCHER, LIAM",Spokane,973-270-0707,WA,04/11/25,8542 Elm St,Apt 12C,99201,liam.fischer90@example.com,GOLD,Tidewater Marine
+5000.00,sysbatch,C-12220,"MURPHY, JAMES",Boise,512-617-9119,ID,07/05/25,1421 Grove Rd,,83702,james.murphy97@example.com,GOLD,Tidewater Marine
+1000.25,admin,C-12229,"PATEL, DIEGO",Madison,512-533-0678,WI,08/21/25,7428 Ivy Pl,,53703,diego.patel66@example.com,SILVER,Orchard Street Cafe
+1000.50,sysbatch,C-12239,"KOWALSKI, ZARA",Austin,973-761-5419,TX,07/30/25,8921 Elm St,,78701,zara.kowalski81@example.com,GOLD,Quarry Hill Farms
+1500.50,admin,C-12241,"PATEL, MEI",Denver,520-632-5214,CO,10/04/25,8454 Hawthorn Way,,80202,mei.patel27@example.com,SILVER,Bluefin Outfitters
+CR_LMT,UPD_USR,CUST_NO,CUSTNAME,CITY,FAX#,ST,UPD_DT,ADDR1,ADDR_LN2,ZIP_CD,EML,LVL,CO_NM
+2500.00,kowens,C-12249,"GARCIA, KOFI",Boise,520-354-6341,ID,07/17/25,2546 Juniper Blvd,,83702,kofi.garcia90@example.com,BRONZE,Northgate Dental
+2500.50,kowens,C-12255,"ROSSI, KOFI",Austin,617-850-0086,TX,05/03/25,7350 Birch Ave,,78701,kofi.rossi15@example.com,GOLD,Copperline Electric
+12000.50,sysbatch,C-12264,"SILVA, SOFIA",Portland,919-460-6176,OR,05/04/25,4342 Birch Ave,Apt 12C,97205,sofia.silva72@example.com,BRONZE,Mossbank Supply
+7500.00,mpatel,C-12272,"PATEL, GRACE",Columbus,503-288-0551,OH,01/26/25,424 Grove Rd,Suite 210,43215,grace.patel93@example.com,BRONZE,Bluefin Outfitters
+500.25,kowens,C-12278,"ROSSI, AVA",Spokane,919-532-7248,WA,10/09/25,6060 Elm St,,99201,ava.rossi33@example.com,BRONZE,Lantern Books
+500.25,admin,C-12283,"CHOWDHURY, NOAH",Tucson,401-791-0015,AZ,08/31/25,2275 Hawthorn Way,,85701,noah.chowdhury48@example.com,PLATINUM,Northgate Dental
+500.25,kowens,C-12289,"KOWALSKI, NOAH",Spokane,919-550-9704,WA,10/07/25,916 Ivy Pl,,99201,noah.kowalski88@example.com,BRONZE,Orchard Street Cafe
+5000.25,kowens,C-12299,"SMITH, INES",Fresno,303-844-6206,CA,07/01/25,3211 Hawthorn Way,,93721,ines.smith47@example.com,PLATINUM,Mossbank Supply
+1500.25,jlee,C-12306,"KIM, NORA",Savannah,520-738-4364,GA,06/14/25,9990 Elm St,Floor 2,31401,nora.kim87@example.com,SILVER,Juniper & Vale
+2500.50,jlee,C-12310,"TANAKA, HANNAH",Raleigh,919-880-3657,NC,05/16/25,9497 Fir Ct,,27601,hannah.tanaka34@example.com,SILVER,Northgate Dental
+1000.25,admin,C-12318,"MOREAU, RAVI",Tucson,401-938-5697,AZ,09/25/25,1565 Dogwood Dr,Floor 2,85701,ravi.moreau33@example.com,SILVER,Orchard Street Cafe
+12000.00,sysbatch,C-12328,"MURPHY, NORA",Spokane,401-784-3624,WA,03/14/25,2210 Ivy Pl,Floor 2,99201,nora.murphy85@example.com,BRONZE,Summit Physio
+500.00,jlee,C-12332,"OSEI, ETHAN",Tucson,919-572-8584,AZ,04/15/25,6634 Dogwood Dr,,85701,ethan.osei82@example.com,PLATINUM,Bluefin Outfitters
+500.00,sysbatch,C-12338,"NGUYEN, HANNAH",Spokane,617-574-3909,WA,03/30/25,2762 Fir Ct,Unit B,99201,hannah.nguyen89@example.com,GOLD,Juniper & Vale
+7500.00,mpatel,C-12350,"REYES, DIEGO",Raleigh,401-381-0708,NC,06/14/25,9890 Birch Ave,,27601,diego.reyes72@example.com,GOLD,Juniper & Vale
+1500.25,kowens,C-12358,"KOWALSKI, GRACE",Spokane,608-638-2015,WA,07/29/25,4243 Cedar Ln,,99201,grace.kowalski84@example.com,SILVER,Harbor Lane Bakery
+12000.00,mpatel,C-12365,"BRENNAN, RAVI",Raleigh,973-584-1684,NC,07/06/25,7991 Ivy Pl,,27601,ravi.brennan44@example.com,BRONZE,Northgate Dental
+1000.50,admin,C-12370,"DUBOIS, SOFIA",Savannah,919-733-4954,GA,08/20/25,8480 Birch Ave,,31401,sofia.dubois60@example.com,SILVER,Mossbank Supply
+1000.00,jlee,C-12379,"DUBOIS, RAVI",Austin,973-605-4759,TX,08/17/25,5160 Alder St,Unit B,78701,ravi.dubois56@example.com,SILVER,Juniper & Vale
+5000.00,jlee,C-12385,"DUBOIS, ETHAN",Austin,401-849-7837,TX,03/31/25,4303 Fir Ct,,78701,ethan.dubois95@example.com,BRONZE,Lantern Books
+CR_LMT,UPD_USR,CUST_NO,CUSTNAME,CITY,FAX#,ST,UPD_DT,ADDR1,ADDR_LN2,ZIP_CD,EML,LVL,CO_NM
+1500.50,sysbatch,C-12390,"NGUYEN, NORA",Savannah,617-206-2138,GA,07/07/25,3910 Cedar Ln,Apt 3,31401,nora.nguyen91@example.com,SILVER,Copperline Electric
+500.25,kowens,C-12394,"SILVA, GRACE",Spokane,919-876-3893,WA,07/09/25,3857 Fir Ct,,99201,grace.silva53@example.com,PLATINUM,Quarry Hill Farms
+1000.00,sysbatch,C-12402,"FISCHER, ETHAN",Boise,608-590-4142,ID,01/10/25,9379 Ivy Pl,,83702,ethan.fischer85@example.com,SILVER,Copperline Electric
+12000.00,sysbatch,C-12410,"MURPHY, HANNAH",Madison,303-200-9347,WI,05/13/25,2881 Elm St,,53703,hannah.murphy98@example.com,GOLD,Juniper & Vale
+5000.00,jlee,C-12418,"LARSEN, PRIYA",Austin,208-382-5022,TX,10/06/25,1641 Dogwood Dr,Suite 210,78701,priya.larsen67@example.com,BRONZE,Orchard Street Cafe
+500.25,admin,C-12422,"MURPHY, AISHA",Madison,608-461-3962,WI,05/16/25,3487 Fir Ct,,53703,aisha.murphy34@example.com,PLATINUM,Bluefin Outfitters
+1500.50,kowens,C-12429,"OSEI, ELENA",Burlington,503-737-8083,VT,02/15/25,6556 Elm St,Apt 12C,05401,elena.osei63@example.com,BRONZE,Mossbank Supply
+7500.00,mpatel,C-12438,"DUBOIS, MEI",Spokane,617-633-4758,WA,07/10/25,5872 Fir Ct,,99201,mei.dubois30@example.com,GOLD,Harbor Lane Bakery
+1500.00,jlee,C-12448,"REYES, PRIYA",Boise,401-584-6015,ID,01/22/25,7434 Ivy Pl,Unit B,83702,priya.reyes71@example.com,GOLD,Lantern Books
+5000.00,admin,C-12456,"SILVA, MARIA",Providence,520-641-9952,RI,05/12/25,467 Juniper Blvd,Suite 210,02903,maria.silva56@example.com,SILVER,Harbor Lane Bakery
+1500.25,admin,C-12458,"DUBOIS, MATEO",Madison,303-594-9481,WI,03/08/25,7244 Hawthorn Way,,53703,mateo.dubois30@example.com,PLATINUM,Quarry Hill Farms
+*** END OF REPORT *** 52 RECORDS

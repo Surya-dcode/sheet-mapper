@@ -1,0 +1,65 @@
+"Customers - updated by hand, ask Dana before editing"
+
+Follow up?,Cust #,Location,Email Address,Active?,Phone (w/ ext),Rep,Date Added,Level,Address,Company / Org,First,Last
+,C-12805,"Boise, ID 83702",noah.larsen36@example.com,Y,(608) 272-1309,jlee,04/29/2024,Bronze,6453 Ivy Pl,Redwood Print Co,Noah,Larsen
+N,C-12812,"Providence, RI 02903",ravi.murphy65@example.com,Y,(520) 684-2887,sysbatch,10/05/2022,Silver,6524 Hawthorn Way,Summit Physio,Ravi,Murphy
+Y,C-12819,"Tucson, AZ 85701",ava.kowalski47@example.com,Y,(919) 538-6348,mpatel,06/07/2022,Platinum,1485 Dogwood Dr,Harbor Lane Bakery,Ava,Kowalski
+Y,C-12827,"Boise, ID 83702",aisha.kowalski97@example.com,Y,(303) 928-5498,admin,04/10/2025,Silver,9027 Grove Rd,Bluefin Outfitters,Aisha,Kowalski
+Y,C-12828,"Denver, CO 80202",omar.tanaka33@example.com,Y,(919) 481-8519,sysbatch,09/04/2023,Bronze,6296 Elm St,Juniper & Vale,Omar,Tanaka
+,C-12841,"Denver, CO 80202",hannah.rossi65@example.com,Y,(919) 463-4996 ext. 36,admin,08/08/2024,Gold,8805 Fir Ct,Quarry Hill Farms,Hannah,Rossi
+N,C-12846,"Providence, RI 02903",omar.kowalski94@example.com,Y,(512) 946-5148 ext. 44,jlee,03/14/2022,Gold,9265 Fir Ct,Redwood Print Co,Omar,Kowalski
+,C-12853,"Denver, CO 80202",noah.larsen88@example.com,Y,(401) 615-7288 ext. 114,admin,09/12/2022,Platinum,2961 Grove Rd,Bluefin Outfitters,Noah,Larsen
+,C-12861,"Fresno, CA 93721",sofia.okafor31@example.com,Y,(401) 426-4831,sysbatch,02/28/2023,Silver,2614 Cedar Ln,Lantern Books,Sofia,Okafor
+,,,,,,,,,,,,
+Y,C-12869,"Tucson, AZ 85701",aisha.lindqvist42@example.com,Y,(401) 902-6956 ext. 39,kowens,07/03/2024,Silver,2195 Alder St Suite 210,Tidewater Marine,Aisha,Lindqvist
+Y,C-12871,"Madison, WI 53703",hannah.brennan29@example.com,Y,(303) 600-0539,sysbatch,2025-01-22,Silver,4778 Dogwood Dr,Northgate Dental,Hannah,Brennan
+Y,C-12880,"Tucson, AZ 85701",ava.smith24@example.com,Y,(512) 560-2000,sysbatch,08/19/2023,Bronze,8600 Ivy Pl Apt 3,Quarry Hill Farms,Ava,Smith
+,C-12888,"Newark, NJ 07102",noah.chowdhury84@example.com,Y,(919) 974-1448 ext. 250,admin,09/07/2023,Bronze,3732 Juniper Blvd,Copperline Electric,Noah,Chowdhury
+,,,,,,,,,,,,
+Y,C-12891,"Boston, MA 02134",grace.kowalski32@example.com,Y,(608) 558-7366,admin,08/13/2022,Platinum,5974 Cedar Ln,Juniper & Vale,Grace,Kowalski
+,C-12899,"Raleigh, NC 27601",chen.reyes86@example.com,Y,(520) 672-0588 ext. 272,mpatel,04/30/2024,Gold,1602 Grove Rd Suite 210,Mossbank Supply,Chen,Reyes
+Y,C-12906,"Spokane, WA 99201",ava.osei94@example.com,Y,(503) 539-0081,kowens,07/12/2022,Silver,4980 Cedar Ln Unit B,Summit Physio,Ava,Osei
+Y,C-12914,"Raleigh, NC 27601",zara.brennan69@example.com,Y,(303) 367-9312,kowens,02/09/2023,Silver,4208 Fir Ct,Lantern Books,Zara,Brennan
+Y,C-12920,"Savannah, GA 31401",priya.reyes22@example.com,Y,(512) 308-0879,admin,04/15/2023,Gold,9355 Dogwood Dr,Tidewater Marine,Priya,Reyes
+Y,C-12926,"Tucson, AZ 85701",maria.alvarez47@example.com,Y,(208) 323-1381,mpatel,11/16/2024,Bronze,3842 Dogwood Dr,Quarry Hill Farms,Maria,Alvarez
+,C-12937,"Portland, OR 97205",elena.tanaka98@example.com,N,(617) 510-5604 ext. 398,sysbatch,10/13/2023,Bronze,9707 Cedar Ln Apt 3,Summit Physio,Elena,Tanaka
+Y,C-12945,"Boston, MA 02134",aisha.haddad31@example.com,Y,(617) 552-2299 ext. 122,mpatel,01/06/2022,Platinum,5434 Birch Ave,Orchard Street Cafe,Aisha,Haddad
+Y,C-12951,"Fresno, CA 93721",diego.tanaka91@example.com,N,(503) 403-0824,kowens,11/29/2022,Silver,1523 Fir Ct Floor 2,Redwood Print Co,Diego,Tanaka
+,C-12954,"Fresno, CA 93721",mateo.larsen69@example.com,Y,(208) 368-7132,mpatel,12/24/2024,Bronze,8414 Elm St Floor 2,Orchard Street Cafe,Mateo,Larsen
+N,C-12964,"Denver, CO 80202",mateo.haddad81@example.com,N,(303) 704-9420,mpatel,12/03/2023,Silver,832 Grove Rd Apt 12C,Orchard Street Cafe,Mateo,Haddad
+,C-12973,"Savannah, GA 31401",samuel.osei86@example.com,Y,(520) 512-0073,mpatel,08/31/2024,Platinum,277 Birch Ave,Mossbank Supply,Samuel,Osei
+N,C-12977,"Raleigh, NC 27601",liam.tanaka60@example.com,Y,(401) 834-0533,admin,04/14/2024,Bronze,4450 Cedar Ln Apt 12C,Harbor Lane Bakery,Liam,Tanaka
+Y,C-12988,"Columbus, OH 43215",noah.osei33@example.com,Y,(520) 477-5450,mpatel,03/18/2024,Silver,2752 Dogwood Dr Unit B,Juniper & Vale,Noah,Osei
+N,C-12990,"Austin, TX 78701",lucas.novak23@example.com,Y,(303) 665-9261,jlee,11/18/2024,Platinum,5782 Birch Ave Floor 2,Copperline Electric,Lucas,Novak
+,,,,,,,,,,,,
+Y,C-12998,"Boise, ID 83702",aisha.novak47@example.com,Y,(608) 512-6158,kowens,01/15/2024,Bronze,987 Hawthorn Way Apt 12C,Orchard Street Cafe,Aisha,Novak
+N,C-13007,"Providence, RI 02903",nora.fischer29@example.com,Y,(208) 967-7518 ext. 176,admin,10/23/2022,Platinum,2254 Alder St Unit B,Summit Physio,Nora,Fischer
+,C-13012,"Boise, ID 83702",sofia.reyes90@example.com,N,(303) 498-8917 ext. 290,kowens,10/06/2024,Gold,1391 Grove Rd,Redwood Print Co,Sofia,Reyes
+Y,C-13023,"Savannah, GA 31401",omar.smith16@example.com,Y,(919) 555-2291 ext. 41,kowens,12/16/2022,Platinum,5056 Ivy Pl,Northgate Dental,Omar,Smith
+N,C-13027,"Boston, MA 02134",grace.larsen35@example.com,Y,(208) 528-7181,sysbatch,10/17/2023,Bronze,4273 Fir Ct Apt 12C,Orchard Street Cafe,Grace,Larsen
+Y,C-13034,"Providence, RI 02903",noah.dubois91@example.com,Y,(617) 997-5156 ext. 152,kowens,04/23/2024,Gold,7714 Ivy Pl,Lantern Books,Noah,Dubois
+Y,C-13044,"Raleigh, NC 27601",kofi.fischer90@example.com,Y,(503) 465-7367,kowens,09/18/2023,Silver,8729 Juniper Blvd,Bluefin Outfitters,Kofi,Fischer
+Y,C-13050,"Portland, OR 97205",aisha.silva62@example.com,N,(503) 514-2718,admin,03/18/2024,Platinum,1940 Grove Rd,Tidewater Marine,Aisha,Silva
+N,C-13058,"Burlington, VT 05401",lucas.chowdhury33@example.com,N,(617) 744-8539,sysbatch,2022-05-16,Silver,2198 Dogwood Dr Unit B,Copperline Electric,Lucas,Chowdhury
+N,C-13064,"Tucson, AZ 85701",ravi.alvarez45@example.com,Y,(617) 354-3640,mpatel,03/10/2022,Gold,8211 Birch Ave Unit B,Quarry Hill Farms,Ravi,Alvarez
+N,C-13069,"Spokane, WA 99201",liam.kim88@example.com,N,(973) 929-1102,jlee,2023-03-13,Gold,8350 Elm St,Mossbank Supply,Liam,Kim
+Y,C-13075,"Fresno, CA 93721",ines.murphy12@example.com,Y,(919) 273-1996,mpatel,07/26/2024,Gold,3588 Alder St,Juniper & Vale,Ines,Murphy
+N,C-13084,"Providence, RI 02903",diego.lindqvist14@example.com,Y,(512) 750-7660 ext. 124,mpatel,12/22/2024,Gold,5582 Fir Ct,Copperline Electric,Diego,Lindqvist
+,,,,,,,,,,,,
+N,C-13093,"Spokane, WA 99201",ravi.silva32@example.com,Y,(512) 716-4391,kowens,08/19/2022,Silver,4494 Birch Ave Floor 2,Harbor Lane Bakery,Ravi,Silva
+N,C-13098,"Burlington, VT 05401",ines.lindqvist52@example.com,Y,(973) 273-7829,admin,07/20/2024,Bronze,7447 Juniper Blvd,Redwood Print Co,Ines,Lindqvist
+N,C-13101,"Newark, NJ 07102",lucas.smith76@example.com,Y,(512) 649-3239,jlee,02/17/2023,Bronze,3233 Elm St,Tidewater Marine,Lucas,Smith
+,,,,,,,,,,,,
+N,C-13108,"Boise, ID 83702",ava.reyes55@example.com,Y,(303) 627-0213,admin,02/16/2025,Gold,8820 Elm St,Orchard Street Cafe,Ava,Reyes
+,C-13120,"Austin, TX 78701",hannah.nguyen55@example.com,Y,(520) 230-7455,sysbatch,01/16/2024,Bronze,1758 Cedar Ln,Juniper & Vale,Hannah,Nguyen
+,C-13123,"Providence, RI 02903",omar.tanaka23@example.com,N,(919) 776-4116,jlee,02/13/2022,Platinum,5806 Elm St,Quarry Hill Farms,Omar,Tanaka
+N,C-13135,"Tucson, AZ 85701",ava.reyes65@example.com,N,(617) 341-0210 ext. 382,sysbatch,01/19/2022,Platinum,8714 Grove Rd Apt 3,Mossbank Supply,Ava,Reyes
+N,C-13136,"Fresno, CA 93721",james.kowalski51@example.com,Y,(608) 839-9168,admin,05/14/2023,Bronze,3380 Alder St,Summit Physio,James,Kowalski
+N,C-13144,"Fresno, CA 93721",chen.murphy66@example.com,N,(401) 785-9593,mpatel,04/21/2022,Silver,7212 Birch Ave Floor 2,Orchard Street Cafe,Chen,Murphy
+N,C-13153,"Providence, RI 02903",kofi.kim87@example.com,Y,(617) 321-8158,jlee,01/11/2022,Bronze,3919 Dogwood Dr,Harbor Lane Bakery,Kofi,Kim
+N,C-13163,"Fresno, CA 93721",priya.nguyen10@example.com,N,(512) 677-0797,kowens,03/29/2025,Silver,734 Ivy Pl,Quarry Hill Farms,Priya,Nguyen
+N,C-13164,"Providence, RI 02903",ethan.okafor22@example.com,N,(617) 346-8668 ext. 272,admin,02/21/2024,Bronze,1743 Ivy Pl,Juniper & Vale,Ethan,Okafor
+N,C-13175,"Savannah, GA 31401",nora.kim89@example.com,Y,(208) 808-8806 ext. 37,jlee,07/25/2024,Bronze,8946 Juniper Blvd Unit B,Orchard Street Cafe,Nora,Kim
+N,C-13179,"Burlington, VT 05401",sofia.novak25@example.com,Y,(303) 887-7029,mpatel,11/30/2024,Silver,1424 Ivy Pl,Mossbank Supply,Sofia,Novak
+,C-13187,"Madison, WI 53703",chen.patel47@example.com,Y,(617) 705-9935,kowens,06/03/2022,Platinum,3156 Alder St Apt 3,Juniper & Vale,Chen,Patel
+Y,C-13197,"Fresno, CA 93721",ethan.alvarez36@example.com,Y,(503) 222-0965,mpatel,04/23/2022,Gold,2222 Grove Rd,Bluefin Outfitters,Ethan,Alvarez

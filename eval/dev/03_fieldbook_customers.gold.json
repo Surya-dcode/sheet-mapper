@@ -1,0 +1,516 @@
+{
+ "file": "03_fieldbook_customers.xlsx",
+ "system": "fieldbook",
+ "entity": "customers",
+ "columns": [
+  {
+   "source": "Zip",
+   "target": "postal_code",
+   "transform": {
+    "op": "parse_zip"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Cell",
+   "target": "phone",
+   "transform": {
+    "op": "parse_phone"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Credit Limit",
+   "target": "credit_limit",
+   "transform": {
+    "op": "parse_number",
+    "decimal": "."
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Business Name",
+   "target": "company",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Color Code",
+   "target": null,
+   "transform": null,
+   "merge_into": null
+  },
+  {
+   "source": "State",
+   "target": "state",
+   "transform": {
+    "op": "map_enum"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Country",
+   "target": "country",
+   "transform": {
+    "op": "map_enum"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Tier",
+   "target": "tier",
+   "transform": {
+    "op": "map_enum"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Account #",
+   "target": "customer_id",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Current",
+   "target": "is_active",
+   "transform": {
+    "op": "parse_bool"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "First",
+   "target": "first_name",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Last",
+   "target": "last_name",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "City",
+   "target": "city",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Line 1",
+   "target": "street",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Line 2",
+   "target": "street",
+   "transform": null,
+   "merge_into": "street"
+  }
+ ],
+ "records": [
+  {
+   "postal_code": "80202",
+   "phone": "+12084038896",
+   "credit_limit": 1000,
+   "company": "Quarry Hill Farms",
+   "state": "CO",
+   "country": "US",
+   "tier": "bronze",
+   "customer_id": "C-11404",
+   "is_active": true,
+   "first_name": "Mateo",
+   "last_name": "Haddad",
+   "city": "Denver",
+   "street": "9473 Cedar Ln Floor 2"
+  },
+  {
+   "postal_code": "78701",
+   "phone": "+15208982252",
+   "credit_limit": 1000.5,
+   "company": "Northgate Dental",
+   "state": "TX",
+   "country": "US",
+   "tier": "silver",
+   "customer_id": "C-11410",
+   "is_active": false,
+   "first_name": "Liam",
+   "last_name": "Osei",
+   "city": "Austin",
+   "street": "8832 Ivy Pl Apt 3"
+  },
+  {
+   "postal_code": "85701",
+   "phone": "+13035042356",
+   "credit_limit": 1000.25,
+   "company": "Lantern Books",
+   "state": "AZ",
+   "country": "US",
+   "tier": "bronze",
+   "customer_id": "C-11420",
+   "is_active": false,
+   "first_name": "Ines",
+   "last_name": "Reyes",
+   "city": "Tucson",
+   "street": "4790 Birch Ave"
+  },
+  {
+   "postal_code": "83702",
+   "phone": "+19738330954x171",
+   "credit_limit": 1000,
+   "company": "Northgate Dental",
+   "state": "ID",
+   "country": "US",
+   "tier": "platinum",
+   "customer_id": "C-11423",
+   "is_active": true,
+   "first_name": "Hannah",
+   "last_name": "Dubois",
+   "city": "Boise",
+   "street": "2178 Birch Ave Apt 3"
+  },
+  {
+   "postal_code": "80202",
+   "phone": "+19193379475",
+   "credit_limit": 2500,
+   "company": "Bluefin Outfitters",
+   "state": "CO",
+   "country": "US",
+   "tier": "gold",
+   "customer_id": "C-11431",
+   "is_active": true,
+   "first_name": "Chen",
+   "last_name": "Larsen",
+   "city": "Denver",
+   "street": "1990 Dogwood Dr"
+  },
+  {
+   "postal_code": "02134",
+   "phone": "+13036204484",
+   "credit_limit": 12000,
+   "company": "Redwood Print Co",
+   "state": "MA",
+   "country": "US",
+   "tier": "silver",
+   "customer_id": "C-11439",
+   "is_active": true,
+   "first_name": "James",
+   "last_name": "Kim",
+   "city": "Boston",
+   "street": "6539 Elm St"
+  },
+  {
+   "postal_code": "02903",
+   "phone": "+15209478825",
+   "credit_limit": 500.25,
+   "company": "Juniper & Vale",
+   "state": "RI",
+   "country": "US",
+   "tier": "platinum",
+   "customer_id": "C-11445",
+   "is_active": true,
+   "first_name": "Nora",
+   "last_name": "Okafor",
+   "city": "Providence",
+   "street": "3999 Birch Ave"
+  },
+  {
+   "postal_code": "83702",
+   "phone": "+15207345907x194",
+   "credit_limit": 2500,
+   "company": "Orchard Street Cafe",
+   "state": "ID",
+   "country": "US",
+   "tier": "silver",
+   "customer_id": "C-11455",
+   "is_active": false,
+   "first_name": "Noah",
+   "last_name": "Smith",
+   "city": "Boise",
+   "street": "9611 Birch Ave"
+  },
+  {
+   "postal_code": "02903",
+   "phone": "+12086051507",
+   "credit_limit": 2500,
+   "company": "Lantern Books",
+   "state": "RI",
+   "country": "US",
+   "tier": "platinum",
+   "customer_id": "C-11460",
+   "is_active": false,
+   "first_name": "Liam",
+   "last_name": "Rossi",
+   "city": "Providence",
+   "street": "9388 Elm St Apt 12C"
+  },
+  {
+   "postal_code": "07102",
+   "phone": "+12088039105",
+   "credit_limit": 5000,
+   "company": "Copperline Electric",
+   "state": "NJ",
+   "country": "US",
+   "tier": "bronze",
+   "customer_id": "C-11465",
+   "is_active": true,
+   "first_name": "Maria",
+   "last_name": "Alvarez",
+   "city": "Newark",
+   "street": "1089 Juniper Blvd"
+  },
+  {
+   "postal_code": "27601",
+   "phone": "+16089689025x199",
+   "credit_limit": 5000,
+   "company": "Mossbank Supply",
+   "state": "NC",
+   "country": "US",
+   "tier": "silver",
+   "customer_id": "C-11472",
+   "is_active": true,
+   "first_name": "James",
+   "last_name": "Murphy",
+   "city": "Raleigh",
+   "street": "1225 Hawthorn Way Apt 3"
+  },
+  {
+   "postal_code": "80202",
+   "phone": "+12083106618",
+   "credit_limit": 500,
+   "company": "Lantern Books",
+   "state": "CO",
+   "country": "US",
+   "tier": "silver",
+   "customer_id": "C-11481",
+   "is_active": true,
+   "first_name": "Omar",
+   "last_name": "Mensah",
+   "city": "Denver",
+   "street": "6905 Fir Ct Unit B"
+  },
+  {
+   "postal_code": "27601",
+   "phone": "+15032762791",
+   "credit_limit": 7500.5,
+   "company": "Copperline Electric",
+   "state": "NC",
+   "country": "US",
+   "tier": "silver",
+   "customer_id": "C-11490",
+   "is_active": true,
+   "first_name": "Mateo",
+   "last_name": "Fischer",
+   "city": "Raleigh",
+   "street": "6789 Birch Ave Suite 210"
+  },
+  {
+   "postal_code": "07102",
+   "phone": "+19734088907x171",
+   "credit_limit": 12000.5,
+   "company": "Juniper & Vale",
+   "state": "NJ",
+   "country": "US",
+   "tier": "bronze",
+   "customer_id": "C-11491",
+   "is_active": true,
+   "first_name": "Noah",
+   "last_name": "Nguyen",
+   "city": "Newark",
+   "street": "4860 Ivy Pl"
+  },
+  {
+   "postal_code": "85701",
+   "phone": "+12089188615",
+   "credit_limit": 5000,
+   "company": "Quarry Hill Farms",
+   "state": "AZ",
+   "country": "US",
+   "tier": "gold",
+   "customer_id": "C-11502",
+   "is_active": false,
+   "first_name": "Maria",
+   "last_name": "Tanaka",
+   "city": "Tucson",
+   "street": "3824 Birch Ave"
+  },
+  {
+   "postal_code": "05401",
+   "phone": "+12089405811x335",
+   "credit_limit": 5000,
+   "company": "Bluefin Outfitters",
+   "state": "VT",
+   "country": "US",
+   "tier": "bronze",
+   "customer_id": "C-11508",
+   "is_active": true,
+   "first_name": "Ethan",
+   "last_name": "Kowalski",
+   "city": "Burlington",
+   "street": "238 Hawthorn Way Apt 3"
+  },
+  {
+   "postal_code": "27601",
+   "phone": "+13034147257",
+   "credit_limit": 7500,
+   "company": "Summit Physio",
+   "state": "NC",
+   "country": "US",
+   "tier": "silver",
+   "customer_id": "C-11512",
+   "is_active": true,
+   "first_name": "Priya",
+   "last_name": "Patel",
+   "city": "Raleigh",
+   "street": "8298 Fir Ct"
+  },
+  {
+   "postal_code": "80202",
+   "phone": "+15208287766",
+   "credit_limit": 12000.25,
+   "company": "Summit Physio",
+   "state": "CO",
+   "country": "US",
+   "tier": "gold",
+   "customer_id": "C-11521",
+   "is_active": true,
+   "first_name": "Elena",
+   "last_name": "Smith",
+   "city": "Denver",
+   "street": "348 Birch Ave"
+  },
+  {
+   "postal_code": "43215",
+   "phone": "+14018229234",
+   "credit_limit": 12000.25,
+   "company": "Lantern Books",
+   "state": "OH",
+   "country": "US",
+   "tier": "platinum",
+   "customer_id": "C-11531",
+   "is_active": false,
+   "first_name": "Omar",
+   "last_name": "Patel",
+   "city": "Columbus",
+   "street": "7835 Juniper Blvd"
+  },
+  {
+   "postal_code": "43215",
+   "phone": "+15208218842",
+   "credit_limit": 2500.5,
+   "company": "Copperline Electric",
+   "state": "OH",
+   "country": "US",
+   "tier": "silver",
+   "customer_id": "C-11535",
+   "is_active": true,
+   "first_name": "Sofia",
+   "last_name": "Brennan",
+   "city": "Columbus",
+   "street": "250 Juniper Blvd"
+  },
+  {
+   "postal_code": "80202",
+   "phone": "+16175937165x66",
+   "credit_limit": 1500.25,
+   "company": "Juniper & Vale",
+   "state": "CO",
+   "country": "US",
+   "tier": "bronze",
+   "customer_id": "C-11542",
+   "is_active": true,
+   "first_name": "Diego",
+   "last_name": "Moreau",
+   "city": "Denver",
+   "street": "144 Elm St"
+  },
+  {
+   "postal_code": "07102",
+   "phone": "+13039331339",
+   "credit_limit": 5000.5,
+   "company": "Orchard Street Cafe",
+   "state": "NJ",
+   "country": "US",
+   "tier": "silver",
+   "customer_id": "C-11553",
+   "is_active": false,
+   "first_name": "Omar",
+   "last_name": "Tanaka",
+   "city": "Newark",
+   "street": "1095 Cedar Ln"
+  },
+  {
+   "postal_code": "99201",
+   "phone": "+12088565993",
+   "credit_limit": 12000,
+   "company": "Redwood Print Co",
+   "state": "WA",
+   "country": "US",
+   "tier": "silver",
+   "customer_id": "C-11560",
+   "is_active": false,
+   "first_name": "Maria",
+   "last_name": "Kim",
+   "city": "Spokane",
+   "street": "6898 Ivy Pl"
+  },
+  {
+   "postal_code": "83702",
+   "phone": "+13034496466",
+   "credit_limit": 7500.5,
+   "company": "Mossbank Supply",
+   "state": "ID",
+   "country": "US",
+   "tier": "platinum",
+   "customer_id": "C-11562",
+   "is_active": true,
+   "first_name": "Mei",
+   "last_name": "Haddad",
+   "city": "Boise",
+   "street": "2500 Elm St Unit B"
+  },
+  {
+   "postal_code": "43215",
+   "phone": "+19195508408",
+   "credit_limit": 2500,
+   "company": "Mossbank Supply",
+   "state": "OH",
+   "country": "US",
+   "tier": "gold",
+   "customer_id": "C-11570",
+   "is_active": true,
+   "first_name": "Zara",
+   "last_name": "Smith",
+   "city": "Columbus",
+   "street": "1837 Juniper Blvd Unit B"
+  },
+  {
+   "postal_code": "02903",
+   "phone": "+19736476106",
+   "credit_limit": 1000.5,
+   "company": "Bluefin Outfitters",
+   "state": "RI",
+   "country": "US",
+   "tier": "bronze",
+   "customer_id": "C-11576",
+   "is_active": true,
+   "first_name": "Aisha",
+   "last_name": "Kim",
+   "city": "Providence",
+   "street": "1689 Juniper Blvd Floor 2"
+  }
+ ]
+}

@@ -1,0 +1,242 @@
+{
+ "file": "15_tracksheet_line_items.csv",
+ "system": "tracksheet",
+ "entity": "line_items",
+ "columns": [
+  {
+   "source": "Order #",
+   "target": "order_id",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Ln",
+   "target": "line_number",
+   "transform": {
+    "op": "parse_integer",
+    "decimal": "."
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Item #",
+   "target": "sku",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Follow up?",
+   "target": null,
+   "transform": null,
+   "merge_into": null
+  },
+  {
+   "source": "Weight",
+   "target": "weight_lb",
+   "transform": {
+    "op": "parse_unit",
+    "from": "lb"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Item",
+   "target": "product_name",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "How many",
+   "target": "quantity",
+   "transform": {
+    "op": "parse_integer",
+    "decimal": "."
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Last Contacted",
+   "target": null,
+   "transform": null,
+   "merge_into": null
+  },
+  {
+   "source": "Tax?",
+   "target": "taxable",
+   "transform": {
+    "op": "parse_bool"
+   },
+   "merge_into": null
+  }
+ ],
+ "records": [
+  {
+   "order_id": "SO-55420",
+   "line_number": 1,
+   "sku": "PIPE-075-CU",
+   "weight_lb": 32.3,
+   "product_name": "Copper pipe 3/4 in",
+   "quantity": 12,
+   "taxable": false
+  },
+  {
+   "order_id": "SO-55420",
+   "line_number": 2,
+   "sku": "BRKT-ST-4",
+   "weight_lb": 45.5,
+   "product_name": "Steel bracket 4 in",
+   "quantity": 10,
+   "taxable": true
+  },
+  {
+   "order_id": "SO-55420",
+   "line_number": 3,
+   "sku": "HOSE-50",
+   "weight_lb": 38.0,
+   "product_name": "Garden hose 50 ft",
+   "quantity": 8,
+   "taxable": false
+  },
+  {
+   "order_id": "SO-55423",
+   "line_number": 1,
+   "sku": "HOSE-50",
+   "weight_lb": 30.3,
+   "product_name": "Garden hose 50 ft",
+   "quantity": 4,
+   "taxable": true
+  },
+  {
+   "order_id": "SO-55423",
+   "line_number": 2,
+   "sku": "PIPE-075-CU",
+   "weight_lb": 21.1,
+   "product_name": "Copper pipe 3/4 in",
+   "quantity": 4,
+   "taxable": false
+  },
+  {
+   "order_id": "SO-55423",
+   "line_number": 3,
+   "sku": "LUM-2X4",
+   "weight_lb": 23.0,
+   "product_name": "Lumber 2x4 stud",
+   "quantity": 17,
+   "taxable": true
+  },
+  {
+   "order_id": "SO-55426",
+   "line_number": 1,
+   "sku": "BRKT-ST-4",
+   "weight_lb": 38.0,
+   "product_name": "Steel bracket 4 in",
+   "quantity": 30,
+   "taxable": false
+  },
+  {
+   "order_id": "SO-55426",
+   "line_number": 2,
+   "sku": "BRKT-ST-4",
+   "weight_lb": 37.7,
+   "product_name": "Steel bracket 4 in",
+   "quantity": 25,
+   "taxable": true
+  },
+  {
+   "order_id": "SO-55426",
+   "line_number": 3,
+   "sku": "ROPE-NY-38",
+   "weight_lb": 5.8,
+   "product_name": "Nylon rope 3/8",
+   "quantity": 23,
+   "taxable": false
+  },
+  {
+   "order_id": "SO-55429",
+   "line_number": 1,
+   "sku": "RAIL-AL-10",
+   "weight_lb": 15.5,
+   "product_name": "Aluminium rail",
+   "quantity": 21,
+   "taxable": true
+  },
+  {
+   "order_id": "SO-55429",
+   "line_number": 2,
+   "sku": "ROPE-NY-38",
+   "weight_lb": 25.7,
+   "product_name": "Nylon rope 3/8",
+   "quantity": 6,
+   "taxable": false
+  },
+  {
+   "order_id": "SO-55429",
+   "line_number": 3,
+   "sku": "RAIL-AL-10",
+   "weight_lb": 23.2,
+   "product_name": "Aluminium rail",
+   "quantity": 39,
+   "taxable": true
+  },
+  {
+   "order_id": "SO-55432",
+   "line_number": 1,
+   "sku": "TRM-OAK-08",
+   "weight_lb": 11.7,
+   "product_name": "Oak trim 8 ft",
+   "quantity": 15,
+   "taxable": true
+  },
+  {
+   "order_id": "SO-55432",
+   "line_number": 2,
+   "sku": "RAIL-AL-10",
+   "weight_lb": 43.4,
+   "product_name": "Aluminium rail",
+   "quantity": 3,
+   "taxable": true
+  },
+  {
+   "order_id": "SO-55432",
+   "line_number": 3,
+   "sku": "RAIL-AL-10",
+   "weight_lb": 6.2,
+   "product_name": "Aluminium rail",
+   "quantity": 4,
+   "taxable": true
+  },
+  {
+   "order_id": "SO-55435",
+   "line_number": 1,
+   "sku": "CBL-12-2",
+   "weight_lb": 58.5,
+   "product_name": "Cable 12/2 NM-B",
+   "quantity": 25,
+   "taxable": true
+  },
+  {
+   "order_id": "SO-55435",
+   "line_number": 2,
+   "sku": "HOSE-50",
+   "weight_lb": 7.3,
+   "product_name": "Garden hose 50 ft",
+   "quantity": 20,
+   "taxable": false
+  },
+  {
+   "order_id": "SO-55435",
+   "line_number": 3,
+   "sku": "TRM-OAK-08",
+   "weight_lb": 31.7,
+   "product_name": "Oak trim 8 ft",
+   "quantity": 24,
+   "taxable": true
+  }
+ ]
+}

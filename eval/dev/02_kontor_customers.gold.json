@@ -1,0 +1,574 @@
+{
+ "file": "02_kontor_customers.csv",
+ "system": "kontor",
+ "entity": "customers",
+ "columns": [
+  {
+   "source": "No.",
+   "target": "customer_id",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Telephone",
+   "target": "phone",
+   "transform": {
+    "op": "parse_phone"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Given Name",
+   "target": "first_name",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Fax No.",
+   "target": null,
+   "transform": null,
+   "merge_into": null
+  },
+  {
+   "source": "Last Name",
+   "target": "last_name",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Customer Price Group",
+   "target": "tier",
+   "transform": {
+    "op": "map_enum"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Created On",
+   "target": "created_at",
+   "transform": {
+    "op": "parse_date",
+    "format": "%d.%m.%Y"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Credit Limit (LCY)",
+   "target": "credit_limit",
+   "transform": {
+    "op": "parse_number",
+    "decimal": ","
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Address",
+   "target": "street",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Address 2",
+   "target": "street",
+   "transform": null,
+   "merge_into": "street"
+  },
+  {
+   "source": "Last Date Modified",
+   "target": null,
+   "transform": null,
+   "merge_into": null
+  },
+  {
+   "source": "Company",
+   "target": "company",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  }
+ ],
+ "records": [
+  {
+   "customer_id": "C-10700",
+   "phone": "+15205913340",
+   "first_name": "Omar",
+   "last_name": "Reyes",
+   "tier": "gold",
+   "created_at": "2023-02-12",
+   "credit_limit": 2500.25,
+   "street": "9810 Ivy Pl",
+   "company": "Copperline Electric"
+  },
+  {
+   "customer_id": "C-10711",
+   "phone": "+16087380057",
+   "first_name": "Kofi",
+   "last_name": "Smith",
+   "tier": "platinum",
+   "created_at": "2023-11-20",
+   "credit_limit": 5000,
+   "street": "6987 Grove Rd",
+   "company": "Mossbank Supply"
+  },
+  {
+   "customer_id": "C-10716",
+   "phone": "+15126162557",
+   "first_name": "Ava",
+   "last_name": "Haddad",
+   "tier": "gold",
+   "created_at": "2022-05-31",
+   "credit_limit": 5000,
+   "street": "4437 Cedar Ln",
+   "company": "Redwood Print Co"
+  },
+  {
+   "customer_id": "C-10725",
+   "phone": "+16176734249",
+   "first_name": "Mateo",
+   "last_name": "Larsen",
+   "tier": "bronze",
+   "created_at": "2023-07-09",
+   "credit_limit": 7500.25,
+   "street": "8371 Alder St",
+   "company": "Summit Physio"
+  },
+  {
+   "customer_id": "C-10729",
+   "phone": "+16179071524",
+   "first_name": "Grace",
+   "last_name": "Patel",
+   "tier": "gold",
+   "created_at": "2023-09-16",
+   "credit_limit": 1000,
+   "street": "4528 Juniper Blvd",
+   "company": "Tidewater Marine"
+  },
+  {
+   "customer_id": "C-10739",
+   "phone": "+16086798380",
+   "first_name": "Mateo",
+   "last_name": "Patel",
+   "tier": "platinum",
+   "created_at": "2025-02-13",
+   "credit_limit": 5000,
+   "street": "2771 Elm St",
+   "company": "Bluefin Outfitters"
+  },
+  {
+   "customer_id": "C-10744",
+   "phone": "+16089333642",
+   "first_name": "Nora",
+   "last_name": "Fischer",
+   "tier": "gold",
+   "created_at": "2024-04-04",
+   "credit_limit": 2500,
+   "street": "4011 Alder St",
+   "company": "Mossbank Supply"
+  },
+  {
+   "customer_id": "C-10755",
+   "phone": "+14017952427",
+   "first_name": "Noah",
+   "last_name": "Patel",
+   "tier": "gold",
+   "created_at": "2022-11-29",
+   "credit_limit": 1000.25,
+   "street": "7536 Ivy Pl",
+   "company": "Copperline Electric"
+  },
+  {
+   "customer_id": "C-10757",
+   "phone": "+19732691743x174",
+   "first_name": "Hannah",
+   "last_name": "Fischer",
+   "tier": "bronze",
+   "created_at": "2022-04-24",
+   "credit_limit": 500,
+   "street": "1647 Cedar Ln Apt 3",
+   "company": "Summit Physio"
+  },
+  {
+   "customer_id": "C-10767",
+   "phone": "+16088784498x364",
+   "first_name": "Zara",
+   "last_name": "Larsen",
+   "tier": "silver",
+   "created_at": "2024-03-29",
+   "credit_limit": 2500.25,
+   "street": "1570 Dogwood Dr",
+   "company": "Northgate Dental"
+  },
+  {
+   "customer_id": "C-10774",
+   "phone": "+15204167400",
+   "first_name": "Priya",
+   "last_name": "Haddad",
+   "tier": "bronze",
+   "created_at": "2023-03-14",
+   "credit_limit": 500,
+   "street": "8141 Juniper Blvd Apt 3",
+   "company": "Juniper & Vale"
+  },
+  {
+   "customer_id": "C-10781",
+   "phone": "+13036092622",
+   "first_name": "Zara",
+   "last_name": "Tanaka",
+   "tier": "platinum",
+   "created_at": "2022-02-01",
+   "credit_limit": 7500,
+   "street": "2504 Alder St",
+   "company": "Orchard Street Cafe"
+  },
+  {
+   "customer_id": "C-10790",
+   "phone": "+15122368797x76",
+   "first_name": "Mateo",
+   "last_name": "Garcia",
+   "tier": "silver",
+   "created_at": "2024-06-04",
+   "credit_limit": 500.25,
+   "street": "4492 Birch Ave",
+   "company": "Bluefin Outfitters"
+  },
+  {
+   "customer_id": "C-10792",
+   "phone": "+14015995403",
+   "first_name": "Ava",
+   "last_name": "Brennan",
+   "tier": "gold",
+   "created_at": "2022-05-04",
+   "credit_limit": 12000,
+   "street": "3992 Dogwood Dr",
+   "company": "Copperline Electric"
+  },
+  {
+   "customer_id": "C-10802",
+   "phone": "+16087606760",
+   "first_name": "Mei",
+   "last_name": "Dubois",
+   "tier": "gold",
+   "created_at": "2022-05-24",
+   "credit_limit": 7500,
+   "street": "8798 Grove Rd",
+   "company": "Tidewater Marine"
+  },
+  {
+   "customer_id": "C-10806",
+   "phone": "+15122541494",
+   "first_name": "Sofia",
+   "last_name": "Nguyen",
+   "tier": "bronze",
+   "created_at": "2022-07-23",
+   "credit_limit": 500,
+   "street": "7696 Ivy Pl Unit B",
+   "company": "Lantern Books"
+  },
+  {
+   "customer_id": "C-10818",
+   "phone": "+15129548593",
+   "first_name": "Ethan",
+   "last_name": "Osei",
+   "tier": "gold",
+   "created_at": "2023-09-11",
+   "credit_limit": 2500,
+   "street": "5341 Birch Ave",
+   "company": "Copperline Electric"
+  },
+  {
+   "customer_id": "C-10822",
+   "phone": "+19732966960",
+   "first_name": "Omar",
+   "last_name": "Reyes",
+   "tier": "bronze",
+   "created_at": "2023-11-25",
+   "credit_limit": 2500.25,
+   "street": "9138 Dogwood Dr Unit B",
+   "company": "Lantern Books"
+  },
+  {
+   "customer_id": "C-10830",
+   "phone": "+19197480495",
+   "first_name": "Liam",
+   "last_name": "Kim",
+   "tier": "platinum",
+   "created_at": "2024-01-29",
+   "credit_limit": 1500,
+   "street": "2582 Dogwood Dr",
+   "company": "Copperline Electric"
+  },
+  {
+   "customer_id": "C-10835",
+   "phone": "+19195216841",
+   "first_name": "Grace",
+   "last_name": "Garcia",
+   "tier": "gold",
+   "created_at": "2024-10-23",
+   "credit_limit": 500,
+   "street": "4477 Fir Ct Floor 2",
+   "company": "Juniper & Vale"
+  },
+  {
+   "customer_id": "C-10840",
+   "phone": "+19736917440",
+   "first_name": "Ava",
+   "last_name": "Tanaka",
+   "tier": "gold",
+   "created_at": "2022-04-25",
+   "credit_limit": 5000.25,
+   "street": "6244 Birch Ave Floor 2",
+   "company": "Tidewater Marine"
+  },
+  {
+   "customer_id": "C-10849",
+   "phone": "+16086125036",
+   "first_name": "Priya",
+   "last_name": "Larsen",
+   "tier": "silver",
+   "created_at": "2022-12-10",
+   "credit_limit": 1500,
+   "street": "8728 Ivy Pl",
+   "company": "Juniper & Vale"
+  },
+  {
+   "customer_id": "C-10859",
+   "phone": "+15123018940",
+   "first_name": "Chen",
+   "last_name": "Smith",
+   "tier": "bronze",
+   "created_at": "2023-06-20",
+   "credit_limit": 5000,
+   "street": "1762 Dogwood Dr",
+   "company": "Tidewater Marine"
+  },
+  {
+   "customer_id": "C-10867",
+   "phone": "+15128046031",
+   "first_name": "Noah",
+   "last_name": "Kim",
+   "tier": "platinum",
+   "created_at": "2024-10-07",
+   "credit_limit": 1000.25,
+   "street": "4658 Dogwood Dr Suite 210",
+   "company": "Summit Physio"
+  },
+  {
+   "customer_id": "C-10869",
+   "phone": "+15034626673x392",
+   "first_name": "Ines",
+   "last_name": "Mensah",
+   "tier": "bronze",
+   "created_at": "2024-09-24",
+   "credit_limit": 5000.25,
+   "street": "6247 Ivy Pl",
+   "company": "Lantern Books"
+  },
+  {
+   "customer_id": "C-10877",
+   "phone": "+15127531966",
+   "first_name": "Grace",
+   "last_name": "Moreau",
+   "tier": "gold",
+   "created_at": "2025-02-03",
+   "credit_limit": 2500.25,
+   "street": "5180 Ivy Pl Floor 2",
+   "company": "Lantern Books"
+  },
+  {
+   "customer_id": "C-10886",
+   "phone": "+19199912670",
+   "first_name": "Ethan",
+   "last_name": "Rossi",
+   "tier": "bronze",
+   "created_at": "2022-03-16",
+   "credit_limit": 2500.5,
+   "street": "6959 Juniper Blvd",
+   "company": "Bluefin Outfitters"
+  },
+  {
+   "customer_id": "C-10891",
+   "phone": "+19735817887",
+   "first_name": "Aisha",
+   "last_name": "Patel",
+   "tier": "silver",
+   "created_at": "2023-12-28",
+   "credit_limit": 1000,
+   "street": "7483 Birch Ave Apt 12C",
+   "company": "Redwood Print Co"
+  },
+  {
+   "customer_id": "C-10902",
+   "phone": "+15204648417",
+   "first_name": "Mateo",
+   "last_name": "Mensah",
+   "tier": "platinum",
+   "created_at": "2024-09-21",
+   "credit_limit": 12000.25,
+   "street": "4493 Grove Rd Unit B",
+   "company": "Redwood Print Co"
+  },
+  {
+   "customer_id": "C-10904",
+   "phone": "+13039470428x89",
+   "first_name": "Kofi",
+   "last_name": "Alvarez",
+   "tier": "silver",
+   "created_at": "2022-01-07",
+   "credit_limit": 5000,
+   "street": "1631 Grove Rd Suite 210",
+   "company": "Summit Physio"
+  },
+  {
+   "customer_id": "C-10915",
+   "phone": "+19198956875",
+   "first_name": "Nora",
+   "last_name": "Alvarez",
+   "tier": "silver",
+   "created_at": "2023-01-02",
+   "credit_limit": 12000,
+   "street": "1953 Elm St Unit B",
+   "company": "Tidewater Marine"
+  },
+  {
+   "customer_id": "C-10917",
+   "phone": "+14015018320",
+   "first_name": "Ines",
+   "last_name": "Kim",
+   "tier": "silver",
+   "created_at": "2024-09-08",
+   "credit_limit": 2500,
+   "street": "1913 Juniper Blvd",
+   "company": "Redwood Print Co"
+  },
+  {
+   "customer_id": "C-10928",
+   "phone": "+14018488925",
+   "first_name": "Diego",
+   "last_name": "Brennan",
+   "tier": "gold",
+   "created_at": "2022-07-30",
+   "credit_limit": 7500.5,
+   "street": "5532 Hawthorn Way",
+   "company": "Mossbank Supply"
+  },
+  {
+   "customer_id": "C-10937",
+   "phone": "+13037204498",
+   "first_name": "James",
+   "last_name": "Silva",
+   "tier": "silver",
+   "created_at": "2022-09-24",
+   "credit_limit": 2500,
+   "street": "6754 Cedar Ln",
+   "company": "Quarry Hill Farms"
+  },
+  {
+   "customer_id": "C-10940",
+   "phone": "+14014198171",
+   "first_name": "Mei",
+   "last_name": "Brennan",
+   "tier": "silver",
+   "created_at": "2022-12-27",
+   "credit_limit": 1000.25,
+   "street": "3969 Fir Ct",
+   "company": "Summit Physio"
+  },
+  {
+   "customer_id": "C-10946",
+   "phone": "+13035228089",
+   "first_name": "James",
+   "last_name": "Novak",
+   "tier": "silver",
+   "created_at": "2023-06-10",
+   "credit_limit": 7500,
+   "street": "2105 Cedar Ln",
+   "company": "Harbor Lane Bakery"
+  },
+  {
+   "customer_id": "C-10956",
+   "phone": "+19736325368x20",
+   "first_name": "Ines",
+   "last_name": "Nguyen",
+   "tier": "gold",
+   "created_at": "2023-04-05",
+   "credit_limit": 7500.5,
+   "street": "3618 Birch Ave",
+   "company": "Copperline Electric"
+  },
+  {
+   "customer_id": "C-10959",
+   "phone": "+16083421857",
+   "first_name": "Elena",
+   "last_name": "Reyes",
+   "tier": "gold",
+   "created_at": "2023-12-12",
+   "credit_limit": 7500,
+   "street": "9414 Alder St",
+   "company": "Northgate Dental"
+  },
+  {
+   "customer_id": "C-10968",
+   "phone": "+15033426542",
+   "first_name": "Omar",
+   "last_name": "Haddad",
+   "tier": "bronze",
+   "created_at": "2023-11-05",
+   "credit_limit": 5000.5,
+   "street": "3975 Birch Ave",
+   "company": "Tidewater Marine"
+  },
+  {
+   "customer_id": "C-10977",
+   "phone": "+15202939447",
+   "first_name": "Grace",
+   "last_name": "Kim",
+   "tier": "silver",
+   "created_at": "2024-05-07",
+   "credit_limit": 2500.5,
+   "street": "7801 Juniper Blvd",
+   "company": "Lantern Books"
+  },
+  {
+   "customer_id": "C-10984",
+   "phone": "+15033793941x232",
+   "first_name": "Samuel",
+   "last_name": "Rossi",
+   "tier": "platinum",
+   "created_at": "2025-01-08",
+   "credit_limit": 5000.5,
+   "street": "8954 Alder St Unit B",
+   "company": "Copperline Electric"
+  },
+  {
+   "customer_id": "C-10989",
+   "phone": "+19195718925",
+   "first_name": "Liam",
+   "last_name": "Fischer",
+   "tier": "bronze",
+   "created_at": "2023-09-24",
+   "credit_limit": 1000,
+   "street": "8322 Juniper Blvd Apt 3",
+   "company": "Tidewater Marine"
+  },
+  {
+   "customer_id": "C-10995",
+   "phone": "+16085734789x205",
+   "first_name": "Ravi",
+   "last_name": "Garcia",
+   "tier": "bronze",
+   "created_at": "2022-10-25",
+   "credit_limit": 7500,
+   "street": "6656 Birch Ave",
+   "company": "Summit Physio"
+  }
+ ]
+}

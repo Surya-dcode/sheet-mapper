@@ -1,0 +1,5 @@
+Order No.;Datum;Kunden-Nr;Betrag;Währung;Status
+A-1001;03.02.2024;C-20011;1.234,50;EUR;Dispatched
+A-1002;14.02.2024;C-20019;89,90;EUR;Open
+A-1003;29.02.2024;C-20011;12.000,00;EUR;Closed
+A-1004;01.03.2024;C-20044;7,25;EUR;Storniert

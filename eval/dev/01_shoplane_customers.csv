@@ -1,0 +1,27 @@
+id,country_code,city,phone,signup_date,full_name,fax,province_code,email_address,street_address,address2,zip,company_name,updated_at
+C-10006,US,Newark,+1 401-867-6219,2024-06-05,Ravi Patel,973-636-3565,NJ,ravi.patel67@example.com,8003 Alder St,Apt 12C,07102,Harbor Lane Bakery,2025-10-19
+C-10007,US,Burlington,+1 512-222-0416,2022-03-01,Mateo Reyes,512-706-6448,VT,mateo.reyes50@example.com,6255 Dogwood Dr,Apt 12C,05401,Bluefin Outfitters,2025-06-28
+C-10015,US,Madison,+1 973-222-6818,2022-09-05,Nora Haddad,520-727-2700,WI,nora.haddad68@example.com,1648 Cedar Ln,Unit B,53703,Lantern Books,2025-10-06
+C-10024,US,Boise,+1 520-803-0565,2022-12-21,Hannah Rossi,512-736-1481,ID,hannah.rossi74@example.com,6633 Grove Rd,,83702,Tidewater Marine,2025-05-11
+C-10029,US,Raleigh,+1 520-579-8023,2025-03-30,Ethan Osei,503-473-1371,NC,ethan.osei76@example.com,722 Elm St,Floor 2,27601,Summit Physio,2025-03-13
+C-10039,US,Raleigh,+1 520-726-5633,2023-07-06,Maria Kowalski,208-875-1343,NC,maria.kowalski39@example.com,5798 Hawthorn Way,,27601,Mossbank Supply,2025-08-16
+C-10048,US,Burlington,+1 303-636-0919,2024-10-30,Ava Novak,303-591-7092,VT,ava.novak81@example.com,9348 Ivy Pl,Suite 210,05401,Juniper & Vale,2025-07-23
+C-10055,US,Raleigh,+1 608-669-9828 x127,2025-04-11,Grace Okafor,617-533-7178,NC,grace.okafor88@example.com,2913 Ivy Pl,,27601,Orchard Street Cafe,2025-03-06
+C-10059,US,Portland,+1 973-455-4401 x329,2022-05-23,Ines Patel,208-699-3473,OR,ines.patel11@example.com,5653 Elm St,,97205,Northgate Dental,2025-03-03
+C-10065,US,Newark,+1 401-316-0387,2023-06-14,Samuel Larsen,520-815-8749,NJ,samuel.larsen73@example.com,6906 Dogwood Dr,,07102,Juniper & Vale,2025-07-29
+C-10070,US,Austin,+1 401-921-8295,2024-07-12,Maria Haddad,503-876-4841,TX,maria.haddad30@example.com,3624 Ivy Pl,,78701,Lantern Books,2025-05-23
+C-10082,US,Burlington,+1 512-955-4892 x118,2023-09-28,Ines Murphy,303-587-9164,VT,ines.murphy64@example.com,5029 Birch Ave,Apt 3,05401,Bluefin Outfitters,2025-01-03
+C-10090,US,Boston,+1 208-422-9343,2023-02-15,Ravi Brennan,303-741-7188,MA,ravi.brennan14@example.com,8347 Alder St,Apt 12C,02134,Tidewater Marine,2025-10-24
+C-10095,US,Columbus,+1 512-533-6591,2023-11-03,Zara Nguyen,512-231-9922,OH,zara.nguyen73@example.com,2581 Dogwood Dr,,43215,Bluefin Outfitters,2025-05-05
+C-10104,US,Newark,+1 919-552-8754,2022-03-24,Mei Kowalski,973-411-2832,NJ,mei.kowalski58@example.com,3854 Birch Ave,,07102,Lantern Books,2025-05-26
+C-10107,US,Boise,+1 608-548-1866,2025-04-02,Mateo Tanaka,617-755-3284,ID,mateo.tanaka57@example.com,8018 Cedar Ln,,83702,Mossbank Supply,2025-05-20
+C-10118,US,Tucson,+1 617-549-1879,2025-01-31,Mei Patel,973-799-4110,AZ,mei.patel28@example.com,1265 Juniper Blvd,,85701,Redwood Print Co,2025-08-17
+C-10122,US,Raleigh,+1 503-246-4845 x353,2022-08-24,Hannah Murphy,617-758-5848,NC,hannah.murphy45@example.com,1512 Grove Rd,,27601,Bluefin Outfitters,2025-09-09
+C-10129,US,Tucson,+1 303-362-1684,2023-06-03,Priya Murphy,520-324-3423,AZ,priya.murphy31@example.com,8905 Elm St,Floor 2,85701,Redwood Print Co,2025-10-20
+C-10139,US,Austin,+1 208-527-7370,2024-07-22,Samuel Tanaka,520-409-4653,TX,samuel.tanaka47@example.com,1041 Birch Ave,Unit B,78701,Redwood Print Co,2025-02-25
+C-10141,US,Raleigh,+1 608-283-4600 x395,2023-04-11,Mateo Smith,512-320-9327,NC,mateo.smith41@example.com,1492 Juniper Blvd,Unit B,27601,Summit Physio,2025-01-07
+C-10149,US,Burlington,+1 608-303-8916,2023-03-27,Sofia Tanaka,919-503-2237,VT,sofia.tanaka41@example.com,1518 Dogwood Dr,,05401,Mossbank Supply,2025-02-08
+C-10154,US,Savannah,+1 512-497-5884,2022-06-07,Mateo Silva,919-582-9381,GA,mateo.silva12@example.com,1663 Ivy Pl,Unit B,31401,Northgate Dental,2025-06-09
+C-10163,US,Savannah,+1 919-816-4808 x115,2023-10-10,Liam Garcia,520-715-5846,GA,liam.garcia23@example.com,8947 Alder St,,31401,Northgate Dental,2025-09-28
+C-10173,US,Raleigh,+1 303-458-1055,2025-01-13,Hannah Alvarez,608-200-2029,NC,hannah.alvarez95@example.com,7057 Ivy Pl,Unit B,27601,Summit Physio,2025-08-15
+C-10175,US,Boston,+1 520-784-0309 x191,2022-10-11,Lucas Tanaka,401-558-4993,MA,lucas.tanaka92@example.com,2275 Juniper Blvd,Suite 210,02134,Mossbank Supply,2025-10-04

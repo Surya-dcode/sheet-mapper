@@ -1,0 +1,28 @@
+country_code,company,customer_tier,full_name,updated_at,accepts_marketing_active,fax,address1,address2,admin_graphql_id,signup_date,id
+US,Quarry Hill Farms,gold,Zara Fischer,2025-06-22,true,919-725-2581,7429 Ivy Pl,,gid://shop/Customer/264538439,2024-12-10,C-31002
+US,Juniper & Vale,bronze,Hannah Haddad,2025-08-19,true,608-739-6339,3569 Cedar Ln,,gid://shop/Customer/251377816,2023-04-11,C-31013
+US,Orchard Street Cafe,gold,Ava Tanaka,2025-07-07,true,503-246-6152,3591 Birch Ave,,gid://shop/Customer/325368216,2024-05-12,C-31020
+US,Bluefin Outfitters,gold,Sofia Murphy,2025-05-16,true,303-584-6234,5211 Ivy Pl,Suite 210,gid://shop/Customer/98792750,2025-03-23,C-31022
+US,Quarry Hill Farms,gold,Grace Patel,2025-06-28,true,208-897-8735,5625 Juniper Blvd,Unit B,gid://shop/Customer/979149273,2022-08-21,C-31033
+US,Juniper & Vale,platinum,Diego Lindqvist,2025-05-11,true,503-519-3459,7190 Fir Ct,,gid://shop/Customer/487769600,2022-03-12,C-31041
+US,Redwood Print Co,bronze,Chen Dubois,2025-05-27,true,973-590-8739,4614 Juniper Blvd,Apt 3,gid://shop/Customer/899866478,2024-10-12,C-31042
+US,Summit Physio,silver,Noah Osei,2025-10-12,true,303-739-5698,847 Ivy Pl,,gid://shop/Customer/108319555,2022-05-17,C-31052
+US,Lantern Books,gold,Ava Kowalski,2025-10-25,true,608-570-9470,2024 Alder St,,gid://shop/Customer/168760755,2024-01-21,C-31060
+US,Juniper & Vale,gold,Omar Alvarez,2025-04-09,true,503-729-7849,823 Dogwood Dr,Apt 12C,gid://shop/Customer/155206760,2024-02-03,C-31064
+US,Tidewater Marine,platinum,Nora Mensah,2025-09-29,true,973-894-3777,5635 Birch Ave,Suite 210,gid://shop/Customer/313546042,2023-07-02,C-31071
+US,Mossbank Supply,platinum,Diego Dubois,2025-04-19,false,512-599-3547,4901 Fir Ct,,gid://shop/Customer/329615496,2024-01-07,C-31078
+US,Tidewater Marine,bronze,Sofia Lindqvist,2025-06-23,true,617-877-4551,5320 Fir Ct,,gid://shop/Customer/950464842,2024-09-27,C-31084
+US,Tidewater Marine,platinum,Diego Rossi,2025-06-30,true,973-803-5236,6108 Juniper Blvd,,gid://shop/Customer/338106015,2023-08-29,C-31093
+US,Copperline Electric,platinum,Ethan Larsen,2025-03-25,false,512-862-5943,4679 Ivy Pl,,gid://shop/Customer/770228475,2025-01-15,C-31098
+US,Tidewater Marine,gold,Sofia Kowalski,2025-06-30,true,520-805-7077,9209 Cedar Ln,,gid://shop/Customer/861195857,2023-04-04,C-31105
+US,Mossbank Supply,bronze,Maria Dubois,2025-09-10,true,303-358-7813,308 Juniper Blvd,,gid://shop/Customer/787100115,2023-09-10,C-31115
+US,Orchard Street Cafe,platinum,Zara Alvarez,2025-07-23,true,617-417-1322,3481 Alder St,Apt 3,gid://shop/Customer/359123980,2022-01-11,C-31122
+US,Northgate Dental,gold,Ravi Okafor,2025-07-11,true,401-671-8027,2147 Elm St,Unit B,gid://shop/Customer/988455365,2024-03-28,C-31132
+US,Copperline Electric,silver,Maria Lindqvist,2025-10-08,true,617-609-3525,9576 Juniper Blvd,,gid://shop/Customer/825706165,2024-09-05,C-31133
+US,Northgate Dental,gold,Liam Novak,2025-01-19,true,208-290-0564,1413 Hawthorn Way,,gid://shop/Customer/888813446,2024-12-01,C-31144
+US,Mossbank Supply,bronze,Ethan Smith,2025-06-11,true,919-565-9534,4522 Dogwood Dr,,gid://shop/Customer/360774258,2024-05-05,C-31151
+US,Orchard Street Cafe,platinum,Lucas Reyes,2025-01-29,true,919-226-3322,5846 Grove Rd,Apt 12C,gid://shop/Customer/995970027,2022-04-02,C-31155
+US,Harbor Lane Bakery,gold,Mateo Nguyen,2025-08-28,true,208-954-3615,2281 Alder St,,gid://shop/Customer/125307460,2024-05-06,C-31165
+US,Lantern Books,silver,Omar Tanaka,2025-02-03,true,973-706-1945,5265 Cedar Ln,,gid://shop/Customer/563292250,2022-02-27,C-31169
+US,Juniper & Vale,gold,Maria Rossi,2025-04-05,true,919-464-5501,6494 Grove Rd,,gid://shop/Customer/419288312,2024-06-24,C-31181
+US,Juniper & Vale,gold,Mateo Silva,2025-08-18,true,208-791-5134,9967 Hawthorn Way,,gid://shop/Customer/234507598,2023-06-22,C-31184

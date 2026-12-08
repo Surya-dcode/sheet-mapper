@@ -1,0 +1,508 @@
+{
+ "file": "21_shoplane_orders.csv",
+ "system": "shoplane",
+ "entity": "orders",
+ "columns": [
+  {
+   "source": "fax",
+   "target": null,
+   "transform": null,
+   "merge_into": null
+  },
+  {
+   "source": "customer_id",
+   "target": "customer_id",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "order_date",
+   "target": "order_date",
+   "transform": {
+    "op": "parse_date",
+    "format": "%Y-%m-%d"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "status",
+   "target": "status",
+   "transform": {
+    "op": "map_enum"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "order_id",
+   "target": "order_id",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "shipping_state",
+   "target": "ship_state",
+   "transform": {
+    "op": "map_enum"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "fulfilled_at",
+   "target": "ship_date",
+   "transform": {
+    "op": "parse_date",
+    "format": "%Y-%m-%d"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "shipping_city",
+   "target": "ship_city",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "total",
+   "target": "total_amount",
+   "transform": {
+    "op": "parse_number",
+    "decimal": "."
+   },
+   "merge_into": null
+  },
+  {
+   "source": "shipping_zip",
+   "target": "ship_postal_code",
+   "transform": {
+    "op": "parse_zip"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "currency",
+   "target": "currency",
+   "transform": {
+    "op": "map_enum"
+   },
+   "merge_into": null
+  }
+ ],
+ "records": [
+  {
+   "customer_id": "C-10795",
+   "order_date": "2024-08-27",
+   "status": "pending",
+   "order_id": "SO-61001",
+   "ship_state": "CO",
+   "ship_city": "Denver",
+   "total_amount": 1525.16,
+   "ship_postal_code": "80202",
+   "currency": "USD"
+  },
+  {
+   "customer_id": "C-10798",
+   "order_date": "2023-03-07",
+   "status": "cancelled",
+   "order_id": "SO-61004",
+   "ship_state": "ID",
+   "ship_city": "Boise",
+   "total_amount": 3421.69,
+   "ship_postal_code": "83702",
+   "currency": "USD"
+  },
+  {
+   "customer_id": "C-10844",
+   "order_date": "2023-01-12",
+   "status": "cancelled",
+   "order_id": "SO-61008",
+   "ship_state": "CO",
+   "ship_city": "Denver",
+   "total_amount": 838.61,
+   "ship_postal_code": "80202",
+   "currency": "USD"
+  },
+  {
+   "customer_id": "C-10300",
+   "order_date": "2024-04-19",
+   "status": "refunded",
+   "order_id": "SO-61011",
+   "ship_state": "CA",
+   "ship_date": "2024-04-21",
+   "ship_city": "Fresno",
+   "total_amount": 1262.51,
+   "ship_postal_code": "93721",
+   "currency": "USD"
+  },
+  {
+   "customer_id": "C-10164",
+   "order_date": "2022-12-15",
+   "status": "cancelled",
+   "order_id": "SO-61013",
+   "ship_state": "RI",
+   "ship_city": "Providence",
+   "total_amount": 1027.41,
+   "ship_postal_code": "02903",
+   "currency": "USD"
+  },
+  {
+   "customer_id": "C-10073",
+   "order_date": "2022-12-18",
+   "status": "paid",
+   "order_id": "SO-61016",
+   "ship_state": "NJ",
+   "ship_city": "Newark",
+   "total_amount": 2155.73,
+   "ship_postal_code": "07102",
+   "currency": "USD"
+  },
+  {
+   "customer_id": "C-10887",
+   "order_date": "2024-02-25",
+   "status": "pending",
+   "order_id": "SO-61020",
+   "ship_state": "TX",
+   "ship_city": "Austin",
+   "total_amount": 940.99,
+   "ship_postal_code": "78701",
+   "currency": "USD"
+  },
+  {
+   "customer_id": "C-10354",
+   "order_date": "2023-01-28",
+   "status": "delivered",
+   "order_id": "SO-61023",
+   "ship_state": "CO",
+   "ship_date": "2023-01-29",
+   "ship_city": "Denver",
+   "total_amount": 4772.71,
+   "ship_postal_code": "80202",
+   "currency": "USD"
+  },
+  {
+   "customer_id": "C-10359",
+   "order_date": "2023-04-28",
+   "status": "delivered",
+   "order_id": "SO-61026",
+   "ship_state": "OR",
+   "ship_date": "2023-04-30",
+   "ship_city": "Portland",
+   "total_amount": 3118.37,
+   "ship_postal_code": "97205",
+   "currency": "USD"
+  },
+  {
+   "customer_id": "C-10234",
+   "order_date": "2023-11-06",
+   "status": "cancelled",
+   "order_id": "SO-61028",
+   "ship_state": "ID",
+   "ship_city": "Boise",
+   "total_amount": 2525.29,
+   "ship_postal_code": "83702",
+   "currency": "USD"
+  },
+  {
+   "customer_id": "C-10233",
+   "order_date": "2024-03-31",
+   "status": "cancelled",
+   "order_id": "SO-61031",
+   "ship_state": "AZ",
+   "ship_city": "Tucson",
+   "total_amount": 2513.55,
+   "ship_postal_code": "85701",
+   "currency": "USD"
+  },
+  {
+   "customer_id": "C-10590",
+   "order_date": "2022-04-30",
+   "status": "refunded",
+   "order_id": "SO-61033",
+   "ship_state": "TX",
+   "ship_date": "2022-05-05",
+   "ship_city": "Austin",
+   "total_amount": 2246.99,
+   "ship_postal_code": "78701",
+   "currency": "USD"
+  },
+  {
+   "customer_id": "C-10392",
+   "order_date": "2024-05-07",
+   "status": "delivered",
+   "order_id": "SO-61037",
+   "ship_state": "OR",
+   "ship_date": "2024-05-09",
+   "ship_city": "Portland",
+   "total_amount": 2867.82,
+   "ship_postal_code": "97205",
+   "currency": "USD"
+  },
+  {
+   "customer_id": "C-10209",
+   "order_date": "2024-03-16",
+   "status": "paid",
+   "order_id": "SO-61039",
+   "ship_state": "VT",
+   "ship_city": "Burlington",
+   "total_amount": 2441.91,
+   "ship_postal_code": "05401",
+   "currency": "USD"
+  },
+  {
+   "customer_id": "C-10291",
+   "order_date": "2022-04-22",
+   "status": "refunded",
+   "order_id": "SO-61043",
+   "ship_state": "CA",
+   "ship_date": "2022-04-29",
+   "ship_city": "Fresno",
+   "total_amount": 3680.63,
+   "ship_postal_code": "93721",
+   "currency": "USD"
+  },
+  {
+   "customer_id": "C-10685",
+   "order_date": "2023-03-27",
+   "status": "refunded",
+   "order_id": "SO-61047",
+   "ship_state": "MA",
+   "ship_date": "2023-03-31",
+   "ship_city": "Boston",
+   "total_amount": 2897.5,
+   "ship_postal_code": "02134",
+   "currency": "USD"
+  },
+  {
+   "customer_id": "C-10227",
+   "order_date": "2022-08-08",
+   "status": "cancelled",
+   "order_id": "SO-61049",
+   "ship_state": "WA",
+   "ship_city": "Spokane",
+   "total_amount": 2595.98,
+   "ship_postal_code": "99201",
+   "currency": "USD"
+  },
+  {
+   "customer_id": "C-10689",
+   "order_date": "2023-11-14",
+   "status": "shipped",
+   "order_id": "SO-61051",
+   "ship_state": "CA",
+   "ship_date": "2023-11-20",
+   "ship_city": "Fresno",
+   "total_amount": 1555.12,
+   "ship_postal_code": "93721",
+   "currency": "USD"
+  },
+  {
+   "customer_id": "C-10114",
+   "order_date": "2022-04-27",
+   "status": "shipped",
+   "order_id": "SO-61054",
+   "ship_state": "OR",
+   "ship_date": "2022-05-05",
+   "ship_city": "Portland",
+   "total_amount": 637.21,
+   "ship_postal_code": "97205",
+   "currency": "USD"
+  },
+  {
+   "customer_id": "C-10753",
+   "order_date": "2024-06-30",
+   "status": "pending",
+   "order_id": "SO-61059",
+   "ship_state": "OH",
+   "ship_city": "Columbus",
+   "total_amount": 1250.61,
+   "ship_postal_code": "43215",
+   "currency": "USD"
+  },
+  {
+   "customer_id": "C-10494",
+   "order_date": "2023-04-27",
+   "status": "pending",
+   "order_id": "SO-61060",
+   "ship_state": "NC",
+   "ship_city": "Raleigh",
+   "total_amount": 4567.83,
+   "ship_postal_code": "27601",
+   "currency": "USD"
+  },
+  {
+   "customer_id": "C-10021",
+   "order_date": "2022-07-07",
+   "status": "paid",
+   "order_id": "SO-61064",
+   "ship_state": "GA",
+   "ship_city": "Savannah",
+   "total_amount": 1815.91,
+   "ship_postal_code": "31401",
+   "currency": "USD"
+  },
+  {
+   "customer_id": "C-10287",
+   "order_date": "2024-01-28",
+   "status": "delivered",
+   "order_id": "SO-61068",
+   "ship_state": "AZ",
+   "ship_date": "2024-02-05",
+   "ship_city": "Tucson",
+   "total_amount": 774.59,
+   "ship_postal_code": "85701",
+   "currency": "USD"
+  },
+  {
+   "customer_id": "C-10543",
+   "order_date": "2023-05-27",
+   "status": "paid",
+   "order_id": "SO-61070",
+   "ship_state": "NC",
+   "ship_city": "Raleigh",
+   "total_amount": 789.91,
+   "ship_postal_code": "27601",
+   "currency": "USD"
+  },
+  {
+   "customer_id": "C-10535",
+   "order_date": "2022-02-14",
+   "status": "paid",
+   "order_id": "SO-61074",
+   "ship_state": "OH",
+   "ship_city": "Columbus",
+   "total_amount": 2412.17,
+   "ship_postal_code": "43215",
+   "currency": "USD"
+  },
+  {
+   "customer_id": "C-10884",
+   "order_date": "2022-09-21",
+   "status": "paid",
+   "order_id": "SO-61076",
+   "ship_state": "CO",
+   "ship_city": "Denver",
+   "total_amount": 3275.44,
+   "ship_postal_code": "80202",
+   "currency": "USD"
+  },
+  {
+   "customer_id": "C-10141",
+   "order_date": "2022-02-22",
+   "status": "pending",
+   "order_id": "SO-61078",
+   "ship_state": "WA",
+   "ship_city": "Spokane",
+   "total_amount": 1923.34,
+   "ship_postal_code": "99201",
+   "currency": "USD"
+  },
+  {
+   "customer_id": "C-10828",
+   "order_date": "2024-07-08",
+   "status": "shipped",
+   "order_id": "SO-61081",
+   "ship_state": "VT",
+   "ship_date": "2024-07-11",
+   "ship_city": "Burlington",
+   "total_amount": 62.59,
+   "ship_postal_code": "05401",
+   "currency": "USD"
+  },
+  {
+   "customer_id": "C-10822",
+   "order_date": "2022-06-04",
+   "status": "pending",
+   "order_id": "SO-61086",
+   "ship_state": "NC",
+   "ship_city": "Raleigh",
+   "total_amount": 4779.26,
+   "ship_postal_code": "27601",
+   "currency": "USD"
+  },
+  {
+   "customer_id": "C-10762",
+   "order_date": "2022-09-19",
+   "status": "shipped",
+   "order_id": "SO-61088",
+   "ship_state": "AZ",
+   "ship_date": "2022-09-23",
+   "ship_city": "Tucson",
+   "total_amount": 2687.0,
+   "ship_postal_code": "85701",
+   "currency": "USD"
+  },
+  {
+   "customer_id": "C-10717",
+   "order_date": "2024-01-04",
+   "status": "refunded",
+   "order_id": "SO-61090",
+   "ship_state": "WA",
+   "ship_date": "2024-01-08",
+   "ship_city": "Spokane",
+   "total_amount": 1290.28,
+   "ship_postal_code": "99201",
+   "currency": "USD"
+  },
+  {
+   "customer_id": "C-10114",
+   "order_date": "2022-02-01",
+   "status": "pending",
+   "order_id": "SO-61095",
+   "ship_state": "TX",
+   "ship_city": "Austin",
+   "total_amount": 3989.19,
+   "ship_postal_code": "78701",
+   "currency": "USD"
+  },
+  {
+   "customer_id": "C-10243",
+   "order_date": "2024-02-19",
+   "status": "cancelled",
+   "order_id": "SO-61098",
+   "ship_state": "WA",
+   "ship_city": "Spokane",
+   "total_amount": 3669.69,
+   "ship_postal_code": "99201",
+   "currency": "USD"
+  },
+  {
+   "customer_id": "C-10781",
+   "order_date": "2023-06-14",
+   "status": "pending",
+   "order_id": "SO-61101",
+   "ship_state": "NC",
+   "ship_city": "Raleigh",
+   "total_amount": 3791.17,
+   "ship_postal_code": "27601",
+   "currency": "USD"
+  },
+  {
+   "customer_id": "C-10815",
+   "order_date": "2023-12-19",
+   "status": "pending",
+   "order_id": "SO-61103",
+   "ship_state": "ID",
+   "ship_city": "Boise",
+   "total_amount": 2816.67,
+   "ship_postal_code": "83702",
+   "currency": "USD"
+  },
+  {
+   "customer_id": "C-10801",
+   "order_date": "2022-02-09",
+   "status": "delivered",
+   "order_id": "SO-61106",
+   "ship_state": "ID",
+   "ship_date": "2022-02-10",
+   "ship_city": "Boise",
+   "total_amount": 934.66,
+   "ship_postal_code": "83702",
+   "currency": "USD"
+  }
+ ]
+}

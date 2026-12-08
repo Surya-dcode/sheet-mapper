@@ -1,0 +1,391 @@
+{
+ "file": "07_kontor_orders.csv",
+ "system": "kontor",
+ "entity": "orders",
+ "columns": [
+  {
+   "source": "Amount Including VAT",
+   "target": "total_amount",
+   "transform": {
+    "op": "parse_number",
+    "decimal": ","
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Sell-to Customer No.",
+   "target": "customer_id",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Status",
+   "target": "status",
+   "transform": {
+    "op": "map_enum"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Shipment Date",
+   "target": "ship_date",
+   "transform": {
+    "op": "parse_date",
+    "format": "%d.%m.%Y"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Remarks",
+   "target": "notes",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Document No.",
+   "target": "order_id",
+   "transform": {
+    "op": "copy"
+   },
+   "merge_into": null
+  },
+  {
+   "source": "Fax No.",
+   "target": null,
+   "transform": null,
+   "merge_into": null
+  },
+  {
+   "source": "Document Date",
+   "target": "order_date",
+   "transform": {
+    "op": "parse_date",
+    "format": "%d.%m.%Y"
+   },
+   "merge_into": null
+  }
+ ],
+ "records": [
+  {
+   "total_amount": 790.33,
+   "customer_id": "C-10539",
+   "status": "cancelled",
+   "notes": "Call before delivery",
+   "order_id": "SO-56802",
+   "order_date": "2024-07-19"
+  },
+  {
+   "total_amount": 4026.21,
+   "customer_id": "C-10448",
+   "status": "refunded",
+   "ship_date": "2023-06-15",
+   "order_id": "SO-56805",
+   "order_date": "2023-06-11"
+  },
+  {
+   "total_amount": 2131.52,
+   "customer_id": "C-10436",
+   "status": "delivered",
+   "ship_date": "2024-04-25",
+   "notes": "Leave at back door",
+   "order_id": "SO-56808",
+   "order_date": "2024-04-20"
+  },
+  {
+   "total_amount": 4308.45,
+   "customer_id": "C-10429",
+   "status": "refunded",
+   "ship_date": "2024-08-28",
+   "order_id": "SO-56811",
+   "order_date": "2024-08-25"
+  },
+  {
+   "total_amount": 1291.34,
+   "customer_id": "C-10637",
+   "status": "refunded",
+   "ship_date": "2024-11-08",
+   "order_id": "SO-56814",
+   "order_date": "2024-11-05"
+  },
+  {
+   "total_amount": 2652.57,
+   "customer_id": "C-10891",
+   "status": "refunded",
+   "ship_date": "2023-12-20",
+   "notes": "Gift wrap please",
+   "order_id": "SO-56816",
+   "order_date": "2023-12-13"
+  },
+  {
+   "total_amount": 1279.54,
+   "customer_id": "C-10543",
+   "status": "refunded",
+   "ship_date": "2025-01-24",
+   "notes": "Leave at back door",
+   "order_id": "SO-56820",
+   "order_date": "2025-01-20"
+  },
+  {
+   "total_amount": 3846.05,
+   "customer_id": "C-10788",
+   "status": "paid",
+   "notes": "Leave at back door",
+   "order_id": "SO-56822",
+   "order_date": "2024-03-09"
+  },
+  {
+   "total_amount": 552.7,
+   "customer_id": "C-10155",
+   "status": "pending",
+   "notes": "Leave at back door",
+   "order_id": "SO-56824",
+   "order_date": "2024-09-17"
+  },
+  {
+   "total_amount": 2254.23,
+   "customer_id": "C-10670",
+   "status": "cancelled",
+   "notes": "Gift wrap please",
+   "order_id": "SO-56829",
+   "order_date": "2024-08-17"
+  },
+  {
+   "total_amount": 1715.36,
+   "customer_id": "C-10657",
+   "status": "delivered",
+   "ship_date": "2024-12-23",
+   "notes": "Gift wrap please",
+   "order_id": "SO-56832",
+   "order_date": "2024-12-19"
+  },
+  {
+   "total_amount": 407.57,
+   "customer_id": "C-10398",
+   "status": "delivered",
+   "ship_date": "2023-10-20",
+   "order_id": "SO-56835",
+   "order_date": "2023-10-15"
+  },
+  {
+   "total_amount": 2823.0,
+   "customer_id": "C-10726",
+   "status": "delivered",
+   "ship_date": "2023-12-24",
+   "notes": "Fragile",
+   "order_id": "SO-56837",
+   "order_date": "2023-12-17"
+  },
+  {
+   "total_amount": 2769.38,
+   "customer_id": "C-10068",
+   "status": "shipped",
+   "ship_date": "2023-11-14",
+   "notes": "Call before delivery",
+   "order_id": "SO-56840",
+   "order_date": "2023-11-08"
+  },
+  {
+   "total_amount": 4544.64,
+   "customer_id": "C-10488",
+   "status": "cancelled",
+   "order_id": "SO-56842",
+   "order_date": "2022-08-23"
+  },
+  {
+   "total_amount": 4079.63,
+   "customer_id": "C-10175",
+   "status": "paid",
+   "order_id": "SO-56846",
+   "order_date": "2022-11-27"
+  },
+  {
+   "total_amount": 2560.29,
+   "customer_id": "C-10798",
+   "status": "shipped",
+   "ship_date": "2024-09-29",
+   "notes": "Call before delivery",
+   "order_id": "SO-56850",
+   "order_date": "2024-09-28"
+  },
+  {
+   "total_amount": 2052.36,
+   "customer_id": "C-10522",
+   "status": "delivered",
+   "ship_date": "2023-03-19",
+   "order_id": "SO-56852",
+   "order_date": "2023-03-14"
+  },
+  {
+   "total_amount": 274.4,
+   "customer_id": "C-10625",
+   "status": "pending",
+   "notes": "Fragile",
+   "order_id": "SO-56856",
+   "order_date": "2023-11-29"
+  },
+  {
+   "total_amount": 323.9,
+   "customer_id": "C-10008",
+   "status": "paid",
+   "notes": "Call before delivery",
+   "order_id": "SO-56857",
+   "order_date": "2024-08-20"
+  },
+  {
+   "total_amount": 3354.93,
+   "customer_id": "C-10554",
+   "status": "delivered",
+   "ship_date": "2024-08-06",
+   "order_id": "SO-56862",
+   "order_date": "2024-08-01"
+  },
+  {
+   "total_amount": 2230.56,
+   "customer_id": "C-10724",
+   "status": "delivered",
+   "ship_date": "2025-02-21",
+   "order_id": "SO-56863",
+   "order_date": "2025-02-14"
+  },
+  {
+   "total_amount": 3063.53,
+   "customer_id": "C-10027",
+   "status": "refunded",
+   "ship_date": "2022-10-10",
+   "notes": "Fragile",
+   "order_id": "SO-56868",
+   "order_date": "2022-10-03"
+  },
+  {
+   "total_amount": 2812.09,
+   "customer_id": "C-10449",
+   "status": "refunded",
+   "ship_date": "2022-02-10",
+   "notes": "Gift wrap please",
+   "order_id": "SO-56871",
+   "order_date": "2022-02-04"
+  },
+  {
+   "total_amount": 4102.39,
+   "customer_id": "C-10052",
+   "status": "refunded",
+   "ship_date": "2024-03-21",
+   "notes": "Leave at back door",
+   "order_id": "SO-56874",
+   "order_date": "2024-03-13"
+  },
+  {
+   "total_amount": 67.1,
+   "customer_id": "C-10878",
+   "status": "refunded",
+   "ship_date": "2024-04-12",
+   "order_id": "SO-56875",
+   "order_date": "2024-04-11"
+  },
+  {
+   "total_amount": 697.49,
+   "customer_id": "C-10414",
+   "status": "shipped",
+   "ship_date": "2024-04-17",
+   "notes": "Gift wrap please",
+   "order_id": "SO-56878",
+   "order_date": "2024-04-16"
+  },
+  {
+   "total_amount": 3474.07,
+   "customer_id": "C-10807",
+   "status": "refunded",
+   "ship_date": "2024-04-29",
+   "order_id": "SO-56881",
+   "order_date": "2024-04-21"
+  },
+  {
+   "total_amount": 4385.03,
+   "customer_id": "C-10607",
+   "status": "delivered",
+   "ship_date": "2022-03-20",
+   "order_id": "SO-56886",
+   "order_date": "2022-03-13"
+  },
+  {
+   "total_amount": 2421.95,
+   "customer_id": "C-10128",
+   "status": "cancelled",
+   "order_id": "SO-56889",
+   "order_date": "2025-03-28"
+  },
+  {
+   "total_amount": 3860.5,
+   "customer_id": "C-10500",
+   "status": "shipped",
+   "ship_date": "2024-03-16",
+   "notes": "Call before delivery",
+   "order_id": "SO-56891",
+   "order_date": "2024-03-15"
+  },
+  {
+   "total_amount": 4634.79,
+   "customer_id": "C-10127",
+   "status": "delivered",
+   "ship_date": "2023-07-10",
+   "notes": "Fragile",
+   "order_id": "SO-56894",
+   "order_date": "2023-07-05"
+  },
+  {
+   "total_amount": 3758.41,
+   "customer_id": "C-10477",
+   "status": "delivered",
+   "ship_date": "2022-08-11",
+   "notes": "Leave at back door",
+   "order_id": "SO-56896",
+   "order_date": "2022-08-07"
+  },
+  {
+   "total_amount": 221.82,
+   "customer_id": "C-10592",
+   "status": "refunded",
+   "ship_date": "2022-07-19",
+   "notes": "Fragile",
+   "order_id": "SO-56899",
+   "order_date": "2022-07-17"
+  },
+  {
+   "total_amount": 2952.52,
+   "customer_id": "C-10813",
+   "status": "pending",
+   "notes": "Call before delivery",
+   "order_id": "SO-56903",
+   "order_date": "2022-08-22"
+  },
+  {
+   "total_amount": 3970.4,
+   "customer_id": "C-10360",
+   "status": "delivered",
+   "ship_date": "2025-03-28",
+   "order_id": "SO-56905",
+   "order_date": "2025-03-21"
+  },
+  {
+   "total_amount": 4468.53,
+   "customer_id": "C-10876",
+   "status": "shipped",
+   "ship_date": "2022-12-19",
+   "notes": "Leave at back door",
+   "order_id": "SO-56910",
+   "order_date": "2022-12-17"
+  },
+  {
+   "total_amount": 15.15,
+   "customer_id": "C-10461",
+   "status": "shipped",
+   "ship_date": "2025-03-26",
+   "order_id": "SO-56911",
+   "order_date": "2025-03-24"
+  }
+ ]
+}
